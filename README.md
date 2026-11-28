@@ -5,7 +5,7 @@ Digital Twin & Blockchain-Based Carbon Emission Management Platform.
 
 ## 구성
 
-- **단일 파일 정적 사이트** — `index.html` 하나로 동작합니다. 빌드 도구, 번들러, 외부 런타임 의존성이 없습니다.
+- **단일 파일 정적 사이트** — `index.html` 하나로 동작합니다. 빌드 도구, 번들러, 외부 런타임 의존성이 없습니다. 뉴스 탭의 데일리 브리핑만 `data/news.js`를 함께 읽습니다.
 - **한국어 / English 전환** — 헤더의 KO·EN 토글로 사이트 전체가 즉시 전환됩니다. 선택은 브라우저에 저장됩니다.
 - **반응형** — 모바일 · 태블릿 · 데스크톱.
 
@@ -18,7 +18,19 @@ Digital Twin & Blockchain-Based Carbon Emission Management Platform.
 | 기술 | 4계층 아키텍처, Carbon Schema, MRV Object, Proof Token, 국제표준 매핑 |
 | 서비스 | Basic / Professional / Enterprise 플랜, 월 청구액 계산기 |
 | 탄소 데이터 | 배출 현황 · 이동 경로 · 배출권 등록·거래 콘솔 |
+| 뉴스 | 스타그라운드·빌로우제로·유준오 관련 언론 보도 요약, 매일 갱신되는 환경·자원순환 데일리 브리핑 |
 | 문의 | 도입 문의 |
+
+## 뉴스 탭
+
+**언론 보도** — `index.html`의 `PRESS` 배열(스크립트 7번 섹션)에 기사별 요약·핵심 내용·인용문·원문 링크가 한/영으로 들어 있습니다. 새 기사는 배열 맨 앞에 같은 형식으로 추가하면 됩니다.
+
+**데일리 브리핑** — GitHub Actions(`.github/workflows/news.yml`)가 매일 오전 7시(KST)에 `scripts/update-news.mjs`를 실행해 환경·자원순환·고물상 관련 기사 4–5건을 골라 `data/news.json`과 `data/news.js`에 추가하고 커밋합니다. 최근 30일치를 보관합니다.
+
+- 수집처: 환경일보, 그린포스트코리아, 한국환경신문, 워터저널, 임팩트온, 이투뉴스, 투데이에너지, 에너지데일리, ESG경제, 녹색경제신문, 철강금속신문의 공개 RSS. 제목·링크·언론사가 제공한 발췌문만 사용합니다.
+- 선별: 제목 키워드 점수로 *자원순환·고물상*(최대 3건)과 *환경·기후*로 분류하고, 사건·사고·인사 기사와 같은 이야기를 다룬 중복 기사는 제외하며, 한 언론사는 하루 2건까지만 싣습니다.
+- **네이버 뉴스 검색 연동(선택)** — 저장소 Settings → Secrets and variables → Actions에 `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET`을 추가하면 네이버 뉴스 검색 결과도 함께 사용해 고물상 관련 기사 수집 범위가 넓어집니다. 키는 [네이버 개발자센터](https://developers.naver.com/apps/#/register)에서 검색 API 애플리케이션을 등록해 발급받습니다.
+- 수동 실행: Actions 탭 → *Daily news* → *Run workflow*. 로컬에서는 `node scripts/update-news.mjs --dry`로 결과만 미리 볼 수 있습니다 (Node 20 이상).
 
 ## 탄소 데이터 콘솔
 

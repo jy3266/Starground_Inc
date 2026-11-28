@@ -623,6 +623,72 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
   .stage3d{height:clamp(340px,52vh,440px)}
 }
 
+/* ============================================================
+   News — press coverage & daily briefing
+   ============================================================ */
+.sub-head{display:flex; align-items:flex-end; justify-content:space-between; gap:14px; flex-wrap:wrap; margin-bottom:18px}
+.sub-head .stack-sm{gap:9px}
+.press{display:flex; flex-direction:column; gap:13px}
+.press-card{
+  display:grid; grid-template-columns:minmax(0,200px) minmax(0,1fr); gap:clamp(18px,3.2vw,44px);
+  background:var(--panel); border:1px solid var(--line-soft); border-radius:var(--r2);
+  padding:clamp(19px,2.6vw,30px); transition:border-color .2s var(--ease);
+}
+.press-card:hover{border-color:var(--line)}
+.press-meta{display:flex; flex-direction:column; gap:7px; min-width:0}
+.press-date{font-family:var(--mono); font-size:12px; font-weight:500; color:var(--ember); letter-spacing:.05em}
+.press-out{font-size:14px; font-weight:600; color:var(--ink); line-height:1.4}
+.press-by{font-family:var(--mono); font-size:10.5px; color:var(--ink-4)}
+.press-who{display:flex; flex-wrap:wrap; gap:6px; margin-top:8px}
+/* Korean labels: the mono tag face's wide tracking pulls Hangul syllables apart */
+.press-who .tag,.feed-item .tag{font-family:var(--sans); font-size:11px; letter-spacing:0; text-transform:none}
+.press-body{display:flex; flex-direction:column; gap:14px; min-width:0}
+.press-h{font-size:clamp(17px,1.9vw,21px); letter-spacing:-.022em; line-height:1.38}
+.press-sum{font-size:14px; color:var(--ink-2); line-height:1.75; margin:0; max-width:78ch}
+.press-body h3 a{transition:color .18s var(--ease)}
+.press-body h3 a:hover{color:var(--ember)}
+.press-pts{margin:0; padding:0; list-style:none; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px 26px}
+.press-pts li{font-size:12.8px; color:var(--ink-2); line-height:1.6; padding-left:15px; position:relative}
+.press-pts li::before{content:""; position:absolute; left:0; top:.8em; width:7px; height:1px; background:var(--ember)}
+.press-qs{display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.press-q{margin:0; border-left:2px solid var(--ember-dim); padding:2px 0 2px 15px; font-size:14.5px; font-weight:300; color:var(--ink); line-height:1.6; word-break:keep-all}
+.press-q cite{display:block; font-style:normal; font-family:var(--mono); font-size:10.5px; color:var(--ink-4); margin-top:6px}
+.press-links{display:flex; flex-wrap:wrap; gap:8px; margin-top:2px}
+
+.feed-bar{display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; padding:11px 16px; border-bottom:1px solid var(--line-soft)}
+.feed-status{display:flex; align-items:center; gap:8px; font-size:12px; color:var(--ink-3); flex-wrap:wrap}
+.feed-status i{width:6px; height:6px; border-radius:50%; background:var(--proof); flex:none}
+.feed-status.stale i{background:var(--warn)}
+.seg{display:flex; border:1px solid var(--line); border-radius:var(--r); overflow:hidden; flex:none}
+.seg button{background:none; border:0; cursor:pointer; padding:6px 12px; font-size:12px; font-weight:500; color:var(--ink-3); transition:.16s var(--ease); white-space:nowrap}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--raise-2); color:var(--ink)}
+.feed-day+.feed-day{border-top:1px solid var(--line-soft)}
+.feed-dh{display:flex; justify-content:space-between; align-items:baseline; gap:10px; padding:14px 16px 6px; font-family:var(--mono); font-size:11px; letter-spacing:.06em; color:var(--ink-3)}
+.feed-dh b{color:var(--ink); font-weight:600}
+.feed-dh.today b{color:var(--ember)}
+.feed-item{
+  display:grid; grid-template-columns:106px minmax(0,1fr) auto; grid-template-areas:"tag main src";
+  gap:4px 16px; padding:11px 16px; align-items:start; transition:background .16s var(--ease);
+}
+.feed-item:hover{background:var(--panel)}
+.feed-item .tag{grid-area:tag; margin-top:2px}
+.feed-main{grid-area:main; display:flex; flex-direction:column; gap:4px; min-width:0}
+.feed-t{font-size:14px; font-weight:500; color:var(--ink); line-height:1.5; word-break:keep-all; overflow-wrap:break-word}
+.feed-item:hover .feed-t{color:var(--ember)}
+.feed-x{font-size:12.5px; color:var(--ink-3); line-height:1.6; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
+.feed-s{grid-area:src; font-family:var(--mono); font-size:10.5px; color:var(--ink-4); text-align:right; white-space:nowrap; line-height:1.6; padding-top:2px}
+.feed-s b{display:block; font-family:var(--sans); font-size:12px; font-weight:500; color:var(--ink-2)}
+.feed-more{display:flex; justify-content:center; padding:14px 16px 16px; border-top:1px solid var(--line-soft)}
+@media (max-width:760px){
+  .press-card{grid-template-columns:1fr}
+  .press-pts{grid-template-columns:1fr}
+  .feed-item{grid-template-columns:auto minmax(0,1fr); grid-template-areas:"tag src" "main main"; gap:7px 10px}
+  .feed-s{display:flex; gap:8px; justify-content:flex-end; align-items:baseline}
+  .feed-s b{display:inline; font-size:11.5px}
+}
+
 </style>
 </head>
 <body>
@@ -642,6 +708,7 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
       <button class="navtab" role="tab" data-view="tech"    aria-selected="false" data-ko="기술" data-en="Technology">기술</button>
       <button class="navtab" role="tab" data-view="service" aria-selected="false" data-ko="서비스" data-en="Service">서비스</button>
       <button class="navtab" role="tab" data-view="data"    aria-selected="false" data-ko="탄소 데이터" data-en="Carbon Data">탄소 데이터</button>
+      <button class="navtab" role="tab" data-view="news"    aria-selected="false" data-ko="뉴스" data-en="News">뉴스</button>
       <button class="navtab" role="tab" data-view="contact" aria-selected="false" data-ko="문의" data-en="Contact">문의</button>
     </nav>
 
@@ -1542,6 +1609,51 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
   </div>
 </section>
 
+<!-- ============================ NEWS ============================ -->
+<section class="view" id="view-news" hidden>
+  <div class="shell sec">
+    <div class="sec-head">
+      <p class="eyebrow" data-ko="뉴스" data-en="Newsroom">뉴스</p>
+      <h2 class="d2" data-ko="언론이 본 스타그라운드, 그리고 매일의 환경·자원순환 소식" data-en="STARGROUND in the press — and the day's environment and circular-economy news">언론이 본 스타그라운드, 그리고 매일의 환경·자원순환 소식</h2>
+      <p class="lead" data-ko="스타그라운드·빌로우제로·유준오 대표 관련 보도를 요약해 모았습니다. 아래 데일리 브리핑에는 환경·자원순환·고물상 관련 최신 기사가 매일 아침 4–5건씩 자동으로 추가됩니다." data-en="Coverage of STARGROUND, BelowZero and CEO Junoh Yoo, summarised. Below, the daily briefing adds four to five new environment, circular-economy and scrap-industry headlines automatically every morning.">스타그라운드·빌로우제로·유준오 대표 관련 보도를 요약해 모았습니다. 아래 데일리 브리핑에는 환경·자원순환·고물상 관련 최신 기사가 매일 아침 4–5건씩 자동으로 추가됩니다.</p>
+    </div>
+
+    <div class="sub-head">
+      <div class="stack-sm">
+        <p class="eyebrow" data-ko="언론 보도" data-en="Press coverage">언론 보도</p>
+        <h3 class="d3" data-ko="스타그라운드 관련 기사" data-en="Articles on STARGROUND">스타그라운드 관련 기사</h3>
+      </div>
+      <span class="src" id="pressCount"></span>
+    </div>
+    <div class="press" id="pressList"></div>
+    <p class="src mt" data-ko="요약은 각 기사 원문을 바탕으로 정리했으며, 기사의 저작권은 해당 언론사에 있습니다. 인용문은 원문 그대로입니다." data-en="Summaries are based on each original article; copyright remains with the publisher. Quotes are translated from the Korean originals.">요약은 각 기사 원문을 바탕으로 정리했으며, 기사의 저작권은 해당 언론사에 있습니다. 인용문은 원문 그대로입니다.</p>
+  </div>
+
+  <div class="shell"><svg class="arc" viewBox="0 0 1200 30" preserveAspectRatio="none" aria-hidden="true"><path d="M0,26 C300,2 900,2 1200,26"/></svg></div>
+
+  <div class="shell sec">
+    <div class="sub-head">
+      <div class="stack-sm">
+        <p class="eyebrow" data-ko="데일리 브리핑" data-en="Daily briefing">데일리 브리핑</p>
+        <h3 class="d3" data-ko="오늘의 환경 · 자원순환 뉴스" data-en="Today's environment and circular-economy news">오늘의 환경 · 자원순환 뉴스</h3>
+      </div>
+    </div>
+    <div class="pane">
+      <div class="feed-bar">
+        <span class="feed-status" id="feedStatus"></span>
+        <div class="seg" role="group" aria-label="Filter" id="feedSeg">
+          <button type="button" data-cat="all" aria-pressed="true" data-ko="전체" data-en="All">전체</button>
+          <button type="button" data-cat="circular" aria-pressed="false" data-ko="자원순환·고물상" data-en="Circular · scrap">자원순환·고물상</button>
+          <button type="button" data-cat="env" aria-pressed="false" data-ko="환경·기후" data-en="Environment · climate">환경·기후</button>
+        </div>
+      </div>
+      <div id="feedList"></div>
+      <div class="feed-more" id="feedMore" hidden><button type="button" class="btn btn-sm" id="feedMoreBtn"></button></div>
+    </div>
+    <p class="src mt" id="feedNote"></p>
+  </div>
+</section>
+
 <!-- ============================ CONTACT ============================ -->
 <section class="view" id="view-contact" hidden>
   <div class="shell sec">
@@ -1608,6 +1720,7 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
           <a href="#" data-goto="tech" data-ko="기술 아키텍처" data-en="Architecture">기술 아키텍처</a>
           <a href="#" data-goto="service" data-ko="서비스 플랜" data-en="Service plans">서비스 플랜</a>
           <a href="#" data-goto="data" data-ko="탄소 데이터 콘솔" data-en="Carbon data console">탄소 데이터 콘솔</a>
+          <a href="#" data-goto="news" data-ko="뉴스" data-en="News">뉴스</a>
           <a href="#" data-goto="contact" data-ko="문의" data-en="Contact">문의</a>
         </div>
       </div>
@@ -1637,6 +1750,8 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
    national grid emission factor. */
 window.SG_LIVE_CONFIG = { electricityMapsToken:"", ciEndpoint:"" };
 </script>
+<!-- Daily news picks — regenerated every morning by .github/workflows/news.yml -->
+<script src="data/news.js"></script>
 <script>
 "use strict";
 /* ==========================================================================
@@ -3812,6 +3927,253 @@ setInterval(function(){
   buildBook(); renderBook(); renderPrice(); renderTape(); renderHoldings(); saveState();
 }, 5000);
 
+/* ---------- 7. news: press coverage & daily briefing ---------- */
+/* Press coverage. Add new articles at the top of this list. */
+var PRESS = [
+  {
+    date: '2025-09-10',
+    outlet: { ko:'마켓in · 이데일리', en:'Market in · Edaily' },
+    by: { ko:'이윤정 기자', en:'' },
+    url: 'https://marketin.edaily.co.kr/News/ReadE?newsId=03535846642298808',
+    title: {
+      ko:'서울 ESG 투자 컨퍼런스, 배려의 정신에서 AI·블록체인까지 ESG의 미래를 논하다',
+      en:'Seoul ESG Investment Conference debates the future of ESG — from a spirit of care to AI and blockchain'
+    },
+    who: [{ ko:'유준오', en:'Junoh Yoo' }, { ko:'스타그라운드', en:'STARGROUND' }, { ko:'빌로우제로', en:'BelowZero' }],
+    summary: {
+      ko:'8월 27~29일 서울 모나코 스페이스에서 열린 2025 서울 ESG 투자 컨퍼런스(SEIC)의 첫 세션 ‘AI for a Sustainable Future’에 유준오 스타그라운드 대표가 패널로 참여해, AI·블록체인 기반 탄소·ESG 데이터 관리 플랫폼으로 스타그라운드를 소개했습니다.',
+      en:'At the first session of the 2025 Seoul ESG Investment Conference (SEIC), “AI for a Sustainable Future”, held 27–29 August at Monaco Space in Seoul, STARGROUND CEO Junoh Yoo joined the panel and presented STARGROUND as an AI- and blockchain-based platform for managing carbon and ESG data.'
+    },
+    points: [
+      { ko:'SEIC 2025 · 8.27–29 · 서울 모나코 스페이스 · 슬로건 ‘For Better Tomorrow’', en:'SEIC 2025 · 27–29 Aug · Monaco Space, Seoul · theme “For Better Tomorrow”' },
+      { ko:'탑플래너스 주최·주관, 주한영국상공회의소(BCCK)·KAIST ESG Leaders Club 공동 기획, 서울관광재단 후원', en:'Hosted by Top Planners, co-organised with the British Chamber of Commerce in Korea and the KAIST ESG Leaders Club, sponsored by the Seoul Tourism Organization' },
+      { ko:'같은 세션 패널: 딜로이트 아시아태평양 지속가능 리더 니콜라 위어, Business Fights Poverty 케이티 하이슨 이사', en:'Fellow panellists: Deloitte Asia Pacific’s sustainability lead and a director of Business Fights Poverty' },
+      { ko:'유 대표가 2022년 미국에서 설립한 리브리드의 AI·블록체인 기술을 탄소 배출 관리에 적용', en:'Applies the AI and blockchain stack of Rebreathe — founded by Yoo in the US in 2022 — to carbon emission management' },
+      { ko:'디지털 트윈으로 배출 현장을 3D로 실시간 확인하고, 블록체인으로 데이터를 관리', en:'Digital twins show emission sites in 3D in real time; the blockchain manages the data' },
+      { ko:'공개를 원치 않는 정보는 암호화 — 스타그라운드의 핵심 기술로 소개', en:'Information a company does not want disclosed stays encrypted — presented as STARGROUND’s core technology' }
+    ],
+    quotes: [
+      { ko:'탄소 감축 목표는 누구나 말할 수 있지만, 실제 달성 여부를 검증하지 않으면 그린워싱을 피하기 어렵다', en:'Anyone can state a carbon-reduction target, but without verifying whether it was actually met, it is hard to avoid greenwashing.', by:{ ko:'유준오 스타그라운드 대표', en:'Junoh Yoo, CEO, STARGROUND' } }
+    ]
+  },
+  {
+    date: '2025-08-20',
+    outlet: { ko:'한국경제 · 네이트 뉴스', en:'The Korea Economic Daily · via Nate News' },
+    by: { ko:'', en:'' },
+    url: 'https://news.nate.com/view/20250820n20243',
+    alt: { url:'https://www.hankyung.com/article/202508200868O', label:{ ko:'한국경제 원문', en:'Original at Hankyung' } },
+    title: {
+      ko:'빌로우제로, 리브리드와 ‘스타그라운드’ 공동 설립',
+      en:'BelowZero and Rebreathe co-found “STARGROUND”'
+    },
+    who: [{ ko:'스타그라운드', en:'STARGROUND' }, { ko:'빌로우제로', en:'BelowZero' }, { ko:'유준오', en:'Junoh Yoo' }],
+    summary: {
+      ko:'자발적 탄소감축 솔루션 기업 빌로우제로와 블록체인·AI 스타트업 리브리드가 공동 설립한 스타그라운드가 자발적 탄소시장(VCM)을 겨냥한 차세대 디지털 MRV(측정·보고·검증) 플랫폼 상용화에 나섰습니다. 출범 MOA 확약 체결 현장에는 이태호 빌로우제로 대표와 유준오 리브리드 대표가 함께했습니다.',
+      en:'STARGROUND — co-founded by voluntary-reduction specialist BelowZero and blockchain/AI start-up Rebreathe — is moving to commercialise a next-generation digital MRV (measurement, reporting and verification) platform for the voluntary carbon market. BelowZero CEO Taeho Lee and Rebreathe CEO Junoh Yoo signed the launch MOA together.'
+    },
+    points: [
+      { ko:'2025년 하반기 주요 파트너 파일럿 → 피드백 반영 최적화 → 2026년 1분기 정식 상용화 목표', en:'Partner pilots in H2 2025 → optimisation from feedback → full commercial launch targeted for Q1 2026' },
+      { ko:'상용화 이후 제조·물류·건설 등으로 적용 산업 확대', en:'After launch, expansion into manufacturing, logistics and construction' },
+      { ko:'사업장 IoT 센서로 온실가스 배출량을 실시간 계측해 중앙 서버로 즉시 집계 — 수기·주기 보고의 한계 해소', en:'IoT sensors at each site measure GHG emissions in real time and report straight to a central server, replacing manual, periodic reporting' },
+      { ko:'폐기물 수집·분류·재활용 전 과정을 블록체인 원장에 기록', en:'Every step of waste collection, sorting and recycling is recorded on a blockchain ledger' },
+      { ko:'감축 실적과 인센티브 지급 내역은 스마트 계약이 자동 처리·기록해 위·변조 차단', en:'Smart contracts process and record reduction results and incentive payouts, blocking tampering' },
+      { ko:'사진·영상·센서 데이터로 보고서를 자동 생성하고 블록체인 검증 후 인증서까지 발급하는 모듈형 MRV 툴킷 — 고물상·재활용업체, 수소저감장치 개발사 헤즈 등과 협업', en:'A modular MRV toolkit turns photo, video and sensor data into reports and issues certificates after blockchain verification — used with scrap dealers, recyclers and hydrogen-device maker Hedz' }
+    ],
+    quotes: [
+      { ko:'MRV의 완성도가 곧 시장 신뢰도로 이어진다', en:'The completeness of MRV translates directly into market trust.', by:{ ko:'유준오 리브리드 대표', en:'Junoh Yoo, CEO, Rebreathe' } },
+      { ko:'데이터 수집부터 검증·보고까지 플랫폼 내에서 일원화된 워크플로우가 VCM 시장의 신뢰 수준을 대폭 높일 것', en:'A single workflow inside the platform — from data collection through verification and reporting — will greatly raise the level of trust in the VCM.', by:{ ko:'이태호 빌로우제로 대표', en:'Taeho Lee, CEO, BelowZero' } }
+    ]
+  },
+  {
+    date: '2025-08-04',
+    outlet: { ko:'서울경제', en:'Seoul Economic Daily' },
+    by: { ko:'김동호 기자', en:'' },
+    url: 'https://www.sedaily.com/article/14100287',
+    title: {
+      ko:'빌로우제로-전국고물상연합회, 취약계층 기반 탄소감축 방법론 공동 개발 돌입',
+      en:'BelowZero and the National Scrap Dealers Association begin co-developing a carbon-reduction methodology built on vulnerable workers’ recycling'
+    },
+    who: [{ ko:'빌로우제로', en:'BelowZero' }, { ko:'스타그라운드', en:'STARGROUND' }, { ko:'전국고물상연합회', en:'Scrap Dealers Assoc.' }],
+    summary: {
+      ko:'빌로우제로가 (사)전국고물상연합회와 업무협약을 맺고, 취약계층·고령층의 폐기물 수집·분류 활동을 과학적 데이터로 인정받기 위한 자발적 감축 방법론 공동 개발에 착수했습니다. 데이터 기반은 리브리드와 공동 개발 중인 스타그라운드 플랫폼입니다.',
+      en:'BelowZero signed an agreement with the National Scrap Dealers Association to co-develop a voluntary reduction methodology that lets the waste collection and sorting done by vulnerable and elderly workers be recognised through scientific data. The data layer is the STARGROUND platform, co-developed with Rebreathe.'
+    },
+    points: [
+      { ko:'서울·경기 일부 시범 고물상에 디지털 저울과 RFID 태그 도입', en:'Digital scales and RFID tags introduced at pilot scrap yards in Seoul and Gyeonggi' },
+      { ko:'수집 폐기물의 중량·품목별 분류 데이터를 자동 전송·누적해 표준화된 감축 계수 산정', en:'Weight and item-level sorting data are sent automatically and accumulated to derive standardised reduction factors' },
+      { ko:'환경부 공식 배출계수와 현장 데이터를 비교·검증하며 방법론 정교화', en:'Field data are checked against the Ministry of Environment’s official emission factors to refine the methodology' },
+      { ko:'빌로우제로는 헤즈와 MOA를 맺고 수소 기반 감축 실적의 배출권 전환 시범사업 추진', en:'Under an MOA with Hedz, BelowZero is piloting the conversion of hydrogen-based reductions into carbon credits' },
+      { ko:'전시·공연 폐기물 재활용 프로젝트 ‘라운더(Rounder)’와도 협력', en:'Also working with “Rounder”, a project that recycles exhibition and performance waste' },
+      { ko:'향후 자발적 탄소시장(VCM)의 표준 감축 방법론으로 자리 잡을 가능성 전망', en:'Expected to become a standard reduction methodology for the voluntary carbon market' }
+    ],
+    quotes: [
+      { ko:'고물상은 자원순환의 가장 중요한 출발점이자 취약계층과 고령층이 다수 종사하는 현장', en:'Scrap yards are the most important starting point of resource circulation, and a workplace for many vulnerable and elderly people.', by:{ ko:'이태호 빌로우제로 대표', en:'Taeho Lee, CEO, BelowZero' } },
+      { ko:'재활용 산업 현장에서 이루어지는 개별 활동이 그동안 제대로 평가받지 못했다', en:'The individual work done on the ground in the recycling industry has never been properly valued.', by:{ ko:'선우태웅 전국고물상연합회 기획실장', en:'Planning Director, National Scrap Dealers Association' } }
+    ]
+  }
+];
+
+var EXT_ICON = '<svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M4.5 2.5h5v5M9.5 2.5 3 9" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>';
+var WD = { ko:['일','월','화','수','목','금','토'], en:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'] };
+var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function isHttp(u){ return typeof u === 'string' && /^https?:\/\//i.test(u); }
+function extLink(cls, href, label){
+  var a = el('a', cls);
+  if (isHttp(href)){ a.href = href; a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+  a.appendChild(document.createTextNode(label + ' '));
+  a.insertAdjacentHTML('beforeend', EXT_ICON);
+  return a;
+}
+/* 'YYYY-MM-DD' is a calendar date in KST; read it as such, never through local time */
+function dayLabel(d){
+  var y = +d.slice(0, 4), m = +d.slice(5, 7), dd = +d.slice(8, 10);
+  var w = new Date(Date.UTC(y, m - 1, dd)).getUTCDay();
+  return LANG === 'ko' ? (m + '.' + dd + ' (' + WD.ko[w] + ')') : (WD.en[w] + ' ' + dd + ' ' + MON[m - 1]);
+}
+function kstToday(){ return new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); }
+
+function renderPress(){
+  var host = $('#pressList');
+  if (!host) return;
+  host.textContent = '';
+  $('#pressCount').textContent = LANG === 'ko' ? ('총 ' + PRESS.length + '건') : (PRESS.length + ' articles');
+  PRESS.forEach(function(p){
+    var card = el('article', 'press-card');
+
+    var meta = el('div', 'press-meta');
+    meta.appendChild(el('span', 'press-date', p.date.replace(/-/g, '.')));
+    meta.appendChild(el('span', 'press-out', L(p.outlet)));
+    if (p.by && p.by[LANG]) meta.appendChild(el('span', 'press-by', p.by[LANG]));
+    var who = el('div', 'press-who');
+    p.who.forEach(function(w){ who.appendChild(el('span', 'tag', L(w))); });
+    meta.appendChild(who);
+    card.appendChild(meta);
+
+    var body = el('div', 'press-body');
+    var h = el('h3', 'press-h');
+    var a = el('a', null, L(p.title));
+    if (isHttp(p.url)){ a.href = p.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+    h.appendChild(a);
+    body.appendChild(h);
+    body.appendChild(el('p', 'press-sum', L(p.summary)));
+
+    var ul = el('ul', 'press-pts');
+    p.points.forEach(function(pt){ ul.appendChild(el('li', null, L(pt))); });
+    body.appendChild(ul);
+
+    if (p.quotes && p.quotes.length){
+      var qs = el('div', 'press-qs');
+      p.quotes.forEach(function(q){
+        var bq = el('blockquote', 'press-q', '“' + L(q) + '”');
+        bq.appendChild(el('cite', null, '— ' + L(q.by)));
+        qs.appendChild(bq);
+      });
+      body.appendChild(qs);
+    }
+
+    var links = el('div', 'press-links');
+    links.appendChild(extLink('btn btn-sm', p.url, LANG === 'ko' ? '기사 원문 보기' : 'Read the article'));
+    if (p.alt) links.appendChild(extLink('btn btn-sm', p.alt.url, L(p.alt.label)));
+    body.appendChild(links);
+
+    card.appendChild(body);
+    host.appendChild(card);
+  });
+}
+
+var NEWS_CAT = 'all';
+var NEWS_DAYS = 3;
+var CAT_LABEL = { circular:{ ko:'자원순환·고물상', en:'Circular' }, env:{ ko:'환경·기후', en:'Environment' } };
+
+function renderFeed(){
+  var list = $('#feedList');
+  if (!list) return;
+  var data = window.SG_NEWS;
+  var days = data && Array.isArray(data.days) ? data.days : [];
+  list.textContent = '';
+
+  /* status line */
+  var st = $('#feedStatus');
+  st.textContent = '';
+  st.className = 'feed-status';
+  if (data && data.updated){
+    var u = String(data.updated);
+    var ageDays = (Date.now() - Date.parse(u)) / 86400e3;
+    if (ageDays > 2) st.classList.add('stale');
+    st.appendChild(el('i'));
+    var stamp = u.slice(0, 10).replace(/-/g, '.') + ' ' + u.slice(11, 16) + ' KST';
+    st.appendChild(el('span', null,
+      (LANG === 'ko' ? '최근 업데이트 ' : 'Last updated ') + stamp +
+      (ageDays > 2 ? (LANG === 'ko' ? ' · 업데이트 지연 중' : ' · update delayed')
+                   : (LANG === 'ko' ? ' · 매일 오전 7시 자동 갱신' : ' · refreshed daily at 07:00 KST'))));
+  }
+
+  var shown = 0, visibleDays = 0, today = kstToday();
+  days.forEach(function(d){
+    var items = (d.items || []).filter(function(it){ return NEWS_CAT === 'all' || it.cat === NEWS_CAT; });
+    if (!items.length) return;
+    visibleDays++;
+    if (visibleDays > NEWS_DAYS) return;
+    var box = el('div', 'feed-day');
+    var dh = el('div', 'feed-dh' + (d.date === today ? ' today' : ''));
+    var left = el('span');
+    left.appendChild(el('b', null, dayLabel(d.date)));
+    if (d.date === today) left.appendChild(document.createTextNode(LANG === 'ko' ? '  오늘' : '  today'));
+    dh.appendChild(left);
+    dh.appendChild(el('span', null, LANG === 'ko' ? (items.length + '건') : (items.length + (items.length > 1 ? ' items' : ' item'))));
+    box.appendChild(dh);
+
+    items.forEach(function(it){
+      var a = el('a', 'feed-item');
+      if (isHttp(it.url)){ a.href = it.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+      a.appendChild(el('span', 'tag' + (it.cat === 'circular' ? ' ok' : ''), L(CAT_LABEL[it.cat] || CAT_LABEL.env)));
+      var main = el('span', 'feed-main');
+      main.appendChild(el('span', 'feed-t', it.title));
+      if (it.excerpt) main.appendChild(el('span', 'feed-x', it.excerpt));
+      a.appendChild(main);
+      var src = el('span', 'feed-s');
+      src.appendChild(el('b', null, it.source || ''));
+      var p = String(it.published || '');
+      src.appendChild(el('span', null, p.length >= 16 ? (+p.slice(5, 7) + '.' + +p.slice(8, 10) + ' ' + p.slice(11, 16)) : ''));
+      a.appendChild(src);
+      box.appendChild(a);
+      shown++;
+    });
+    list.appendChild(box);
+  });
+
+  if (!shown){
+    list.appendChild(el('div', 'empty', days.length
+      ? (LANG === 'ko' ? '이 분류의 기사가 아직 없습니다.' : 'No articles in this category yet.')
+      : (LANG === 'ko' ? '뉴스 데이터를 불러오지 못했습니다. data/news.js 파일을 확인해 주세요.' : 'News data could not be loaded (data/news.js).')));
+  }
+
+  var more = $('#feedMore');
+  var rest = visibleDays - NEWS_DAYS;
+  more.hidden = rest <= 0;
+  if (rest > 0) $('#feedMoreBtn').textContent = LANG === 'ko' ? ('이전 기사 더 보기 (' + rest + '일)') : ('Show earlier days (' + rest + ')');
+
+  var srcs = data && Array.isArray(data.sources) ? data.sources.join(', ') : '';
+  $('#feedNote').textContent = LANG === 'ko'
+    ? '기사 제목과 발췌문은 각 언론사가 공개한 RSS 피드에서 매일 자동으로 골라 오며, 저작권은 해당 언론사에 있습니다. 항목을 누르면 원문으로 이동합니다.' + (srcs ? ' 수집처: ' + srcs + '.' : '')
+    : 'Headlines and excerpts are picked automatically each day from publishers’ public RSS feeds and shown in the original Korean; copyright remains with each publisher. Select an item to open the original.' + (srcs ? ' Sources: ' + srcs + '.' : '');
+}
+
+$$('#feedSeg button').forEach(function(b){
+  b.addEventListener('click', function(){
+    NEWS_CAT = b.dataset.cat; NEWS_DAYS = 3;
+    $$('#feedSeg button').forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
+    renderFeed();
+  });
+});
+if ($('#feedMoreBtn')) $('#feedMoreBtn').addEventListener('click', function(){ NEWS_DAYS += 7; renderFeed(); });
+
+function renderNews(){
+  var v = $('#view-news');
+  if (!v || v.hidden) return;
+  renderPress(); renderFeed();
+}
+
 /* ---------- render orchestration & boot ---------- */
 var lastLayerLang = null;
 function renderAll(){
@@ -3823,6 +4185,7 @@ function renderAll(){
   renderSankey(); renderSelfSuff();
   C3D.ensure();
   renderMarket();
+  renderNews();
   if (window.__calcRun) window.__calcRun();
 }
 
@@ -3838,7 +4201,7 @@ window.addEventListener('resize', function(){
     if (saved === 'ko' || saved === 'en') LANG = saved;
   } catch (e) {}
   var hash = (location.hash || '').replace('#', '');
-  var valid = ['home','company','tech','service','data','contact'];
+  var valid = ['home','company','tech','service','data','news','contact'];
 
   if (!loadState()) { S.hist = []; }
   seedHistory();
