@@ -18,6 +18,22 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&display=swap">
+<script>
+/* First screen: choose REBREATHE or STARGROUND — the same gate rebreathe.net opens with.
+   Decided before first paint so the page never flashes underneath. It is skipped when this
+   tab already chose Starground, when a section is linked directly (#company, #news …), or when
+   the visitor arrives from rebreathe.net having already picked Starground there.
+   ?gate=1 always shows it; ?gate=0 never does. */
+(function(){
+  var q = location.search, show;
+  try {
+    show = /[?&]gate=1/.test(q) || (!/[?&]gate=0/.test(q) && location.hash.length < 2 &&
+      sessionStorage.getItem('sg-gate') !== 'starground' &&
+      !/^https?:\/\/(www\.)?rebreathe\.net/i.test(document.referrer));
+  } catch (e) { show = false; }
+  document.documentElement.classList.add(show ? 'gate-open' : 'gate-skip');
+})();
+</script>
 <style>
 /* ============================================================
    STARGROUND — design tokens
@@ -969,6 +985,57 @@ body{font-size:17px}
 .story-sign{font-size:15px} .story-sign b{font-size:18px}
 .story-fig figcaption b{font-size:16.5px}
 .trusted-h .d4{font-size:clamp(26px,3vw,38px)}
+/* ============================================================
+   First screen — REBREATHE | STARGROUND
+   Mirrors the gate on rebreathe.net: two halves, one per company,
+   an "or" seal on the seam, language switch top right. Stacks on phones.
+   ============================================================ */
+.sr-only{position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0}
+.gate{display:none}
+html.gate-open .gate,.gate.is-leaving{position:fixed; inset:0; z-index:1000; display:grid; grid-template-columns:1fr 1fr}
+html.gate-open,html.gate-open body{overflow:hidden}
+.gate:focus{outline:none}
+.gate.is-leaving{opacity:0; pointer-events:none; transition:opacity .45s}
+.gate__side{
+  position:relative; overflow:hidden; display:flex; flex-direction:column; align-items:center; justify-content:center;
+  gap:12px; margin:0; padding:56px 28px; border:0; border-radius:0; font:inherit; text-align:center; text-decoration:none; cursor:pointer;
+}
+.gate__side--rebreathe{background:radial-gradient(circle at 50% 40%, #FFFFFF 0%, #F6F7FA 58%, #ECEFF4 100%); color:#232C5C}
+.gate__side--starground{background:radial-gradient(circle at 50% 40%, #2C8BF3 0%, #1667E8 44%, #0B3CB4 100%); color:#FFFFFF}
+.gate__side:focus-visible{outline:3px solid #2F97E0; outline-offset:-12px}
+.gate__side--starground:focus-visible{outline-color:#FFFFFF}
+.gate__logo{display:grid; place-items:center; width:clamp(104px,13vw,168px); aspect-ratio:1/1; margin-bottom:10px; transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.gate__logo img,.gate__logo svg{display:block; width:100%; height:100%; object-fit:contain}
+.gate__side--starground .gate__logo svg{filter:drop-shadow(0 0 22px rgba(255,255,255,.45))}
+.gate__side:hover .gate__logo,.gate__side:focus-visible .gate__logo{transform:scale(1.07)}
+.gate__name{font-size:clamp(26px,2.9vw,38px); font-weight:900; letter-spacing:.06em; line-height:1.1}
+.gate__side--starground .gate__name{font-family:var(--mono); font-weight:700; font-style:italic; letter-spacing:.14em}
+.gate__desc{font-size:16px; font-weight:500; opacity:.75}
+.gate__side--starground .gate__desc{opacity:.85}
+.gate__go{margin-top:14px; padding:12px 24px; border-radius:999px; font-size:15px; font-weight:700; transition:background .2s, color .2s, border-color .2s}
+.gate__side--rebreathe .gate__go{background:#232C5C; color:#FFFFFF; border:1px solid #232C5C}
+.gate__side--rebreathe:hover .gate__go{background:#2F97E0; border-color:#2F97E0}
+.gate__side--starground .gate__go{color:#FFFFFF; border:1px solid rgba(255,255,255,.75)}
+.gate__side--starground:hover .gate__go{background:#FFFFFF; color:var(--ember-ink); border-color:#FFFFFF}
+.gate__or{
+  position:absolute; left:50%; top:50%; z-index:2; transform:translate(-50%,-50%); display:grid; place-items:center;
+  width:54px; height:54px; border-radius:50%; background:#FFFFFF; color:#232C5C; font-size:13.5px; font-weight:700;
+  box-shadow:0 6px 20px rgba(10,15,18,.28); pointer-events:none;
+}
+.gate__lang{position:absolute; top:18px; right:18px; z-index:3; display:flex; gap:2px; padding:3px; border-radius:999px; background:rgba(255,255,255,.94); box-shadow:0 2px 10px rgba(10,15,18,.18)}
+.gate__lang .langbtn{border:0; border-radius:999px; padding:6px 12px; background:transparent; font-family:var(--sans); font-size:13px; font-weight:700; letter-spacing:0; color:#4B5163}
+.gate__lang .langbtn+.langbtn{border-left:0}
+.gate__lang .langbtn[aria-pressed="true"]{background:#232C5C; color:#FFFFFF}
+.gate__lang .langbtn:focus-visible{outline:2px solid #2F97E0; outline-offset:2px}
+@media (max-width:720px){
+  html.gate-open .gate,.gate.is-leaving{grid-template-columns:1fr; grid-template-rows:1fr 1fr}
+  .gate__side{padding:36px 20px; gap:8px}
+  .gate__logo{width:92px; margin-bottom:4px}
+  .gate__go{margin-top:8px}
+}
+@media (prefers-reduced-motion:reduce){ .gate.is-leaving,.gate__logo,.gate__go{transition:none} }
+@media print{ .gate{display:none !important} }
+
 /* 3D stage captions */
 .hud-k{font-size:10px} .hud-r span{font-size:10px} .hud-r b{font-size:17px} .lg3{font-size:10px}
 html[data-lang="ko"] :is(.hud-k,.hud-r span,.lg3){font-size:12px}
@@ -978,6 +1045,37 @@ html[data-lang="ko"] .lbl3{font-size:11.5px}
 </style>
 </head>
 <body>
+<!-- ============================ FIRST SCREEN: REBREATHE | STARGROUND ============================ -->
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+  <h2 class="sr-only" id="gateTitle" data-ko="어느 사이트로 갈까요?" data-en="Which site would you like to visit?">어느 사이트로 갈까요?</h2>
+
+  <a class="gate__side gate__side--rebreathe" href="https://www.rebreathe.net/?gate=0">
+    <span class="gate__logo"><img src="assets/gate/rebreathe-icon.webp" alt="" width="168" height="168"></span>
+    <span class="gate__name">REBREATHE</span>
+    <span class="gate__desc" data-ko="AI 기반 아동 멘탈케어 플랫폼" data-en="AI-powered mental care platform for children">AI 기반 아동 멘탈케어 플랫폼</span>
+    <span class="gate__go" data-ko="리브리드로 이동 ↗" data-en="Go to Rebreathe ↗">리브리드로 이동 ↗</span>
+  </a>
+
+  <button class="gate__side gate__side--starground" id="gateStarground" type="button">
+    <span class="gate__logo">
+      <svg viewBox="0 0 32 32" width="168" height="168" aria-hidden="true">
+        <ellipse cx="16" cy="16" rx="13" ry="5.6" fill="none" stroke="#FFFFFF" stroke-width="1.6" transform="rotate(-16 16 16)"/>
+        <circle cx="16" cy="16" r="2.6" fill="#FFFFFF"/>
+      </svg>
+    </span>
+    <span class="gate__name">STARGROUND</span>
+    <span class="gate__desc" data-ko="탄소데이터 신뢰 플랫폼" data-en="Carbon data trust platform">탄소데이터 신뢰 플랫폼</span>
+    <span class="gate__go" data-ko="사이트 보기" data-en="Enter site">사이트 보기</span>
+  </button>
+
+  <span class="gate__or" aria-hidden="true" data-ko="또는" data-en="or">또는</span>
+
+  <div class="gate__lang" role="group" aria-label="Language">
+    <button type="button" class="langbtn" data-lang="ko" aria-pressed="true" lang="ko">한국어</button>
+    <button type="button" class="langbtn" data-lang="en" aria-pressed="false" lang="en">EN</button>
+  </div>
+</div>
+
 <header class="topbar">
   <div class="shell topbar-in">
     <button class="brand" data-goto="home" aria-label="STARGROUND home">
@@ -2197,6 +2295,39 @@ function gotoSub(sub){
   renderAll();
 }
 $$('.subtab').forEach(function(t){ t.addEventListener('click', function(){ gotoSub(t.dataset.sub); }); });
+
+/* First screen (REBREATHE | STARGROUND). Whether it shows is decided in <head> (html.gate-open).
+   Choosing Starground lifts it and it stays away for the rest of this tab; the Rebreathe half is
+   a plain link to rebreathe.net. Escape also means "stay here". Focus is held inside while open. */
+(function gateInit(){
+  var gate = $('#gate'), root = document.documentElement;
+  if (!gate) return;
+  if (!root.classList.contains('gate-open')){ gate.hidden = true; return; }
+  var closed = false;
+  function closeGate(){
+    if (closed) return;
+    closed = true;
+    try { sessionStorage.setItem('sg-gate', 'starground'); } catch (e) { /* private mode */ }
+    gate.classList.add('is-leaving');
+    root.classList.remove('gate-open');
+    root.classList.add('gate-skip');
+    var finish = function(){ gate.hidden = true; gate.classList.remove('is-leaving'); };
+    if (REDUCED) finish(); else setTimeout(finish, 500);
+    var brand = $('.topbar .brand');
+    if (brand) brand.focus({ preventScroll:true });
+  }
+  $('#gateStarground').addEventListener('click', closeGate);
+  gate.addEventListener('keydown', function(e){
+    if (e.key === 'Escape'){ e.preventDefault(); closeGate(); return; }
+    if (e.key !== 'Tab') return;
+    var items = gate.querySelectorAll('button, a[href]');
+    var first = items[0], last = items[items.length - 1];
+    if (e.shiftKey && (document.activeElement === first || document.activeElement === gate)){ e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+  });
+  gate.setAttribute('tabindex', '-1');
+  gate.focus({ preventScroll:true });
+})();
 
 /* ---------- 2. hero: sky field ----------
    Soft light drifting over the blue hero (large blurred blooms), a few
