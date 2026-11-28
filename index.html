@@ -4218,7 +4218,8 @@ function renderPress(){
 }
 
 var NEWS_CAT = 'all';
-var NEWS_DAYS = 3;
+/* the briefing shows the latest morning's 4–5 picks; earlier days open on request */
+var NEWS_DAYS = 1;
 var CAT_LABEL = { circular:{ ko:'자원순환·고물상', en:'Circular' }, env:{ ko:'환경·기후', en:'Environment' } };
 
 function renderFeed(){
@@ -4304,7 +4305,7 @@ function renderFeed(){
 
 $$('#feedSeg button').forEach(function(b){
   b.addEventListener('click', function(){
-    NEWS_CAT = b.dataset.cat; NEWS_DAYS = 3;
+    NEWS_CAT = b.dataset.cat; NEWS_DAYS = 1;
     $$('#feedSeg button').forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
     renderFeed();
   });
