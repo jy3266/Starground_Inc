@@ -158,7 +158,7 @@ function safeUrl(u){
 async function get(url, headers = {}){
   const r = await fetch(url, {
     signal: AbortSignal.timeout(20000),
-    headers: { 'user-agent': 'Mozilla/5.0 (compatible; StargroundNewsBot/1.0; +https://jy3266.github.io/Starground_Inc/)', ...headers },
+    headers: { 'user-agent': 'Mozilla/5.0 (compatible; StargroundNewsBot/1.0; +https://starground.cloud/)', ...headers },
   });
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   const buf = Buffer.from(await r.arrayBuffer());

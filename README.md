@@ -3,6 +3,20 @@
 주식회사 스타그라운드(STARGROUND Co., Ltd.) 공식 소개 웹사이트.
 Digital Twin & Blockchain-Based Carbon Emission Management Platform.
 
+**주소: https://starground.cloud/** — GitHub Pages(main 브랜치 루트)에서 서비스합니다.
+
+## 도메인 (starground.cloud)
+
+DNS는 Squarespace Domains에서 관리합니다. GitHub Pages로 연결하는 레코드:
+
+| 호스트 | 유형 | 값 |
+|---|---|---|
+| @ | A | 185.199.108.153 · 185.199.109.153 · 185.199.110.153 · 185.199.111.153 |
+| @ | AAAA | 2606:50c0:8000::153 · 2606:50c0:8001::153 · 2606:50c0:8002::153 · 2606:50c0:8003::153 |
+| www | CNAME | jy3266.github.io |
+
+저장소 Settings → Pages의 Custom domain은 `starground.cloud`, *Enforce HTTPS* 켬. www로 들어오면 GitHub가 starground.cloud로 넘겨 줍니다.
+
 ## 구성
 
 - **단일 파일 정적 사이트** — `index.html` 하나로 동작합니다. 빌드 도구, 번들러, 외부 런타임 의존성이 없습니다. 뉴스 탭의 데일리 브리핑만 `data/news.js`를 함께 읽습니다.
