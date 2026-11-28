@@ -13,7 +13,7 @@ Digital Twin & Blockchain-Based Carbon Emission Management Platform.
 
 | 탭 | 내용 |
 |---|---|
-| 홈 | 문제 정의, STARGROUND OS 4계층 솔루션, 경쟁 포지션, 시장 규모 |
+| 홈 | 문제 정의, STARGROUND OS 4계층 솔루션, 경쟁 포지션, 시장 규모, 함께하는 기관(Trusted by) 로고 |
 | 회사소개 | 회사 개요, 주주 구성, 팀, 연혁, 성장 로드맵, 투자 계획 |
 | 기술 | 4계층 아키텍처, Carbon Schema, MRV Object, Proof Token, 국제표준 매핑 |
 | 서비스 | Basic / Professional / Enterprise 플랜, 월 청구액 계산기 |

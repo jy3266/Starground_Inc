@@ -624,6 +624,21 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
 }
 
 /* ============================================================
+   Trusted by — partner logos at the foot of the home view
+   ============================================================ */
+.trusted{border-top:1px solid var(--line-soft); background:var(--ground-2); padding-block:clamp(38px,5vw,64px)}
+.trusted-h{display:flex; flex-direction:column; gap:10px; margin-bottom:clamp(18px,2.6vw,28px)}
+.logos{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:1px; background:var(--line-soft); border:1px solid var(--line-soft); border-radius:var(--r2); overflow:hidden}
+.logos li{background:var(--ground-2); display:flex}
+.logos a{flex:1; display:grid; place-items:center; height:clamp(92px,9vw,112px); padding:14px 18px; transition:background .2s var(--ease)}
+.logos a:hover,.logos a:focus-visible{background:var(--panel)}
+/* every mark is shown as a single-colour silhouette so six different brand palettes read as one row on the dark ground */
+.logos img{display:block; height:var(--h,28px); width:auto; max-width:100%; object-fit:contain; filter:brightness(0) invert(1); opacity:.58; transition:opacity .2s var(--ease)}
+.logos a:hover img,.logos a:focus-visible img{opacity:1}
+@media (max-width:900px){ .logos{grid-template-columns:repeat(3,minmax(0,1fr))} }
+@media (max-width:520px){ .logos{grid-template-columns:repeat(2,minmax(0,1fr))} .logos img{height:calc(var(--h,28px) * .86)} }
+
+/* ============================================================
    News — press coverage & daily briefing
    ============================================================ */
 .sub-head{display:flex; align-items:flex-end; justify-content:space-between; gap:14px; flex-wrap:wrap; margin-bottom:18px}
@@ -923,6 +938,23 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
       </div>
     </div>
     <p class="src mt" data-ko="출처 — 한국기후변화연구원 · 환경부 K-ETS 통계 2024, McKinsey · MarketsandMarkets 2024" data-en="Sources — Korea Research Institute on Climate Change · MoE K-ETS statistics 2024; McKinsey · MarketsandMarkets 2024">출처 — 한국기후변화연구원 · 환경부 K-ETS 통계 2024, McKinsey · MarketsandMarkets 2024</p>
+  </div>
+
+  <div class="trusted" aria-labelledby="trustedTitle">
+    <div class="shell">
+      <div class="trusted-h">
+        <p class="eyebrow">Trusted by</p>
+        <h2 class="d4" id="trustedTitle" data-ko="스타그라운드와 함께하는 기관" data-en="Organisations working with STARGROUND">스타그라운드와 함께하는 기관</h2>
+      </div>
+      <ul class="logos">
+        <li><a href="https://www.belowzero.kr/" target="_blank" rel="noopener noreferrer" title="㈜빌로우제로 BelowZero"><img src="assets/partners/belowzero.png" alt="㈜빌로우제로 BelowZero" width="166" height="39" style="--h:27px" loading="lazy"></a></li>
+        <li><a href="http://kfrc.kr/" target="_blank" rel="noopener noreferrer" title="사단법인 전국고물상연합회"><img src="assets/partners/kfrc.png" alt="사단법인 전국고물상연합회" width="300" height="40" style="--h:21px" loading="lazy"></a></li>
+        <li><a href="https://mcee.go.kr/home/web/main.do" target="_blank" rel="noopener noreferrer" title="기후에너지환경부"><img src="assets/partners/mcee.svg" alt="기후에너지환경부" width="285" height="55" style="--h:31px" loading="lazy"></a></li>
+        <li><a href="https://www.nyu.edu/" target="_blank" rel="noopener noreferrer" title="New York University"><img src="assets/partners/nyu.svg" alt="New York University" width="68" height="24" style="--h:25px" loading="lazy"></a></li>
+        <li><a href="https://www.skku.edu/skku/index.do" target="_blank" rel="noopener noreferrer" title="성균관대학교 Sungkyunkwan University"><img src="assets/partners/skku.png" alt="성균관대학교 Sungkyunkwan University" width="190" height="45" style="--h:33px" loading="lazy"></a></li>
+        <li><a href="https://cclim.org/" target="_blank" rel="noopener noreferrer" title="사단법인 끌림"><img src="assets/partners/cclim.svg" alt="사단법인 끌림" width="214" height="122" style="--h:58px" loading="lazy"></a></li>
+      </ul>
+    </div>
   </div>
 
 </section>
