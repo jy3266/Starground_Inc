@@ -12,37 +12,42 @@
 <meta property="og:site_name" content="STARGROUND">
 <meta property="og:url" content="https://starground.cloud/">
 <link rel="canonical" href="https://starground.cloud/">
-<meta name="theme-color" content="#F7F7F4">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230A0F12'/><ellipse cx='16' cy='16' rx='12' ry='5.5' fill='none' stroke='%23E8913C' stroke-width='2' transform='rotate(-16 16 16)'/></svg>">
+<meta name="theme-color" content="#1667E8">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231667E8'/><ellipse cx='16' cy='16' rx='12' ry='5.5' fill='none' stroke='%23FFFFFF' stroke-width='2' transform='rotate(-16 16 16)'/><circle cx='16' cy='16' r='2.6' fill='%23FFFFFF'/></svg>">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&display=swap">
 <style>
 /* ============================================================
    STARGROUND — design tokens
-   One committed visual world: a daylight horizon — warm paper ground,
-   white working surfaces, ember as the single accent.
+   One committed visual world: open sky over clean water — white and
+   pale-sky grounds, deep navy ink, one vivid ocean-blue accent.
    Every color is painted explicitly; nothing theme-conditional.
    The 3D carbon stage stays a black projection surface (see .pane3d).
+   (The accent keeps its historical token name, --ember.)
    ============================================================ */
 :root{
   color-scheme: light;
 
-  --ground:      #F7F7F4;
-  --ground-2:    #EFF0EC;
+  --ground:      #FFFFFF;
+  --ground-2:    #F1F6FD;   /* pale-sky band */
   --panel:       #FFFFFF;
-  --raise:       #F1F2EE;
-  --raise-2:     #E7E9E4;
-  --line:        #D3D8D4;
-  --line-soft:   #E2E5E1;
+  --raise:       #F3F7FC;
+  --raise-2:     #E6EEF9;
+  --line:        #D3DEEC;
+  --line-soft:   #E5ECF5;
 
-  --ink:         #12191C;
-  --ink-2:       #3B474D;
-  --ink-3:       #5E6B71;
-  --ink-4:       #85919A;
+  --ink:         #0C1830;   /* deep navy */
+  --ink-2:       #27354F;   /* body copy        ≈ 12:1 on white */
+  --ink-3:       #45536D;   /* secondary labels ≈ 7.6:1 */
+  --ink-4:       #64728A;   /* faint captions   ≈ 4.8:1 */
 
-  --ember:       #C8661A;
-  --ember-dim:   #E7B58A;
-  --ember-wash:  rgba(200,102,26,.08);
+  --ember:       #1667E8;   /* ocean blue accent */
+  --ember-ink:   #0D53C6;   /* accent for small text (≥ 6:1) */
+  --ember-dim:   #A9C7F5;
+  --ember-wash:  rgba(22,103,232,.08);
+  --sky:         #39B5F2;
   --proof:       #0F8B71;
   --proof-wash:  rgba(15,139,113,.08);
 
@@ -56,10 +61,13 @@
   --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181;
   --s6:#9085e9; --s7:#e66767; --s8:#5f7d8c;
 
-  --sans:"IBM Plex Sans KR",-apple-system,BlinkMacSystemFont,"Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --sans:"Pretendard Variable",Pretendard,"IBM Plex Sans KR",-apple-system,BlinkMacSystemFont,"Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;
+  /* Hangul inside mono runs falls through to the Korean sans, not a random system face */
+  --mono:"IBM Plex Mono","Pretendard Variable",Pretendard,"IBM Plex Sans KR",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
 
-  --r:3px; --r2:6px;
+  --r:10px; --r2:18px;
+  --shadow:0 1px 2px rgba(12,24,48,.04), 0 10px 30px rgba(22,80,170,.07);
+  --shadow-up:0 2px 4px rgba(12,24,48,.05), 0 18px 44px rgba(22,80,170,.13);
   --shell:1240px;
   --ease:cubic-bezier(.22,.61,.36,1);
 }
@@ -76,7 +84,7 @@ img{max-width:100%}
 button,input,select,textarea{font:inherit; color:inherit}
 a{color:inherit; text-decoration:none}
 :focus-visible{outline:2px solid var(--ember); outline-offset:2px; border-radius:2px}
-::selection{background:var(--ember); color:#0A0F12}
+::selection{background:var(--ember); color:#FFFFFF}
 
 /* ---------- type ---------- */
 .eyebrow{
@@ -146,7 +154,7 @@ h1,h2,h3,h4,p,li,td,th,span,.lead,.body-sm,.stat-k,.layer-t,.layer-s,.mod span,.
 }
 .langbtn+.langbtn{border-left:1px solid var(--line)}
 .langbtn:hover{color:var(--ink)}
-.langbtn[aria-pressed="true"]{background:var(--ember); color:#0A0F12}
+.langbtn[aria-pressed="true"]{background:var(--ember); color:#FFFFFF}
 
 /* ---------- hero ---------- */
 .hero{position:relative; padding-block:clamp(60px,10vw,124px) clamp(38px,5.4vw,60px); overflow:hidden}
@@ -154,8 +162,8 @@ h1,h2,h3,h4,p,li,td,th,span,.lead,.body-sm,.stat-k,.layer-t,.layer-s,.mod span,.
 .hero-bg canvas{width:100%; height:100%; display:block}
 .hero-grad{
   position:absolute; inset:0; pointer-events:none; z-index:1;
-  background:radial-gradient(118% 76% at 74% 10%, rgba(232,145,60,.17), transparent 60%),
-             linear-gradient(180deg, transparent 58%, var(--ground) 100%);
+  background:radial-gradient(70% 60% at 12% 18%, rgba(255,255,255,.16), transparent 62%),
+             linear-gradient(180deg, transparent 72%, rgba(8,40,120,.18) 100%);
 }
 .hero-in{position:relative; z-index:2; display:flex; flex-direction:column; gap:24px; max-width:940px}
 .hero .thin{font-weight:300; color:var(--ink-2); display:block; font-size:clamp(18px,2.3vw,29px); line-height:1.4; letter-spacing:-.02em; margin-top:14px}
@@ -314,7 +322,7 @@ hr.hair{border:0; border-top:1px solid var(--line-soft); margin:0}
   content:""; position:absolute; left:-4.5px; top:6px; width:8px; height:8px; border-radius:50%;
   background:var(--ground); border:1px solid var(--ink-4);
 }
-.tl.key::before{background:var(--ember); border-color:var(--ember); box-shadow:0 0 0 3px rgba(232,145,60,.18)}
+.tl.key::before{background:var(--ember); border-color:var(--ember); box-shadow:0 0 0 3px rgba(22,103,232,.18)}
 .tl-d{font-family:var(--mono); font-size:11px; color:var(--ink-3); letter-spacing:.06em}
 .tl-t{font-size:13.5px; margin-top:3px; color:var(--ink-2)}
 .tl.key .tl-t{color:var(--ink); font-weight:600}
@@ -357,7 +365,7 @@ img.avatar{object-fit:cover; object-position:50% 30%}
 
 /* plans */
 .plan{position:relative; display:flex; flex-direction:column; gap:16px}
-.plan.feature{border-color:var(--ember-dim); background:linear-gradient(180deg,rgba(232,145,60,.05),transparent 40%)}
+.plan.feature{border-color:var(--ember-dim); background:linear-gradient(180deg,rgba(22,103,232,.06),transparent 40%)}
 .plan-price{font-family:var(--mono); font-size:30px; font-weight:600; letter-spacing:-.04em; line-height:1}
 .plan-price small{font-size:13px; font-weight:400; color:var(--ink-3); letter-spacing:0}
 .plan ul{margin:0; padding:0; list-style:none; display:flex; flex-direction:column; gap:9px}
@@ -749,6 +757,159 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
   .feed-x{-webkit-line-clamp:1}
 }
 
+/* ============================================================
+   Readability layer
+   Larger type, darker inks, and every small label that can carry
+   Hangul set in the Korean sans: the mono face's wide tracking pulls
+   Korean syllables apart ("데 이 터 출 처").
+   ============================================================ */
+body{font-size:16px; line-height:1.7}
+.lead{font-size:clamp(16px,1.5vw,18.5px); font-weight:400; color:var(--ink-2); line-height:1.75}
+.hero .thin{font-weight:400; color:var(--ink-2)}
+.quote{font-weight:400}
+.body-sm{font-size:14.5px; line-height:1.72}
+.navtab{font-size:14.5px; color:var(--ink-2)}
+.navtab:hover,.navtab[aria-selected="true"]{color:var(--ink)}
+.eyebrow{font-size:12px; color:var(--ink-3)}
+.src{font-size:12px; color:var(--ink-3); line-height:1.7}
+.pane-t{font-size:15px}
+.pane-s{font-size:12px; color:var(--ink-3)}
+.tick-k{font-size:11.5px; color:var(--ink-3)}
+.tick-d{font-size:12px; color:var(--ink-3)}
+.stat-k{font-size:13.5px}
+.stat-n{font-size:12px; color:var(--ink-3)}
+.live-k{font-size:13px; color:var(--ink-3)}
+.live-u{font-size:11.5px; color:var(--ink-3)}
+.tag{font-size:11px}
+.tag.hot{color:var(--ember-ink)}
+.tag.ok{color:#0A6B57}
+.tbl{font-size:14px}
+.tbl th{font-size:11px; color:var(--ink-3)}
+.tbl td{color:var(--ink-2)}
+.tbl.compact td,.tbl.compact th{font-size:13px}
+.field label{font-size:11.5px; color:var(--ink-3)}
+.inp{font-size:14.5px}
+.layer-t{font-size:16px} .layer-s{font-size:13.5px; color:var(--ink-3)} .layer-n{color:var(--ember-ink)}
+.mod b{font-size:14px} .mod span{font-size:13px; color:var(--ink-3)}
+.flowstep b{font-size:14px} .flowstep span{font-size:12.5px; color:var(--ink-3)}
+.step-t{font-size:14px} .step-s{font-size:12.5px; color:var(--ink-3)} .step-n{font-size:11px}
+.tl-d{font-size:12px} .tl-t{font-size:14.5px}
+.person li{font-size:13.5px} .plan li{font-size:13.5px}
+.avatar{color:var(--ember-ink)}
+.legend .lg{font-size:12.5px}
+.chart text{font-size:11px} .chart .lbl{font-size:11.5px; fill:var(--ink-2)} .chart .lbl-em{font-size:11.5px}
+.krmap .plabel{font-size:10px}
+.demo-banner{font-size:13.5px}
+.empty{font-size:13.5px; color:var(--ink-3)}
+.book-h{font-size:10.5px; color:var(--ink-3)} .book-r{font-size:12.5px}
+.hold-s,.blk-t{color:var(--ink-3)}
+.foot-k{font-size:11.5px; color:var(--ink-3)}
+.foot-l{font-size:14px}
+.foot-b{font-size:12px; color:var(--ink-3)}
+.press-date{font-size:13px; font-weight:600; color:var(--ember-ink)}
+.press-by,.press-credit{font-size:11.5px; color:var(--ink-3)}
+.press-sum{font-size:15px}
+.press-pts li{font-size:13.5px}
+.press-q{font-size:15px}
+.press-q cite{font-size:12px; color:var(--ink-3)}
+.feed-status{font-size:13px}
+.feed-dh{font-size:12px; color:var(--ink-3)}
+.feed-dh.today b{color:var(--ember-ink)}
+.feed-t{font-size:15px}
+.feed-x{font-size:13.5px; color:var(--ink-3)}
+.feed-s{font-size:11.5px; color:var(--ink-3)}
+.feed-s b{font-size:12.5px}
+.story-text p{font-size:clamp(16px,1.35vw,17px)}
+.story-sign{font-size:14px}
+
+/* Korean mode: small labels in the Korean sans with natural spacing */
+html[data-lang="ko"] :is(.eyebrow,.src,.pane-s,.tick-k,.tick-d,.stat-n,.live-h,.live-u,.tbl th,.field label,
+  .foot-k,.foot-b,.mono-k,.step-n,.book-h,.press-by,.press-credit,.press-q cite,.feed-dh,.feed-s span,.idx,.tag,.subtab,.btn,.c3d-btn){
+  font-family:var(--sans); letter-spacing:0; text-transform:none;
+}
+html[data-lang="ko"] .chart .lbl{font-family:var(--sans)}
+/* the black 3D stage: same treatment for its HUD captions */
+html[data-lang="ko"] :is(.hud-k,.hud-r span,.lg3){font-family:var(--sans); letter-spacing:.01em; font-size:11px; text-transform:none}
+html[data-lang="ko"] .lbl3{font-family:var(--sans); letter-spacing:.02em; font-size:10.5px}
+.hud-k,.hud-r span,.lg3{color:rgba(255,255,255,.62)}
+
+/* ============================================================
+   Mood layer — open sky
+   A vivid ocean-blue hero, bold Pretendard headings, rounded surfaces
+   lifted by soft shadows, pill buttons, and pale-sky bands.
+   ============================================================ */
+body{letter-spacing:-.01em}
+h1,h2,h3,h4{font-weight:700; letter-spacing:-.03em}
+.d1{font-weight:800; letter-spacing:-.045em; line-height:1.1}
+.d2{font-weight:800; letter-spacing:-.038em; line-height:1.22}
+.d3,.d4{font-weight:700}
+
+/* top bar */
+.topbar{background:rgba(255,255,255,.92); border-bottom-color:var(--line-soft)}
+.navtab{font-weight:600}
+.navtab[aria-selected="true"]::after{height:3px; border-radius:3px}
+.brand b{color:var(--ink)}
+.langseg{border-radius:999px}
+.langbtn{padding:6px 12px}
+
+/* eyebrow: a coloured chapter marker */
+.eyebrow{color:var(--ember-ink); font-weight:700}
+.eyebrow::before{width:16px; height:2px; border-radius:2px}
+
+/* pill buttons */
+.btn{border-radius:999px; padding:12px 22px; font-weight:600; background:var(--panel); border-color:var(--line)}
+.btn:hover{background:var(--raise); border-color:var(--ember-dim)}
+.btn-p{background:var(--ember); border-color:var(--ember); color:#FFFFFF; box-shadow:0 8px 22px rgba(22,103,232,.26)}
+.btn-p:hover{background:#0F57D0; border-color:#0F57D0}
+.btn-sm{padding:8px 15px}
+.tag{border-radius:999px}
+.inp{border-radius:12px}
+
+/* surfaces: white, rounded, lifted */
+.card,.press-card,.grid,.statrow,.tbl-wrap,.console,.layers,.steps,.vsteps{border-color:var(--line-soft); box-shadow:var(--shadow)}
+.card.hoverable:hover,.press-card:hover{box-shadow:var(--shadow-up); transform:translateY(-3px); border-color:var(--line-soft)}
+.press-card{transition:box-shadow .25s var(--ease), transform .25s var(--ease)}
+.pane{background:var(--panel); border-color:var(--line-soft)}
+.pane.pane3d{background:#000; border-color:#1a2126; box-shadow:none}
+.console-bar{background:var(--ground-2)}
+.feed-item:hover{background:var(--raise)}
+.feed-thumb,.press-photo{border-radius:12px}
+.story-fig img{border-radius:24px}
+.quote{border-left-width:3px}
+
+/* hero: full-bleed ocean blue with white type */
+.hero{
+  background:linear-gradient(140deg,#0A3FCF 0%,#1667E8 34%,#2B8EF2 66%,#55C8F7 100%);
+  color:#FFFFFF; padding-block:clamp(84px,12vw,168px) clamp(64px,8vw,116px);
+}
+.hero .eyebrow{color:rgba(255,255,255,.9)}
+.hero .eyebrow::before{background:#FFFFFF}
+.hero .d1{color:#FFFFFF}
+.hero .thin{color:rgba(255,255,255,.92); font-weight:500}
+.hero .lead{color:rgba(255,255,255,.92)}
+.hero .btn{background:rgba(255,255,255,.12); border-color:rgba(255,255,255,.6); color:#FFFFFF; box-shadow:none}
+.hero .btn:hover{background:rgba(255,255,255,.22); border-color:#FFFFFF}
+.hero .btn-p{background:#FFFFFF; border-color:#FFFFFF; color:var(--ember-ink); box-shadow:0 12px 30px rgba(5,30,100,.28)}
+.hero .btn-p:hover{background:#EAF2FF; border-color:#EAF2FF}
+
+/* the ticker under the hero reads as a pale-sky strip */
+.ticker{background:var(--ground-2); border-color:var(--line-soft)}
+
+/* trusted by: a centred statement, every mark in its own colours */
+.trusted{text-align:center; background:linear-gradient(180deg,var(--ground) 0%,var(--ground-2) 100%)}
+.trusted-h{align-items:center}
+.trusted-h .eyebrow{justify-content:center}
+.trusted-h .d4{font-size:clamp(24px,2.8vw,34px); font-weight:800; letter-spacing:-.035em}
+.logos{border:0; background:transparent; gap:14px; overflow:visible}
+.logos li{background:transparent}
+.logos a{border-radius:var(--r2); background:var(--panel); border:1px solid var(--line-soft); box-shadow:var(--shadow); transition:box-shadow .25s var(--ease), transform .25s var(--ease)}
+.logos a:hover,.logos a:focus-visible{background:var(--panel); box-shadow:var(--shadow-up); transform:translateY(-3px)}
+.logos img,.logos a:hover img,.logos a:focus-visible img{filter:none; opacity:1}
+.logos img.knockout,.logos a:hover img.knockout{filter:brightness(0)}
+
+/* footer: pale sky */
+.foot{background:var(--ground-2); border-top:0}
+
 </style>
 </head>
 <body>
@@ -756,8 +917,8 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
   <div class="shell topbar-in">
     <button class="brand" data-goto="home" aria-label="STARGROUND home">
       <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">
-        <ellipse cx="16" cy="16" rx="13" ry="5.6" fill="none" stroke="#C8661A" stroke-width="1.6" transform="rotate(-16 16 16)"/>
-        <circle cx="16" cy="16" r="2.6" fill="#12191C"/>
+        <ellipse cx="16" cy="16" rx="13" ry="5.6" fill="none" stroke="#1667E8" stroke-width="1.8" transform="rotate(-16 16 16)"/>
+        <circle cx="16" cy="16" r="2.6" fill="#0C1830"/>
       </svg>
       <b>STARGROUND</b>
     </button>
@@ -1812,7 +1973,7 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
     <div class="foot-grid">
       <div>
         <div class="row" style="gap:10px; margin-bottom:12px">
-          <svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="13" ry="5.6" fill="none" stroke="#C8661A" stroke-width="1.6" transform="rotate(-16 16 16)"/><circle cx="16" cy="16" r="2.6" fill="#12191C"/></svg>
+          <svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="13" ry="5.6" fill="none" stroke="#1667E8" stroke-width="1.8" transform="rotate(-16 16 16)"/><circle cx="16" cy="16" r="2.6" fill="#0C1830"/></svg>
           <b class="mono" style="letter-spacing:.14em; font-style:italic; font-size:13px">STARGROUND</b>
         </div>
         <p class="body-sm" style="max-width:38ch" data-ko="Digital Twin &amp; Blockchain-Based Carbon Emission Management Platform. 감축의 검증·보고·거래가 하나의 구조로 작동합니다." data-en="Digital twin and blockchain-based carbon emission management platform. Verification, reporting and trading operate as one structure.">Digital Twin &amp; Blockchain-Based Carbon Emission Management Platform. 감축의 검증·보고·거래가 하나의 구조로 작동합니다.</p>
@@ -1972,52 +2133,81 @@ function gotoSub(sub){
 }
 $$('.subtab').forEach(function(t){ t.addEventListener('click', function(){ gotoSub(t.dataset.sub); }); });
 
-/* ---------- 2. hero: orbit field ---------- */
+/* ---------- 2. hero: sky field ----------
+   Soft light drifting over the blue hero (large blurred blooms), a few
+   flowing contour lines like wind over water, and the wordmark's orbit
+   drawn in white. Purely decorative; it carries no data. */
 (function orbit(){
   var cv = $('#orbitCanvas');
   if (!cv) return;
   var ctx = cv.getContext('2d'), w = 0, h = 0, dpr = Math.min(window.devicePixelRatio || 1, 2), t = 0;
-  var stars = [];
+  var motes = [];
+  /* blooms: [x, y, radius (fraction of the long side), colour, drift speed, phase] */
+  var BLOOMS = [
+    [.18, .22, .55, '120,214,255', .18, 0],
+    [.82, .18, .48, '255,255,255', .14, 1.7],
+    [.68, .86, .62, '72,150,255',  .11, 3.1],
+    [.36, .92, .40, '196,170,255', .16, 4.4],
+    [.95, .62, .34, '110,235,255', .2,  2.2]
+  ];
   function size(){
     var r = cv.parentElement.getBoundingClientRect();
     w = r.width; h = r.height;
     cv.width = w * dpr; cv.height = h * dpr;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    stars = [];
-    for (var i = 0; i < Math.round(w * h / 14000); i++){
-      stars.push({ x: Math.random() * w, y: Math.random() * h, r: Math.random() * 1.1 + .25, a: Math.random() * .5 + .12, s: Math.random() * .35 + .05 });
+    motes = [];
+    for (var i = 0; i < Math.round(w * h / 22000); i++){
+      motes.push({ x: Math.random() * w, y: Math.random() * h, r: Math.random() * 1.2 + .3, a: Math.random() * .45 + .15, s: Math.random() * .35 + .05 });
     }
   }
   function draw(){
     ctx.clearRect(0, 0, w, h);
-    /* horizon grid — the "ground" half of the name */
-    ctx.strokeStyle = 'rgba(18,25,28,.09)'; ctx.lineWidth = 1;
-    for (var i = 1; i <= 7; i++){
-      var y = h - Math.pow(i / 7, 1.9) * h * .42;
-      ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke();
+    var L = Math.max(w, h);
+    /* blooms of light */
+    BLOOMS.forEach(function(b){
+      var x = (b[0] + Math.sin(t * b[4] + b[5]) * .06) * w;
+      var y = (b[1] + Math.cos(t * b[4] * .8 + b[5]) * .07) * h;
+      var r = b[2] * L;
+      var g = ctx.createRadialGradient(x, y, 0, x, y, r);
+      g.addColorStop(0, 'rgba(' + b[3] + ',.42)');
+      g.addColorStop(.55, 'rgba(' + b[3] + ',.12)');
+      g.addColorStop(1, 'rgba(' + b[3] + ',0)');
+      ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+    });
+    /* flowing contours — wind over open water */
+    ctx.lineWidth = 1;
+    for (var k = 0; k < 6; k++){
+      var base = h * (.56 + k * .075), amp = 18 + k * 7, ph = t * (.35 + k * .05) + k;
+      ctx.strokeStyle = 'rgba(255,255,255,' + (.16 - k * .018) + ')';
+      ctx.beginPath();
+      for (var x = 0; x <= w; x += 16){
+        var y = base + Math.sin(x / (220 + k * 40) + ph) * amp + Math.sin(x / 90 - ph * .7) * 4;
+        if (x === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+      }
+      ctx.stroke();
     }
-    /* stars */
-    stars.forEach(function(s){
-      ctx.globalAlpha = s.a * (0.6 + 0.4 * Math.sin(t * s.s + s.x));
-      ctx.fillStyle = '#7C8A91';
-      ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, 6.2832); ctx.fill();
+    /* drifting motes */
+    motes.forEach(function(s){
+      ctx.globalAlpha = s.a * (0.6 + 0.4 * Math.sin(t * s.s * 3 + s.x));
+      ctx.fillStyle = '#FFFFFF';
+      ctx.beginPath(); ctx.arc(s.x, (s.y - t * 6 * s.s + h) % h, s.r, 0, 6.2832); ctx.fill();
     });
     ctx.globalAlpha = 1;
-    /* orbit — the wordmark's ellipse, rendered at scale */
-    var cx = w * .74, cy = h * .40, rx = Math.min(w * .30, 380), ry = rx * .30;
+    /* orbit — the wordmark's ellipse, rendered at scale in white */
+    var cx = w * .76, cy = h * .42, rx = Math.min(w * .30, 400), ry = rx * .30;
     ctx.save(); ctx.translate(cx, cy); ctx.rotate(-0.28);
-    ctx.strokeStyle = 'rgba(200,102,26,.45)'; ctx.lineWidth = 1.2;
+    ctx.strokeStyle = 'rgba(255,255,255,.55)'; ctx.lineWidth = 1.4;
     ctx.beginPath(); ctx.ellipse(0, 0, rx, ry, 0, 0, 6.2832); ctx.stroke();
-    ctx.strokeStyle = 'rgba(200,102,26,.18)';
+    ctx.strokeStyle = 'rgba(255,255,255,.22)';
     ctx.beginPath(); ctx.ellipse(0, 0, rx * 1.34, ry * 1.34, 0, 0, 6.2832); ctx.stroke();
     var a = t * .32;
-    ctx.fillStyle = '#C8661A';
-    ctx.beginPath(); ctx.arc(Math.cos(a) * rx, Math.sin(a) * ry, 3.1, 0, 6.2832); ctx.fill();
-    ctx.globalAlpha = .22;
-    ctx.beginPath(); ctx.arc(Math.cos(a) * rx, Math.sin(a) * ry, 8, 0, 6.2832); ctx.fill();
-    ctx.globalAlpha = .7;
-    ctx.fillStyle = '#0F8B71';
-    ctx.beginPath(); ctx.arc(Math.cos(-a * .55 + 2) * rx * 1.34, Math.sin(-a * .55 + 2) * ry * 1.34, 2.2, 0, 6.2832); ctx.fill();
+    ctx.fillStyle = '#FFFFFF';
+    ctx.beginPath(); ctx.arc(Math.cos(a) * rx, Math.sin(a) * ry, 3.6, 0, 6.2832); ctx.fill();
+    ctx.globalAlpha = .28;
+    ctx.beginPath(); ctx.arc(Math.cos(a) * rx, Math.sin(a) * ry, 10, 0, 6.2832); ctx.fill();
+    ctx.globalAlpha = .85;
+    ctx.fillStyle = '#9BF0FF';
+    ctx.beginPath(); ctx.arc(Math.cos(-a * .55 + 2) * rx * 1.34, Math.sin(-a * .55 + 2) * ry * 1.34, 2.4, 0, 6.2832); ctx.fill();
     ctx.restore();
     ctx.globalAlpha = 1;
   }
@@ -2397,7 +2587,7 @@ function renderEnergy(){
 function renderTransport(){
   var host = $('#transportChart');
   if (!visible(host)) return;
-  /* direction carries the meaning here: rising sectors in amber */
+  /* direction carries the meaning here: rising sectors in the warm series hue, falling in blue */
   var data = D.ndcSectors.map(function(s){
     return { l:{ ko:s.l.ko + ' ' + (s.ch > 0 ? '▲' : '▼') + Math.abs(s.ch).toFixed(1) + '%',
                  en:s.l.en + ' ' + (s.ch > 0 ? '▲' : '▼') + Math.abs(s.ch).toFixed(1) + '%' },
@@ -2405,7 +2595,7 @@ function renderTransport(){
   });
   hBars(host, data, {
     unit:' Mt', dec:1, rowH:32, labelW:190,
-    color:function(d){ return d.up ? css('--ember') : RAMP[2]; },
+    color:function(d){ return d.up ? css('--s2') : RAMP[2]; },
     tipK:{ ko:'배출량', en:'Emissions' }
   });
   host.appendChild(el('p', 'src', L({
