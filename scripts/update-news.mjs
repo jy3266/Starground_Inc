@@ -8,7 +8,9 @@
       NAVER_CLIENT_SECRET are set — this widens 고물상 coverage a lot.
    3. Scores every item for relevance, drops incidents/crime and duplicates,
       and keeps 4–5 per day: up to 3 자원순환·고물상 + the rest 환경·기후.
-   4. Writes data/news.json (source of truth) and data/news.js, which the
+   4. Looks up each pick's own og:image so the page can show a small thumbnail
+      linking back to the article (the image URL is stored, never re-hosted).
+   5. Writes data/news.json (source of truth) and data/news.js, which the
       page loads with a plain <script> tag so it also works from file://.
 
    Usage:  node scripts/update-news.mjs              # today's picks
@@ -267,6 +269,28 @@ function shape(it){
   return { id: idOf(it.url), cat: it.cat, title: it.title, source: it.source, url: it.url, published: kstIso(it.ts), excerpt: it.desc };
 }
 
+/* The article's own representative image (og:image), shown as a small thumbnail
+   that links back to the article. Stored as a URL only — never re-hosted.
+   '' means "looked, found none" so the page is not fetched again. */
+async function ogImage(url){
+  try {
+    const html = await get(url);
+    const head = html.slice(0, 200000);
+    const tagM = head.match(/<meta\b[^>]*(?:property|name)=["'](?:og:image|twitter:image)["'][^>]*>/i);
+    const src = tagM && (tagM[0].match(/content=["']([^"']+)["']/i) || [])[1];
+    if (!src) return '';
+    const abs = new URL(decode(src).trim(), url).href;
+    return /^https?:\/\//i.test(abs) ? abs.replace(/^http:\/\//i, 'https://') : '';
+  } catch { return ''; }
+}
+async function addImages(items, limit = 60){
+  const todo = items.filter(it => it.image === undefined).slice(0, limit);
+  for (let i = 0; i < todo.length; i += 6){
+    await Promise.all(todo.slice(i, i + 6).map(async it => { it.image = await ogImage(it.url); }));
+  }
+  return todo.length;
+}
+
 /* ---------- main ---------- */
 async function main(){
   const args = process.argv.slice(2);
@@ -317,6 +341,8 @@ async function main(){
   if (items.length) fresh.push({ date: today, items: items.map(shape) });
 
   const days = [...kept, ...fresh].sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, KEEP_DAYS);
+  const looked = dry ? 0 : await addImages(days.flatMap(d => d.items));
+  if (looked) console.log(`Looked up thumbnails for ${looked} item(s)`);
   const sources = FEEDS.filter((f, i) => results[i].status === 'fulfilled').map(f => f.name);
   if (naver.length) sources.push('네이버 뉴스 검색');
   const next = { updated: kstIso(now), sources, days };
@@ -325,7 +351,7 @@ async function main(){
     console.log(`\n${d.date} — ${d.items.length} picks`);
     d.items.forEach(it => console.log(`  [${it.cat}] ${it.title}  · ${it.source} ${it.published.slice(5, 16)}`));
   }
-  if (!fresh.length){
+  if (!fresh.length && !looked){
     console.log('\nNo relevant items found; leaving the archive untouched.');
     return;
   }

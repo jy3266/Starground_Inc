@@ -10,43 +10,47 @@
 <meta property="og:title" content="STARGROUND — 탄소 데이터의 OS">
 <meta property="og:description" content="데이터를 보여주는 플랫폼이 아니라, 감축이 실행되는 인프라입니다.">
 <meta property="og:site_name" content="STARGROUND">
-<meta name="theme-color" content="#0A0F12">
+<meta name="theme-color" content="#F7F7F4">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230A0F12'/><ellipse cx='16' cy='16' rx='12' ry='5.5' fill='none' stroke='%23E8913C' stroke-width='2' transform='rotate(-16 16 16)'/></svg>">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&display=swap">
 <style>
 /* ============================================================
    STARGROUND — design tokens
-   One committed visual world: night-horizon control room.
+   One committed visual world: a daylight horizon — warm paper ground,
+   white working surfaces, ember as the single accent.
    Every color is painted explicitly; nothing theme-conditional.
+   The 3D carbon stage stays a black projection surface (see .pane3d).
    ============================================================ */
 :root{
-  color-scheme: dark;
+  color-scheme: light;
 
-  --ground:      #0A0F12;
-  --ground-2:    #0D1418;
-  --panel:       #10171B;
-  --raise:       #162127;
-  --raise-2:     #1B282F;
-  --line:        #23323A;
-  --line-soft:   #1A252B;
+  --ground:      #F7F7F4;
+  --ground-2:    #EFF0EC;
+  --panel:       #FFFFFF;
+  --raise:       #F1F2EE;
+  --raise-2:     #E7E9E4;
+  --line:        #D3D8D4;
+  --line-soft:   #E2E5E1;
 
-  --ink:         #E8F0F2;
-  --ink-2:       #9BADB5;
-  --ink-3:       #64777F;
-  --ink-4:       #44565E;
+  --ink:         #12191C;
+  --ink-2:       #3B474D;
+  --ink-3:       #5E6B71;
+  --ink-4:       #85919A;
 
-  --ember:       #E8913C;
-  --ember-dim:   #8A5623;
-  --ember-wash:  rgba(232,145,60,.10);
-  --proof:       #4FD1B6;
-  --proof-wash:  rgba(79,209,182,.10);
+  --ember:       #C8661A;
+  --ember-dim:   #E7B58A;
+  --ember-wash:  rgba(200,102,26,.08);
+  --proof:       #0F8B71;
+  --proof-wash:  rgba(15,139,113,.08);
 
-  --good:        #3FB984;
-  --warn:        #E8B33C;
-  --crit:        #E2615C;
+  --good:        #1B8A55;
+  --warn:        #A86E06;
+  --crit:        #C9403B;
 
-  /* categorical series — documented dark column, fixed order, unmodified */
+  /* categorical series — fixed order; slots 1–7 validated on the white chart
+     surface (lightness band, chroma, adjacent CVD ΔE ≥ 8, normal-vision ΔE ≥ 15,
+     ≥ 3:1 contrast). Slot 8 is the deliberate neutral for "other". */
   --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181;
   --s6:#9085e9; --s7:#e66767; --s8:#5f7d8c;
 
@@ -112,7 +116,7 @@ h1,h2,h3,h4,p,li,td,th,span,.lead,.body-sm,.stat-k,.layer-t,.layer-s,.mod span,.
 /* ---------- top bar ---------- */
 .topbar{
   position:sticky; top:0; z-index:60;
-  background:rgba(10,15,18,.88); backdrop-filter:blur(14px) saturate(1.2);
+  background:rgba(247,247,244,.86); backdrop-filter:blur(14px) saturate(1.2);
   border-bottom:1px solid var(--line-soft);
 }
 .topbar-in{display:flex; align-items:center; gap:16px; height:60px}
@@ -148,7 +152,7 @@ h1,h2,h3,h4,p,li,td,th,span,.lead,.body-sm,.stat-k,.layer-t,.layer-s,.mod span,.
 .hero-bg canvas{width:100%; height:100%; display:block}
 .hero-grad{
   position:absolute; inset:0; pointer-events:none; z-index:1;
-  background:radial-gradient(118% 76% at 74% 10%, rgba(232,145,60,.14), transparent 60%),
+  background:radial-gradient(118% 76% at 74% 10%, rgba(232,145,60,.17), transparent 60%),
              linear-gradient(180deg, transparent 58%, var(--ground) 100%);
 }
 .hero-in{position:relative; z-index:2; display:flex; flex-direction:column; gap:24px; max-width:940px}
@@ -162,7 +166,7 @@ h1,h2,h3,h4,p,li,td,th,span,.lead,.body-sm,.stat-k,.layer-t,.layer-s,.mod span,.
 }
 .btn:hover{background:var(--raise-2); border-color:var(--ink-4)}
 .btn-p{background:var(--ember); border-color:var(--ember); color:#0A0F12; font-weight:600}
-.btn-p:hover{background:#F2A252; border-color:#F2A252}
+.btn-p:hover{background:#DB7A2C; border-color:#DB7A2C}
 .btn-sm{padding:7px 13px; font-size:12px}
 .btn:disabled{opacity:.38; cursor:not-allowed}
 .btn svg{flex:none}
@@ -208,8 +212,8 @@ h1,h2,h3,h4,p,li,td,th,span,.lead,.body-sm,.stat-k,.layer-t,.layer-s,.mod span,.
   padding:3px 9px; border-radius:100px; border:1px solid var(--line); color:var(--ink-3); white-space:nowrap;
 }
 .tag.hot{border-color:var(--ember-dim); color:var(--ember); background:var(--ember-wash)}
-.tag.ok{border-color:rgba(79,209,182,.35); color:var(--proof); background:var(--proof-wash)}
-.tag.warn{border-color:rgba(232,179,60,.35); color:var(--warn); background:rgba(232,179,60,.08)}
+.tag.ok{border-color:rgba(15,139,113,.32); color:var(--proof); background:var(--proof-wash)}
+.tag.warn{border-color:rgba(168,110,6,.3); color:var(--warn); background:rgba(232,179,60,.10)}
 .idx{font-family:var(--mono); font-size:11px; color:var(--ink-4); letter-spacing:.1em}
 
 .statrow{display:grid; gap:1px; background:var(--line-soft); border:1px solid var(--line-soft); border-radius:var(--r2); overflow:hidden}
@@ -322,9 +326,28 @@ hr.hair{border:0; border-top:1px solid var(--line-soft); margin:0}
 .person{display:flex; flex-direction:column; gap:14px}
 .person-h{display:flex; align-items:center; gap:13px}
 .avatar{
-  width:44px; height:44px; border-radius:50%; flex:none; display:grid; place-items:center;
+  width:64px; height:64px; border-radius:50%; flex:none; display:grid; place-items:center;
   border:1px solid var(--line); background:var(--raise);
-  font-family:var(--mono); font-size:14px; font-weight:600; color:var(--ember);
+  font-family:var(--mono); font-size:16px; font-weight:600; color:var(--ember);
+}
+img.avatar{object-fit:cover; object-position:50% 30%}
+
+/* founder's note */
+.story{display:grid; grid-template-columns:minmax(0,300px) minmax(0,1fr); gap:clamp(26px,5.4vw,80px); align-items:start}
+.story-fig{margin:0; position:sticky; top:86px; display:flex; flex-direction:column; gap:13px}
+.story-fig img{display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; border-radius:var(--r2); background:var(--raise); border:1px solid var(--line-soft)}
+.story-fig figcaption{display:flex; flex-direction:column; gap:3px}
+.story-fig figcaption b{font-size:15px; font-weight:600}
+.story-body{display:flex; flex-direction:column; gap:20px; min-width:0; max-width:70ch}
+.story-text p{margin:0 0 1.1em; font-size:clamp(15px,1.3vw,16.5px); line-height:1.92; color:var(--ink-2); font-weight:400}
+.story-text p:last-child{margin-bottom:0}
+.story-text .quote{margin:1.6em 0}
+.story-sign{margin:4px 0 0; display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; font-size:13px; color:var(--ink-3)}
+.story-sign b{font-size:17px; font-weight:600; color:var(--ink); letter-spacing:.02em}
+@media (max-width:900px){
+  .story{grid-template-columns:1fr}
+  .story-fig{position:static; flex-direction:row; align-items:center; gap:16px}
+  .story-fig img{width:104px; aspect-ratio:1; border-radius:50%}
 }
 .person ul{margin:0; padding-left:16px; display:flex; flex-direction:column; gap:6px}
 .person li{font-size:12.5px; color:var(--ink-2); line-height:1.6}
@@ -407,20 +430,20 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
 .chart-scroll{overflow-x:auto; overflow-y:hidden}
 .tipbox{
   position:fixed; z-index:200; pointer-events:none; opacity:0; transform:translate(-50%,-118%);
-  background:rgba(13,20,24,.97); border:1px solid var(--line); border-radius:var(--r2);
-  padding:9px 12px; font-size:12px; box-shadow:0 10px 34px rgba(0,0,0,.6);
+  background:rgba(255,255,255,.98); border:1px solid var(--line); border-radius:var(--r2);
+  padding:9px 12px; font-size:12px; box-shadow:0 10px 30px rgba(18,25,28,.14);
   transition:opacity .12s var(--ease); min-width:132px; max-width:280px;
 }
 .tipbox.on{opacity:1}
 .tipbox .tt{font-weight:600; font-size:12.5px; margin-bottom:5px}
 .tipbox .tr{display:flex; justify-content:space-between; gap:16px; font-family:var(--mono); font-size:11.5px; color:var(--ink-2); font-variant-numeric:tabular-nums}
 .tipbox .tr b{color:var(--ink); font-weight:600}
-.tipbox .tr i{width:8px; height:8px; border-radius:2px; display:inline-block; margin-right:6px}
+.tipbox .tr i{width:8px; height:8px; border-radius:2px; display:inline-block; margin-right:6px; box-shadow:inset 0 0 0 1px rgba(18,25,28,.18)}
 
 /* sankey & map */
 .sankey text{font-family:var(--mono); font-size:10px; fill:var(--ink-2)}
 .sankey .snode{transition:opacity .18s var(--ease)}
-.sankey .slink{transition:opacity .18s var(--ease); mix-blend-mode:screen}
+.sankey .slink{transition:opacity .18s var(--ease); mix-blend-mode:multiply}
 .sankey.dim .slink{opacity:.12}
 .sankey.dim .slink.on{opacity:.62}
 .krmap .prov{stroke:var(--ground-2); stroke-width:1.2; cursor:pointer; transition:opacity .15s var(--ease)}
@@ -499,12 +522,12 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
 .toast{
   position:fixed; left:50%; bottom:26px; transform:translate(-50%,14px); z-index:300;
   background:var(--raise-2); border:1px solid var(--line); border-radius:var(--r2);
-  padding:11px 18px; font-size:13px; box-shadow:0 14px 40px rgba(0,0,0,.65);
+  padding:11px 18px; font-size:13px; box-shadow:0 14px 36px rgba(18,25,28,.16);
   opacity:0; pointer-events:none; transition:.26s var(--ease); display:flex; align-items:center; gap:9px; max-width:calc(100vw - 32px);
 }
 .toast.on{opacity:1; transform:translate(-50%,0)}
-.toast.ok{border-color:rgba(79,209,182,.4)}
-.toast.bad{border-color:rgba(226,97,92,.4)}
+.toast.ok{border-color:rgba(15,139,113,.45)}
+.toast.bad{border-color:rgba(201,64,59,.45)}
 
 /* verify animation */
 .vsteps{display:flex; flex-direction:column; gap:1px; background:var(--line-soft); border:1px solid var(--line-soft); border-radius:var(--r2); overflow:hidden}
@@ -532,7 +555,12 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
 /* ============================================================
    3D carbon-movement stage
    ============================================================ */
-.pane3d{background:#000; border-color:#1a2126}
+/* the stage is a projection surface: it keeps the night palette inside it */
+.pane3d{
+  background:#000; border-color:#1a2126; color:#E8F0F2;
+  --ink:#E8F0F2; --ink-2:#9BADB5; --ink-3:#64777F; --ink-4:#5A6C74;
+  --line:#23323A; --line-soft:#1A252B; --ground-2:#0D1418; --panel:#10171B; --raise:#162127;
+}
 .stage3d{
   position:relative; width:100%;
   height:clamp(420px, 64vh, 720px);
@@ -626,15 +654,17 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
 /* ============================================================
    Trusted by — partner logos at the foot of the home view
    ============================================================ */
-.trusted{border-top:1px solid var(--line-soft); background:var(--ground-2); padding-block:clamp(38px,5vw,64px)}
+.trusted{border-top:1px solid var(--line-soft); background:var(--ground); padding-block:clamp(38px,5vw,64px)}
 .trusted-h{display:flex; flex-direction:column; gap:10px; margin-bottom:clamp(18px,2.6vw,28px)}
 .logos{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:1px; background:var(--line-soft); border:1px solid var(--line-soft); border-radius:var(--r2); overflow:hidden}
-.logos li{background:var(--ground-2); display:flex}
+.logos li{background:var(--panel); display:flex}
 .logos a{flex:1; display:grid; place-items:center; height:clamp(92px,9vw,112px); padding:14px 18px; transition:background .2s var(--ease)}
-.logos a:hover,.logos a:focus-visible{background:var(--panel)}
-/* every mark is shown as a single-colour silhouette so six different brand palettes read as one row on the dark ground */
-.logos img{display:block; height:var(--h,28px); width:auto; max-width:100%; object-fit:contain; filter:brightness(0) invert(1); opacity:.58; transition:opacity .2s var(--ease)}
-.logos a:hover img,.logos a:focus-visible img{opacity:1}
+.logos a:hover,.logos a:focus-visible{background:var(--raise)}
+/* marks sit in greyscale so six brand palettes read as one row; each regains its own colour on hover */
+.logos img{display:block; height:var(--h,28px); width:auto; max-width:100%; object-fit:contain; filter:grayscale(1); opacity:.66; transition:opacity .2s var(--ease), filter .2s var(--ease)}
+.logos a:hover img,.logos a:focus-visible img{filter:none; opacity:1}
+/* BelowZero publishes only a white mark: render it as a dark silhouette */
+.logos img.knockout,.logos a:hover img.knockout,.logos a:focus-visible img.knockout{filter:brightness(0)}
 @media (max-width:900px){ .logos{grid-template-columns:repeat(3,minmax(0,1fr))} }
 @media (max-width:520px){ .logos{grid-template-columns:repeat(2,minmax(0,1fr))} .logos img{height:calc(var(--h,28px) * .86)} }
 
@@ -651,6 +681,10 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
 }
 .press-card:hover{border-color:var(--line)}
 .press-meta{display:flex; flex-direction:column; gap:7px; min-width:0}
+.press-photo{display:block; margin:0 0 8px; aspect-ratio:3/2; overflow:hidden; border-radius:var(--r); background:var(--raise); border:1px solid var(--line-soft)}
+.press-photo img{display:block; width:100%; height:100%; object-fit:cover; transition:transform .35s var(--ease)}
+.press-card:hover .press-photo img{transform:scale(1.03)}
+.press-credit{font-family:var(--mono); font-size:9.5px; color:var(--ink-4); margin-top:-4px}
 .press-date{font-family:var(--mono); font-size:12px; font-weight:500; color:var(--ember); letter-spacing:.05em}
 .press-out{font-size:14px; font-weight:600; color:var(--ink); line-height:1.4}
 .press-by{font-family:var(--mono); font-size:10.5px; color:var(--ink-4)}
@@ -684,12 +718,19 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
 .feed-dh b{color:var(--ink); font-weight:600}
 .feed-dh.today b{color:var(--ember)}
 .feed-item{
-  display:grid; grid-template-columns:106px minmax(0,1fr) auto; grid-template-areas:"tag main src";
-  gap:4px 16px; padding:11px 16px; align-items:start; transition:background .16s var(--ease);
+  display:grid; grid-template-columns:104px minmax(0,1fr) auto; grid-template-areas:"thumb main src";
+  gap:4px 16px; padding:12px 16px; align-items:start; transition:background .16s var(--ease);
 }
 .feed-item:hover{background:var(--panel)}
-.feed-item .tag{grid-area:tag; margin-top:2px}
-.feed-main{grid-area:main; display:flex; flex-direction:column; gap:4px; min-width:0}
+.feed-thumb{grid-area:thumb; display:block; width:104px; aspect-ratio:3/2; border-radius:var(--r); overflow:hidden; background:var(--raise); border:1px solid var(--line-soft); position:relative}
+.feed-thumb img{display:block; width:100%; height:100%; object-fit:cover}
+/* no picture (or it failed to load): the brand orbit stands in */
+.feed-thumb.none::after{
+  content:""; position:absolute; left:50%; top:50%; width:34px; height:15px; margin:-7.5px 0 0 -17px;
+  border:1.3px solid var(--ember-dim); border-radius:50%; transform:rotate(-16deg);
+}
+.feed-main{grid-area:main; display:flex; flex-direction:column; gap:5px; min-width:0}
+.feed-main .tag{margin-bottom:1px}
 .feed-t{font-size:14px; font-weight:500; color:var(--ink); line-height:1.5; word-break:keep-all; overflow-wrap:break-word}
 .feed-item:hover .feed-t{color:var(--ember)}
 .feed-x{font-size:12.5px; color:var(--ink-3); line-height:1.6; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
@@ -699,9 +740,11 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
 @media (max-width:760px){
   .press-card{grid-template-columns:1fr}
   .press-pts{grid-template-columns:1fr}
-  .feed-item{grid-template-columns:auto minmax(0,1fr); grid-template-areas:"tag src" "main main"; gap:7px 10px}
-  .feed-s{display:flex; gap:8px; justify-content:flex-end; align-items:baseline}
+  .feed-item{grid-template-columns:84px minmax(0,1fr); grid-template-areas:"thumb main" "thumb src"; gap:6px 12px}
+  .feed-thumb{width:84px}
+  .feed-s{display:flex; gap:8px; justify-content:flex-start; align-items:baseline; text-align:left}
   .feed-s b{display:inline; font-size:11.5px}
+  .feed-x{-webkit-line-clamp:1}
 }
 
 </style>
@@ -711,8 +754,8 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
   <div class="shell topbar-in">
     <button class="brand" data-goto="home" aria-label="STARGROUND home">
       <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">
-        <ellipse cx="16" cy="16" rx="13" ry="5.6" fill="none" stroke="#E8913C" stroke-width="1.6" transform="rotate(-16 16 16)"/>
-        <circle cx="16" cy="16" r="2.6" fill="#E8F0F2"/>
+        <ellipse cx="16" cy="16" rx="13" ry="5.6" fill="none" stroke="#C8661A" stroke-width="1.6" transform="rotate(-16 16 16)"/>
+        <circle cx="16" cy="16" r="2.6" fill="#12191C"/>
       </svg>
       <b>STARGROUND</b>
     </button>
@@ -947,7 +990,7 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
         <h2 class="d4" id="trustedTitle" data-ko="스타그라운드와 함께하는 기관" data-en="Organisations working with STARGROUND">스타그라운드와 함께하는 기관</h2>
       </div>
       <ul class="logos">
-        <li><a href="https://www.belowzero.kr/" target="_blank" rel="noopener noreferrer" title="㈜빌로우제로 BelowZero"><img src="assets/partners/belowzero.png" alt="㈜빌로우제로 BelowZero" width="166" height="39" style="--h:27px" loading="lazy"></a></li>
+        <li><a href="https://www.belowzero.kr/" target="_blank" rel="noopener noreferrer" title="㈜빌로우제로 BelowZero"><img class="knockout" src="assets/partners/belowzero.png" alt="㈜빌로우제로 BelowZero" width="166" height="39" style="--h:27px" loading="lazy"></a></li>
         <li><a href="http://kfrc.kr/" target="_blank" rel="noopener noreferrer" title="사단법인 전국고물상연합회"><img src="assets/partners/kfrc.png" alt="사단법인 전국고물상연합회" width="300" height="40" style="--h:21px" loading="lazy"></a></li>
         <li><a href="https://mcee.go.kr/home/web/main.do" target="_blank" rel="noopener noreferrer" title="기후에너지환경부"><img src="assets/partners/mcee.svg" alt="기후에너지환경부" width="285" height="55" style="--h:31px" loading="lazy"></a></li>
         <li><a href="https://www.nyu.edu/" target="_blank" rel="noopener noreferrer" title="New York University"><img src="assets/partners/nyu.svg" alt="New York University" width="68" height="24" style="--h:25px" loading="lazy"></a></li>
@@ -1021,6 +1064,33 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
 
   <div class="shell"><svg class="arc" viewBox="0 0 1200 30" preserveAspectRatio="none" aria-hidden="true"><path d="M0,26 C300,2 900,2 1200,26"/></svg></div>
 
+  <div class="shell sec" id="founder-note">
+    <div class="story">
+      <figure class="story-fig">
+        <img src="assets/team/yoo-portrait.jpg" alt="유준오 대표이사" width="560" height="700" loading="lazy">
+        <figcaption>
+          <b data-ko="유준오" data-en="Junoh Yoo">유준오</b>
+          <span class="src" data-ko="주식회사 스타그라운드 대표이사" data-en="CEO, STARGROUND Co., Ltd.">주식회사 스타그라운드 대표이사</span>
+        </figcaption>
+      </figure>
+      <div class="story-body">
+        <p class="eyebrow" data-ko="창업 배경" data-en="Why we started">창업 배경</p>
+        <h2 class="d2" data-ko="귀 기울이는 일에서 시작했습니다" data-en="It began with listening">귀 기울이는 일에서 시작했습니다</h2>
+        <div class="story-text">
+          <p data-ko="저는 정신건강 플랫폼 리브리드를 시작으로, 우리 사회에서 어려움을 겪고 있는 분들의 이야기에 귀 기울이는 일을 해 왔습니다. 쉽게 꺼내지 못한 마음을 듣고, 그 목소리가 닿을 곳을 만드는 일이었습니다." data-en="I began with Rebreathe, a mental-health platform, and have spent my work listening to the stories of people facing hardship in our society — hearing what is hard to say out loud, and building a place where those voices can land.">저는 정신건강 플랫폼 리브리드를 시작으로, 우리 사회에서 어려움을 겪고 있는 분들의 이야기에 귀 기울이는 일을 해 왔습니다. 쉽게 꺼내지 못한 마음을 듣고, 그 목소리가 닿을 곳을 만드는 일이었습니다.</p>
+          <p data-ko="같은 시간, 저는 8년이 넘도록 치매를 앓고 계신 할머니 곁을 지켜 왔습니다. 할머니를 바라보는 동안 자연스럽게 주변의 어르신들께 눈길이 갔고, 제 할머니 연세의 분들이 어떤 환경에서 하루를 살아가고 계신지 귀 기울이게 되었습니다. 그곳에는 골목에서 폐지를 모으시는 어르신들과, 고물상과 자원순환 현장에서 묵묵히 일하시는 분들이 계셨습니다." data-en="Over the same years — for more than eight of them — I have stayed by the side of my grandmother, who lives with dementia. Watching over her, my eyes turned to the older people around us, and I began to listen to the conditions in which people of her age live their days. There I found elders gathering waste paper in the alleys, and people working quietly in scrap yards and recycling sites.">같은 시간, 저는 8년이 넘도록 치매를 앓고 계신 할머니 곁을 지켜 왔습니다. 할머니를 바라보는 동안 자연스럽게 주변의 어르신들께 눈길이 갔고, 제 할머니 연세의 분들이 어떤 환경에서 하루를 살아가고 계신지 귀 기울이게 되었습니다. 그곳에는 골목에서 폐지를 모으시는 어르신들과, 고물상과 자원순환 현장에서 묵묵히 일하시는 분들이 계셨습니다.</p>
+          <p data-ko="버려진 것들이 그분들의 손을 거쳐 다시 자원이 되고, 그만큼 온실가스가 줄어듭니다. 그런데 그 가치는 어디에도 기록되지 않았고, 누구에게도 제대로 평가받지 못했습니다. 늘 우리 곁에 있었지만, 아무도 눈길을 주지 않았던 일이었습니다." data-en="Through their hands, what was thrown away becomes a resource again, and greenhouse-gas emissions fall by that much. Yet that value was recorded nowhere and properly recognised by no one. It was work that had always been beside us, and that no one had looked at.">버려진 것들이 그분들의 손을 거쳐 다시 자원이 되고, 그만큼 온실가스가 줄어듭니다. 그런데 그 가치는 어디에도 기록되지 않았고, 누구에게도 제대로 평가받지 못했습니다. 늘 우리 곁에 있었지만, 아무도 눈길을 주지 않았던 일이었습니다.</p>
+          <blockquote class="quote" data-ko="보이지 않던 수고를, 신뢰할 수 있는 가치로." data-en="Turning unseen work into value that can be trusted.">보이지 않던 수고를, 신뢰할 수 있는 가치로.</blockquote>
+          <p data-ko="그 마음으로, 폐지수거 어르신과 자원순환 현장의 취약계층을 위해 일해 온 이태호 이사(빌로우제로 · 사단법인 끌림)와 뜻을 모았습니다. 스타그라운드는 그 가치를 데이터로 증명하기 위해 만든 회사입니다. 현장에서 만들어진 감축이 정확히 측정되고, 투명하게 검증되어, 정당한 몫으로 돌아가는 구조. 어려움 속에서도 만들어 낸 가치가 조금이라도 더 높게 인정받도록 하는 것 — 그것이 우리가 기술을 만드는 이유입니다." data-en="With that in mind, I joined forces with Taeho Lee (BelowZero · Cclim), who has long worked for scrap-collecting elders and vulnerable people in the circular economy. STARGROUND exists to prove that value with data: a structure in which reductions made in the field are measured precisely, verified transparently and returned as a fair share. Making sure the value created in the middle of hardship is recognised a little more highly — that is why we build this technology.">그 마음으로, 폐지수거 어르신과 자원순환 현장의 취약계층을 위해 일해 온 이태호 이사(빌로우제로 · 사단법인 끌림)와 뜻을 모았습니다. 스타그라운드는 그 가치를 데이터로 증명하기 위해 만든 회사입니다. 현장에서 만들어진 감축이 정확히 측정되고, 투명하게 검증되어, 정당한 몫으로 돌아가는 구조. 어려움 속에서도 만들어 낸 가치가 조금이라도 더 높게 인정받도록 하는 것 — 그것이 우리가 기술을 만드는 이유입니다.</p>
+          <p data-ko="혼자서는 바꾸기 어려운 일도, 함께하면 변화의 시작이 됩니다. 사람과 사람을, 현장과 시장을 잇는 이 길에 더 많은 분들이 함께해 주시기를 바랍니다." data-en="What is hard to change alone becomes the start of change when we do it together. I hope many more of you will join us in connecting people with people, and the field with the market.">혼자서는 바꾸기 어려운 일도, 함께하면 변화의 시작이 됩니다. 사람과 사람을, 현장과 시장을 잇는 이 길에 더 많은 분들이 함께해 주시기를 바랍니다.</p>
+        </div>
+        <p class="story-sign"><span data-ko="주식회사 스타그라운드 대표이사" data-en="CEO, STARGROUND Co., Ltd.">주식회사 스타그라운드 대표이사</span><b data-ko="유준오" data-en="Junoh Yoo">유준오</b></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="shell"><svg class="arc" viewBox="0 0 1200 30" preserveAspectRatio="none" aria-hidden="true"><path d="M0,26 C300,2 900,2 1200,26"/></svg></div>
+
   <div class="shell sec">
     <div class="sec-head">
       <p class="eyebrow" data-ko="팀" data-en="Team">팀</p>
@@ -1029,7 +1099,7 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
     <div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(290px,1fr))">
       <article class="card person">
         <div class="person-h">
-          <div class="avatar">YJ</div>
+          <img class="avatar" src="assets/team/yoo.jpg" alt="유준오 대표이사" width="64" height="64" loading="lazy">
           <div>
             <h3 class="d4" data-ko="유준오" data-en="Junoh Yoo">유준오</h3>
             <p class="src" data-ko="대표이사 · 탄소중립본부" data-en="CEO · Carbon Neutrality Division">대표이사 · 탄소중립본부</p>
@@ -1038,15 +1108,15 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
         <ul>
           <li data-ko="New York University 석사 (Interactive Telecommunications Program, 전액 장학)" data-en="MPS, New York University — Interactive Telecommunications Program (full scholarship)">New York University 석사 (Interactive Telecommunications Program, 전액 장학)</li>
           <li data-ko="Virginia Commonwealth University 학사 (최우등 졸업)" data-en="BFA, Virginia Commonwealth University (summa cum laude)">Virginia Commonwealth University 학사 (최우등 졸업)</li>
-          <li data-ko="중앙대·동양대·청주대 객원/겸임교수 (2025~)" data-en="Visiting & adjunct professor — Chung-Ang, Dongyang, Cheongju University (2025~)">중앙대·동양대·청주대 객원/겸임교수 (2025~)</li>
-          <li data-ko="프로눔(Pronum Inc.) 본부장(CCD) — 인터랙티브 디자인 및 VR 개발" data-en="Chief Creative Director, Pronum Inc. — interactive design & VR">프로눔(Pronum Inc.) 본부장(CCD) — 인터랙티브 디자인 및 VR 개발</li>
+          <li data-ko="성균관대학교 겸임교수" data-en="Adjunct professor, Sungkyunkwan University">성균관대학교 겸임교수</li>
+          <li data-ko="중앙대·동양대·청주대 객원/겸임교수 (2025~)" data-en="Visiting & adjunct professor — Chung-Ang, Dongyang, Cheongju University (2025~)">중앙대·동양대·청주대 객원/겸임교수 (2025~)</li>          <li data-ko="프로눔(Pronum Inc.) 본부장(CCD) — 인터랙티브 디자인 및 VR 개발" data-en="Chief Creative Director, Pronum Inc. — interactive design & VR">프로눔(Pronum Inc.) 본부장(CCD) — 인터랙티브 디자인 및 VR 개발</li>
           <li data-ko="중소기업벤처부 예비창업패키지 선정 (₩60,000,000)" data-en="Selected for MSS Pre-Startup Package (₩60,000,000)">중소기업벤처부 예비창업패키지 선정 (₩60,000,000)</li>
           <li data-ko="Seoul ESG Investment Conference 스피커" data-en="Speaker, Seoul ESG Investment Conference">Seoul ESG Investment Conference 스피커</li>
         </ul>
       </article>
       <article class="card person">
         <div class="person-h">
-          <div class="avatar">LT</div>
+          <img class="avatar" src="assets/team/lee.jpg" alt="이태호 사내이사" width="64" height="64" loading="lazy">
           <div>
             <h3 class="d4" data-ko="이태호" data-en="Taeho Lee">이태호</h3>
             <p class="src" data-ko="사내이사 · 탄소중립본부" data-en="Executive Director · Carbon Neutrality Division">사내이사 · 탄소중립본부</p>
@@ -1054,6 +1124,7 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
         </div>
         <ul>
           <li data-ko="㈜빌로우제로 대표이사 — 온실가스 감축 외부사업 전문" data-en="CEO, BelowZero Inc. — GHG external reduction projects">㈜빌로우제로 대표이사 — 온실가스 감축 외부사업 전문</li>
+          <li data-ko="사단법인 끌림 회장 — 폐지수거 어르신·자원순환 종사자 등 취약계층의 복지·교육·자립·사회참여 지원" data-en="Chairman, Cclim (non-profit) — welfare, education, self-reliance and social participation for scrap-collecting elders, circular-economy workers and other vulnerable groups">사단법인 끌림 회장 — 폐지수거 어르신·자원순환 종사자 등 취약계층의 복지·교육·자립·사회참여 지원</li>
           <li data-ko="㈜체크에너지 대표이사 — 분산전원·스마트팜·RE100 에너지관리" data-en="CEO, Check Energy — distributed power, smart farm, RE100">㈜체크에너지 대표이사 — 분산전원·스마트팜·RE100 에너지관리</li>
           <li data-ko="감축 방법론 개발 및 외부사업 인증 — 폐기물·수송·자원순환 감축모델 구축" data-en="Methodology development and project certification across waste, transport and circular resources">감축 방법론 개발 및 외부사업 인증 — 폐기물·수송·자원순환 감축모델 구축</li>
           <li data-ko="전국고물상연합회 자원순환 MOA — VCM 모델 최초 시범 설계" data-en="Circular-resource MOA with the National Scrap Dealers Association — first VCM pilot model">전국고물상연합회 자원순환 MOA — VCM 모델 최초 시범 설계</li>
@@ -1062,7 +1133,7 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
       </article>
       <article class="card person">
         <div class="person-h">
-          <div class="avatar">KS</div>
+          <div class="avatar" aria-hidden="true">KS</div>
           <div>
             <h3 class="d4" data-ko="김성민" data-en="Sungmin Kim">김성민</h3>
             <p class="src" data-ko="기술개발본부장" data-en="Head of Engineering">기술개발본부장</p>
@@ -1658,7 +1729,7 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
       <span class="src" id="pressCount"></span>
     </div>
     <div class="press" id="pressList"></div>
-    <p class="src mt" data-ko="요약은 각 기사 원문을 바탕으로 정리했으며, 기사의 저작권은 해당 언론사에 있습니다. 인용문은 원문 그대로입니다." data-en="Summaries are based on each original article; copyright remains with the publisher. Quotes are translated from the Korean originals.">요약은 각 기사 원문을 바탕으로 정리했으며, 기사의 저작권은 해당 언론사에 있습니다. 인용문은 원문 그대로입니다.</p>
+    <p class="src mt" data-ko="요약은 각 기사 원문을 바탕으로 정리했으며, 기사와 사진의 저작권은 해당 언론사에 있습니다. 사진은 각 기사의 대표 사진을 언론사 서버에서 불러오며, 인용문은 원문 그대로입니다." data-en="Summaries are based on each original article; copyright in the articles and photos remains with the publishers, and each photo is loaded from the publisher’s own server. Quotes are translated from the Korean originals.">요약은 각 기사 원문을 바탕으로 정리했으며, 기사와 사진의 저작권은 해당 언론사에 있습니다. 사진은 각 기사의 대표 사진을 언론사 서버에서 불러오며, 인용문은 원문 그대로입니다.</p>
   </div>
 
   <div class="shell"><svg class="arc" viewBox="0 0 1200 30" preserveAspectRatio="none" aria-hidden="true"><path d="M0,26 C300,2 900,2 1200,26"/></svg></div>
@@ -1740,7 +1811,7 @@ input[type=range]::-moz-range-thumb{width:15px; height:15px; border-radius:50%; 
     <div class="foot-grid">
       <div>
         <div class="row" style="gap:10px; margin-bottom:12px">
-          <svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="13" ry="5.6" fill="none" stroke="#E8913C" stroke-width="1.6" transform="rotate(-16 16 16)"/><circle cx="16" cy="16" r="2.6" fill="#E8F0F2"/></svg>
+          <svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="13" ry="5.6" fill="none" stroke="#C8661A" stroke-width="1.6" transform="rotate(-16 16 16)"/><circle cx="16" cy="16" r="2.6" fill="#12191C"/></svg>
           <b class="mono" style="letter-spacing:.14em; font-style:italic; font-size:13px">STARGROUND</b>
         </div>
         <p class="body-sm" style="max-width:38ch" data-ko="Digital Twin &amp; Blockchain-Based Carbon Emission Management Platform. 감축의 검증·보고·거래가 하나의 구조로 작동합니다." data-en="Digital twin and blockchain-based carbon emission management platform. Verification, reporting and trading operate as one structure.">Digital Twin &amp; Blockchain-Based Carbon Emission Management Platform. 감축의 검증·보고·거래가 하나의 구조로 작동합니다.</p>
@@ -1919,7 +1990,7 @@ $$('.subtab').forEach(function(t){ t.addEventListener('click', function(){ gotoS
   function draw(){
     ctx.clearRect(0, 0, w, h);
     /* horizon grid — the "ground" half of the name */
-    ctx.strokeStyle = 'rgba(35,50,58,.55)'; ctx.lineWidth = 1;
+    ctx.strokeStyle = 'rgba(18,25,28,.09)'; ctx.lineWidth = 1;
     for (var i = 1; i <= 7; i++){
       var y = h - Math.pow(i / 7, 1.9) * h * .42;
       ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke();
@@ -1927,24 +1998,24 @@ $$('.subtab').forEach(function(t){ t.addEventListener('click', function(){ gotoS
     /* stars */
     stars.forEach(function(s){
       ctx.globalAlpha = s.a * (0.6 + 0.4 * Math.sin(t * s.s + s.x));
-      ctx.fillStyle = '#9BADB5';
+      ctx.fillStyle = '#7C8A91';
       ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, 6.2832); ctx.fill();
     });
     ctx.globalAlpha = 1;
     /* orbit — the wordmark's ellipse, rendered at scale */
     var cx = w * .74, cy = h * .40, rx = Math.min(w * .30, 380), ry = rx * .30;
     ctx.save(); ctx.translate(cx, cy); ctx.rotate(-0.28);
-    ctx.strokeStyle = 'rgba(232,145,60,.34)'; ctx.lineWidth = 1.2;
+    ctx.strokeStyle = 'rgba(200,102,26,.45)'; ctx.lineWidth = 1.2;
     ctx.beginPath(); ctx.ellipse(0, 0, rx, ry, 0, 0, 6.2832); ctx.stroke();
-    ctx.strokeStyle = 'rgba(232,145,60,.13)';
+    ctx.strokeStyle = 'rgba(200,102,26,.18)';
     ctx.beginPath(); ctx.ellipse(0, 0, rx * 1.34, ry * 1.34, 0, 0, 6.2832); ctx.stroke();
     var a = t * .32;
-    ctx.fillStyle = '#E8913C';
+    ctx.fillStyle = '#C8661A';
     ctx.beginPath(); ctx.arc(Math.cos(a) * rx, Math.sin(a) * ry, 3.1, 0, 6.2832); ctx.fill();
-    ctx.globalAlpha = .3;
+    ctx.globalAlpha = .22;
     ctx.beginPath(); ctx.arc(Math.cos(a) * rx, Math.sin(a) * ry, 8, 0, 6.2832); ctx.fill();
-    ctx.globalAlpha = .55;
-    ctx.fillStyle = '#4FD1B6';
+    ctx.globalAlpha = .7;
+    ctx.fillStyle = '#0F8B71';
     ctx.beginPath(); ctx.arc(Math.cos(-a * .55 + 2) * rx * 1.34, Math.sin(-a * .55 + 2) * ry * 1.34, 2.2, 0, 6.2832); ctx.fill();
     ctx.restore();
     ctx.globalAlpha = 1;
@@ -2360,11 +2431,17 @@ function renderFund(){
 "use strict";
 /* ---------- 5. map, pathways & interactive components ---------- */
 
-/* sequential blue ramp, ordered for a dark surface: near-zero recedes into the ground */
-var SEQ = ['#1c5cab','#256abf','#2a78d6','#3987e5','#5598e7','#6da7ec','#86b6ef','#9ec5f4'];
-function seqColor(v, max){
-  var i = Math.min(SEQ.length - 1, Math.floor((v / max) * SEQ.length));
-  return SEQ[Math.max(0, i)];
+/* sequential blue ramp (steps 200→600), ordered for a light surface: near-zero recedes toward the ground
+   but the palest step still separates from the white panel */
+var SEQ = ['#9dc8f7','#84b9f3','#6aabf1','#519ced','#338ced','#257de0','#1b64be','#1757ac'];
+function seqIndex(v, max){ return Math.max(0, Math.min(SEQ.length - 1, Math.floor((v / max) * SEQ.length))); }
+function seqColor(v, max){ return SEQ[seqIndex(v, max)]; }
+/* label ink on a fill: white on the deep steps, near-black on the pale ones */
+function inkOn(hex){
+  var n = parseInt(hex.slice(1), 16), r = n >> 16 & 255, g = n >> 8 & 255, b = n & 255;
+  var lin = function(c){ c /= 255; return c <= .04045 ? c / 12.92 : Math.pow((c + .055) / 1.055, 2.4); };
+  var Lum = .2126 * lin(r) + .7152 * lin(g) + .0722 * lin(b);
+  return Lum < .2 ? '#FFFFFF' : '#12191C';
 }
 var MAXR = 160;
 
@@ -2392,11 +2469,13 @@ function renderKrMap(){
     g.appendChild(rect);
     var n = sv('text', { x:x + t.size / 2, y:y + t.size / 2 - 1, class:'plabel' });
     n.textContent = LANG === 'ko' ? r.ko : r.en;
-    n.setAttribute('fill', r.v / MAXR > 0.55 ? '#0A0F12' : '#E8F0F2');
+    /* inline style: the .plabel class fill would otherwise win over a fill attribute */
+    var ink = inkOn(seqColor(r.v, MAXR));
+    n.style.fill = ink;
     g.appendChild(n);
     var v = sv('text', { x:x + t.size / 2, y:y + t.size / 2 + 12, class:'plabel' });
     v.textContent = fmt(r.v, 1);
-    v.setAttribute('fill', r.v / MAXR > 0.55 ? 'rgba(10,15,18,.75)' : 'var(--ink-3)');
+    v.style.fill = ink; v.style.fillOpacity = '.78';
     g.appendChild(v);
     rect.addEventListener('mousemove', function(e){
       showTip(e, LANG === 'ko' ? r.ko : r.en, [
@@ -2409,8 +2488,8 @@ function renderKrMap(){
     svg.appendChild(g);
   });
   host.appendChild(el('p', 'src', L({
-    ko:'타일 카토그램 — 실제 지리 형상이 아니라 위치 관계만 표현합니다. 색이 밝을수록 배출량이 많습니다.',
-    en:'Tile cartogram — positional relationships only, not true geography. Lighter tiles emit more.'
+    ko:'타일 카토그램 — 실제 지리 형상이 아니라 위치 관계만 표현합니다. 색이 진할수록 배출량이 많습니다.',
+    en:'Tile cartogram — positional relationships only, not true geography. Darker tiles emit more.'
   })));
   var ramp = $('#mapRamp');
   if (ramp) ramp.style.background = 'linear-gradient(90deg,' + SEQ.join(',') + ')';
@@ -2547,12 +2626,12 @@ function renderPowerFlow(hostEl){
     var p = tileXY(r);
     C[r.k] = { cx:p.x + t.size / 2, cy:p.y + t.size / 2 };
     /* diverging: surplus (cool) ↔ deficit (warm), neutral grey at parity */
-    var col = r.ss >= 130 ? '#256abf' : r.ss >= 100 ? '#6da7ec' : r.ss >= 60 ? '#383835' : r.ss >= 25 ? '#e66767' : '#c33f3e';
-    var rect = sv('rect', { x:p.x, y:p.y, width:t.size, height:t.size, rx:3, fill:col, class:'prov', opacity:.9 });
+    var col = r.ss >= 130 ? '#1b64be' : r.ss >= 100 ? '#84b9f3' : r.ss >= 60 ? '#dcdfdb' : r.ss >= 25 ? '#f09a9a' : '#c33f3e';
+    var rect = sv('rect', { x:p.x, y:p.y, width:t.size, height:t.size, rx:3, fill:col, class:'prov', opacity:.92 });
     svg.appendChild(rect);
     var n = sv('text', { x:C[r.k].cx, y:C[r.k].cy + 3, class:'plabel' });
     n.textContent = LANG === 'ko' ? r.ko : r.en;
-    n.setAttribute('fill', '#E8F0F2');
+    n.style.fill = inkOn(col);
     svg.appendChild(n);
     rect.addEventListener('mousemove', function(e){
       showTip(e, LANG === 'ko' ? r.ko : r.en, [
@@ -3967,6 +4046,7 @@ var PRESS = [
     outlet: { ko:'마켓in · 이데일리', en:'Market in · Edaily' },
     by: { ko:'이윤정 기자', en:'' },
     url: 'https://marketin.edaily.co.kr/News/ReadE?newsId=03535846642298808',
+    photo: { src:'https://image.edaily.co.kr/images/photo/files/NP/S/2025/09/PS25091000712.jpg', alt:{ ko:'‘AI for a Sustainable Future’ 토론 세션 — 유준오 스타그라운드 대표(오른쪽)', en:'The “AI for a Sustainable Future” panel — STARGROUND CEO Junoh Yoo, right' }, credit:{ ko:'사진 · 이데일리', en:'Photo · Edaily' } },
     title: {
       ko:'서울 ESG 투자 컨퍼런스, 배려의 정신에서 AI·블록체인까지 ESG의 미래를 논하다',
       en:'Seoul ESG Investment Conference debates the future of ESG — from a spirit of care to AI and blockchain'
@@ -3993,6 +4073,7 @@ var PRESS = [
     outlet: { ko:'한국경제 · 네이트 뉴스', en:'The Korea Economic Daily · via Nate News' },
     by: { ko:'', en:'' },
     url: 'https://news.nate.com/view/20250820n20243',
+    photo: { src:'https://img.hankyung.com/photo/202508/0D.41452147.1.jpg', alt:{ ko:'‘스타그라운드’ 출범 MOA 확약 체결 현장 — 이태호 빌로우제로 대표(왼쪽)와 유준오 리브리드 대표', en:'Signing the STARGROUND launch MOA — BelowZero CEO Taeho Lee (left) and Rebreathe CEO Junoh Yoo' }, credit:{ ko:'사진 · 한국경제', en:'Photo · Hankyung' } },
     alt: { url:'https://www.hankyung.com/article/202508200868O', label:{ ko:'한국경제 원문', en:'Original at Hankyung' } },
     title: {
       ko:'빌로우제로, 리브리드와 ‘스타그라운드’ 공동 설립',
@@ -4021,6 +4102,7 @@ var PRESS = [
     outlet: { ko:'서울경제', en:'Seoul Economic Daily' },
     by: { ko:'김동호 기자', en:'' },
     url: 'https://www.sedaily.com/article/14100287',
+    photo: { src:'https://wimg.sedaily.com/news/legacy/2025/08/04/2GWHUIV006_1.jpg', alt:{ ko:'이태호 빌로우제로 대표(왼쪽)와 선우태웅 전국고물상연합회 기획실장이 업무확약서를 들고 기념촬영하는 모습', en:'BelowZero CEO Taeho Lee (left) and the association’s planning director holding the signed agreement' }, credit:{ ko:'사진 · 빌로우제로 제공, 서울경제', en:'Photo · BelowZero via Seoul Economic Daily' } },
     title: {
       ko:'빌로우제로-전국고물상연합회, 취약계층 기반 탄소감축 방법론 공동 개발 돌입',
       en:'BelowZero and the National Scrap Dealers Association begin co-developing a carbon-reduction methodology built on vulnerable workers’ recycling'
@@ -4063,6 +4145,16 @@ function dayLabel(d){
   return LANG === 'ko' ? (m + '.' + dd + ' (' + WD.ko[w] + ')') : (WD.en[w] + ' ' + dd + ' ' + MON[m - 1]);
 }
 function kstToday(){ return new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); }
+/* Publisher-hosted image, requested without a referrer (some news CDNs refuse
+   cross-site referrers) and lazily, since most sit below the fold. */
+function thumbImg(src, alt){
+  var im = document.createElement('img');
+  im.loading = 'lazy'; im.decoding = 'async';
+  im.referrerPolicy = 'no-referrer';
+  im.alt = alt || '';
+  im.src = src;
+  return im;
+}
 
 function renderPress(){
   var host = $('#pressList');
@@ -4073,6 +4165,18 @@ function renderPress(){
     var card = el('article', 'press-card');
 
     var meta = el('div', 'press-meta');
+    if (p.photo && isHttp(p.photo.src)){
+      /* the article's own lead photo, loaded from the publisher and linked back to the article */
+      var ph = el('a', 'press-photo');
+      ph.href = p.url; ph.target = '_blank'; ph.rel = 'noopener noreferrer';
+      ph.setAttribute('aria-hidden', 'true'); ph.tabIndex = -1;
+      var im = thumbImg(p.photo.src, L(p.photo.alt));
+      im.addEventListener('error', function(){ ph.remove(); cr.remove(); });
+      ph.appendChild(im);
+      meta.appendChild(ph);
+      var cr = el('span', 'press-credit', L(p.photo.credit));
+      meta.appendChild(cr);
+    }
     meta.appendChild(el('span', 'press-date', p.date.replace(/-/g, '.')));
     meta.appendChild(el('span', 'press-out', L(p.outlet)));
     if (p.by && p.by[LANG]) meta.appendChild(el('span', 'press-by', p.by[LANG]));
@@ -4158,8 +4262,15 @@ function renderFeed(){
     items.forEach(function(it){
       var a = el('a', 'feed-item');
       if (isHttp(it.url)){ a.href = it.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; }
-      a.appendChild(el('span', 'tag' + (it.cat === 'circular' ? ' ok' : ''), L(CAT_LABEL[it.cat] || CAT_LABEL.env)));
+      var th = el('span', 'feed-thumb');
+      if (isHttp(it.image)){
+        var im = thumbImg(it.image, '');
+        im.addEventListener('error', function(){ this.remove(); th.classList.add('none'); });
+        th.appendChild(im);
+      } else th.classList.add('none');
+      a.appendChild(th);
       var main = el('span', 'feed-main');
+      main.appendChild(el('span', 'tag' + (it.cat === 'circular' ? ' ok' : ''), L(CAT_LABEL[it.cat] || CAT_LABEL.env)));
       main.appendChild(el('span', 'feed-t', it.title));
       if (it.excerpt) main.appendChild(el('span', 'feed-x', it.excerpt));
       a.appendChild(main);
@@ -4187,8 +4298,8 @@ function renderFeed(){
 
   var srcs = data && Array.isArray(data.sources) ? data.sources.join(', ') : '';
   $('#feedNote').textContent = LANG === 'ko'
-    ? '기사 제목과 발췌문은 각 언론사가 공개한 RSS 피드에서 매일 자동으로 골라 오며, 저작권은 해당 언론사에 있습니다. 항목을 누르면 원문으로 이동합니다.' + (srcs ? ' 수집처: ' + srcs + '.' : '')
-    : 'Headlines and excerpts are picked automatically each day from publishers’ public RSS feeds and shown in the original Korean; copyright remains with each publisher. Select an item to open the original.' + (srcs ? ' Sources: ' + srcs + '.' : '');
+    ? '기사 제목과 발췌문은 각 언론사가 공개한 RSS 피드에서 매일 자동으로 골라 오며, 썸네일은 각 기사의 대표 이미지를 언론사 서버에서 그대로 불러옵니다. 저작권은 해당 언론사에 있으며, 항목을 누르면 원문으로 이동합니다.' + (srcs ? ' 수집처: ' + srcs + '.' : '')
+    : 'Headlines and excerpts are picked automatically each day from publishers’ public RSS feeds and shown in the original Korean; thumbnails are each article’s own lead image, loaded from the publisher. Copyright remains with each publisher. Select an item to open the original.' + (srcs ? ' Sources: ' + srcs + '.' : '');
 }
 
 $$('#feedSeg button').forEach(function(b){

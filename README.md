@@ -14,7 +14,7 @@ Digital Twin & Blockchain-Based Carbon Emission Management Platform.
 | 탭 | 내용 |
 |---|---|
 | 홈 | 문제 정의, STARGROUND OS 4계층 솔루션, 경쟁 포지션, 시장 규모, 함께하는 기관(Trusted by) 로고 |
-| 회사소개 | 회사 개요, 주주 구성, 팀, 연혁, 성장 로드맵, 투자 계획 |
+| 회사소개 | 회사 개요, 주주 구성, 창업 배경(대표 인사말), 팀, 연혁, 성장 로드맵, 투자 계획 |
 | 기술 | 4계층 아키텍처, Carbon Schema, MRV Object, Proof Token, 국제표준 매핑 |
 | 서비스 | Basic / Professional / Enterprise 플랜, 월 청구액 계산기 |
 | 탄소 데이터 | 배출 현황 · 이동 경로 · 배출권 등록·거래 콘솔 |
@@ -28,6 +28,7 @@ Digital Twin & Blockchain-Based Carbon Emission Management Platform.
 **데일리 브리핑** — GitHub Actions(`.github/workflows/news.yml`)가 매일 오전 7시(KST)에 `scripts/update-news.mjs`를 실행해 환경·자원순환·고물상 관련 기사 4–5건을 골라 `data/news.json`과 `data/news.js`에 추가하고 커밋합니다. 최근 30일치를 보관합니다.
 
 - 수집처: 환경일보, 그린포스트코리아, 한국환경신문, 워터저널, 임팩트온, 이투뉴스, 투데이에너지, 에너지데일리, ESG경제, 녹색경제신문, 철강금속신문의 공개 RSS. 제목·링크·언론사가 제공한 발췌문만 사용합니다.
+- 썸네일: 고른 기사마다 원문의 대표 이미지(og:image) 주소를 저장하고, 페이지는 그 이미지를 언론사 서버에서 바로 불러옵니다(파일을 복사해 두지 않음). 언론 보도 카드의 사진도 같은 방식입니다.
 - 선별: 제목 키워드 점수로 *자원순환·고물상*(최대 3건)과 *환경·기후*로 분류하고, 사건·사고·인사 기사와 같은 이야기를 다룬 중복 기사는 제외하며, 한 언론사는 하루 2건까지만 싣습니다.
 - **네이버 뉴스 검색 연동(선택)** — 저장소 Settings → Secrets and variables → Actions에 `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET`을 추가하면 네이버 뉴스 검색 결과도 함께 사용해 고물상 관련 기사 수집 범위가 넓어집니다. 키는 [네이버 개발자센터](https://developers.naver.com/apps/#/register)에서 검색 API 애플리케이션을 등록해 발급받습니다.
 - 수동 실행: Actions 탭 → *Daily news* → *Run workflow*. 로컬에서는 `node scripts/update-news.mjs --dry`로 결과만 미리 볼 수 있습니다 (Node 20 이상).
