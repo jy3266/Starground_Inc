@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T00:33:09+09:00",
+  "updated": "2026-11-29T11:44:06+09:00",
   "sources": [
     "환경일보",
     "그린포스트코리아",
@@ -18,24 +18,24 @@
       "date": "2026-11-29",
       "items": [
         {
-          "id": "6becba1f807a",
-          "cat": "env",
-          "title": "오산시, ‘제8차 미세먼지 계절관리제’ 시행",
-          "source": "환경일보",
-          "url": "https://www.hkbs.co.kr/news/articleView.html?idxno=839543",
-          "published": "2026-11-28T15:30:42+09:00",
-          "excerpt": "오산시(시장 조용호)는 12월부터 내년 3월까지 ‘제8차 미세먼지 계절관리제’를 시행한다고 밝혔다.시는 계절관리제 기간 초미세먼지(PM2.5) 평균 농도 22㎍/㎥를 목표로 수송·산업·건강보호·공공 등 6대 분야…",
-          "image": "https://cdn.hkbs.co.kr/news/thumbnail/202611/839543_570158_3840_v150.jpg"
+          "id": "5e1004e24a8e",
+          "cat": "circular",
+          "title": "[전남광주시] 폐아스콘 재활용·농업재해 인정…전남광주통합특별시, 적극행정 빛났다",
+          "source": "워터저널",
+          "url": "https://www.waterjournal.co.kr/news/articleView.html?idxno=90622",
+          "published": "2026-11-27T08:52:11+09:00",
+          "excerpt": "전남광주통합특별시(시장 민형배)가 행전안전부·인사혁신처·국무조정실이 공동 주관한 ‘2026 적극행정 우수사례 경진대회’에서 폐아스콘 재활용과 농업재해 인정 사례 2건이 우수사례로 선정, 각각 우수상(행정안전부…",
+          "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202611/90622_66641_2312_v150.jpg"
         },
         {
-          "id": "2342ac2bb4c6",
-          "cat": "env",
-          "title": "충남도, 수질 악화 천수만 ‘청정해역’으로 되살린다",
-          "source": "환경일보",
-          "url": "https://www.hkbs.co.kr/news/articleView.html?idxno=839822",
-          "published": "2026-11-28T14:49:27+09:00",
-          "excerpt": "충청남도가 담수호 방류에 따른 수질 악화와 어업 피해가 되풀이되고 있는 천수만을 ‘청정해역’으로 되살리기 위해 부남호 생태복원 중심의 4단계 로드맵을 마련했다.임성범 도 해양수산국장 직무대리는 27일 도청…",
-          "image": "https://cdn.hkbs.co.kr/news/thumbnail/202611/839822_570448_4137_v150.jpg"
+          "id": "561e68725617",
+          "cat": "circular",
+          "title": "[라잇루트] 텍스닉, 배터리 분리막 재활용 고기능성 원단 ‘네오가드’ 출시",
+          "source": "워터저널",
+          "url": "https://www.waterjournal.co.kr/news/articleView.html?idxno=90653",
+          "published": "2026-11-27T08:30:00+09:00",
+          "excerpt": "배터리 분리막 재활용 기반 첨단 소재 기업 라잇루트(대표 신민정)가 가벼운 무게에도 뛰어난 내절단성과 내구성을 갖춘 고기능성 원단 ‘네오가드(NEOGUARD)’를 출시하고, 자사 리사이클 소재 브랜드…",
+          "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202611/90653_66679_2327_v150.jpg"
         },
         {
           "id": "bbe476af7f48",
@@ -48,24 +48,24 @@
           "image": "https://cdn.impacton.net/news/photo/202611/30861_40978_5336.png"
         },
         {
-          "id": "b528a214a24e",
+          "id": "4282dfe62ed2",
           "cat": "env",
-          "title": "KR, 기술문서 6종 제·개정판 발간…탈탄소 대응 지원",
-          "source": "투데이에너지",
-          "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306203",
-          "published": "2026-11-27T16:35:35+09:00",
-          "excerpt": "KR 친환경 선박 관련 기술문서 6종을 제·개정판/ KR 제공 [투데이에너지 신일영 기자] KR(한국선급, 회장 이영석)은 해사업계의 선제적인 탈탄소 대응을 지원하기 위해 친환경 선박 관련 기술문서 6종을…",
-          "image": "https://cdn.todayenergy.kr/news/thumbnail/202611/306203_179528_2929_v150.jpg"
+          "title": "[분석] 국토 균형성장·탄소중립 통합 추진…정부, '5극 3특' 중심 국토·환경계획 연계 강화",
+          "source": "에너지데일리",
+          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205547",
+          "published": "2026-11-27T11:00:00+09:00",
+          "excerpt": "정부가 국토 균형성장과 탄소중립, 기후위기 대응을 하나의 국가 공간전략으로 연계하는 국토·환경계획 통합관리에 속도를 내고 있다. 인구감소와 지역소멸, 산업구조 변화에 대응해 초광역 성장거점을 육성하는 동시에…",
+          "image": "https://www.energydaily.co.kr/image/logo/snslogotrans_20260513093212.png"
         },
         {
-          "id": "3b3402251a1f",
+          "id": "cf552e8c5376",
           "cat": "env",
-          "title": "[COP31] 중국·중동 주도에 EU 반발…뒤바뀐 기후협상 구도",
-          "source": "ESG경제",
-          "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17581",
-          "published": "2026-11-27T15:47:44+09:00",
-          "excerpt": "제31차 유엔기후변화협약 당사국총회(COP31)에서 중국과 중동 국가들의 협상 영향력이 확대되면서 기존 선진국 중심의 국제 기후협상 구도가 달라졌다는 평가가 나왔다. 유럽연합(EU)과 미국 등 선진국이 결정문…",
-          "image": "https://cdn.esgeconomy.com/news/thumbnail/202611/17581_26134_4737_v150.jpg"
+          "title": "골드스탠다드, 식품 기부·할인 판매도 탄소크레딧으로 인정 추진",
+          "source": "임팩트온",
+          "url": "https://www.impacton.net/news/articleView.html?idxno=30870",
+          "published": "2026-11-27T10:52:18+09:00",
+          "excerpt": "국제 탄소인증기관 골드스탠다드(Gold Standard)가 판매되지 않은 식품을 회수해 기부하거나 할인 판매할 때 줄어드는 온실가스 배출량을 탄소크레딧으로 인정하는 방안을 추진한다. 식품 폐기 시 발생하는 메탄…",
+          "image": "https://cdn.impacton.net/news/photo/202611/30870_40990_4221.png"
         }
       ]
     },
