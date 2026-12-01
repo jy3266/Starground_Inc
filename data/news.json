@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T12:01:45+09:00",
+  "updated": "2026-12-01T19:18:05+09:00",
   "sources": [
     "환경일보",
     "그린포스트코리아",
@@ -14,6 +14,61 @@
     "철강금속신문"
   ],
   "days": [
+    {
+      "date": "2026-12-01",
+      "items": [
+        {
+          "id": "1512dddbdcf1",
+          "cat": "circular",
+          "title": "핵심광물 공급망, 확보부터 가공·재활용까지…KIGAM 연구자 신간 출간",
+          "source": "투데이에너지",
+          "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306292",
+          "published": "2026-12-01T11:26:31+09:00",
+          "excerpt": "'기후변화와 핵심광물', '광물은 어떻게 무기가 되는가' 표지 / 한국지질자원연구원 제공 [투데이에너지 김원빈 기자] 전기차와 배터리 보급 확대로 핵심광물 수요가 늘면서 안정적인 공급망 확보가 국가 자원안보의 주요…",
+          "image": "https://cdn.todayenergy.kr/news/thumbnail/202612/306292_179630_2525_v150.jpg"
+        },
+        {
+          "id": "5f4f4f251543",
+          "cat": "circular",
+          "title": "페트병 재활용부터 물 절약까지…생활 속 ‘환경 국가표준’ 10년의 성과",
+          "source": "한국환경신문",
+          "url": "https://www.ecotiger.co.kr/news/articleView.html?idxno=52957",
+          "published": "2026-12-01T09:26:11+09:00",
+          "excerpt": "한국환경산업기술원(원장 남광우)은 지난 10년간(2016~2025년) 환경 분야 국가표준 개발 성과와 향후 발전 방향을 담은 '환경분야 국가표준 10년 성과백서'를 발간한다고 12월 1일 밝혔다.한국환경산업기술원은…",
+          "image": "https://www.ecotiger.co.kr/image/logo/snslogo_20211213040612.png"
+        },
+        {
+          "id": "5ce2270df531",
+          "cat": "circular",
+          "title": "【기획③】 탄소 감축 넘어 자원순환까지…지속가능성 우수기업들의 환경경영",
+          "source": "임팩트온",
+          "url": "https://www.impacton.net/news/articleView.html?idxno=30903",
+          "published": "2026-11-30T13:07:05+09:00",
+          "excerpt": "기업의 환경경영을 살펴보는 주요 항목으로 온실가스 감축뿐 아니라 자원 이용과 폐기물 관리도 꼽혔다. 한국표준협회의 '2026 대한민국 지속가능성지수(KSI)'에서 55개 산업 가운데 36개 산업이 '지속가능한…",
+          "image": "https://cdn.impacton.net/news/photo/202611/30903_41026_27.png"
+        },
+        {
+          "id": "b91b5f411cc5",
+          "cat": "env",
+          "title": "토탈에너지스, 2030년 추가 감축분 절반을 탄소크레딧으로…에니는 절대배출량 목표 삭제",
+          "source": "임팩트온",
+          "url": "https://www.impacton.net/news/articleView.html?idxno=30923",
+          "published": "2026-12-01T11:53:57+09:00",
+          "excerpt": "유럽의 화석연료기업 토탈에너지스(TotalEnergies)와 에니(Eni)가 중장기 온실가스 감축목표 달성을 위해 탄소크레딧 확보에 속도를 내고 있다. 토탈에너지스는 지난해 탄소크레딧 구매를 위해 역대 최대 규모인…",
+          "image": "https://cdn.impacton.net/news/photo/202612/30923_41046_3422.png"
+        },
+        {
+          "id": "33f25667a746",
+          "cat": "env",
+          "title": "LG전자, 블루카본 신사업 타진…日 탄소배출권 개발업체와 협력",
+          "source": "ESG경제",
+          "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17603",
+          "published": "2026-12-01T10:44:51+09:00",
+          "excerpt": "LG전자가 일본의 탄소배출권 개발업체와 손잡고 블루카본 신사업 가능성을 검토한다. 자체 개발한 기능성 신소재를 활용해 필리핀에서 맹그로브 복원 효과를 검증하고, 실증 결과를 바탕으로 대규모 복원 사업과 신규 투자…",
+          "image": "https://cdn.esgeconomy.com/news/thumbnail/202612/17603_26173_3412_v150.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "items": [
