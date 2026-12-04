@@ -1,11 +1,10 @@
 {
-  "updated": "2026-12-04T06:16:24+09:00",
+  "updated": "2026-12-04T19:52:37+09:00",
   "sources": [
     "환경일보",
     "그린포스트코리아",
     "한국환경신문",
     "워터저널",
-    "임팩트온",
     "이투뉴스",
     "투데이에너지",
     "에너지데일리",
@@ -18,24 +17,44 @@
       "date": "2026-12-04",
       "items": [
         {
+          "id": "d55414def5af",
+          "cat": "circular",
+          "title": "재정난 겪는 인천 서해구, 행정물품 재사용·공동활용 제도화…예산 절감 나선다",
+          "source": "녹색경제신문",
+          "url": "https://www.greened.kr/news/articleView.html?idxno=356438",
+          "published": "2026-12-04T12:20:51+09:00",
+          "excerpt": "재정난을 겪고 있는 인천 서해구가 행정물품 재사용과 공동활용을 확대하는 제도 마련에 나섰다. 앞으로는 일정 금액 이상의 물품을 새로 구매할 경우 기존 유휴물품 활용 가능성을 우선 검토해야 한다.서해구의회는 홍육례…",
+          "image": "https://www.greened.kr/news/photo/202612/356438_408736_4136.jpg"
+        },
+        {
+          "id": "3678f4a1e120",
+          "cat": "circular",
+          "title": "[스페인] EIB, 산업장비 자원순환·전동화에 4천만유로 지원",
+          "source": "워터저널",
+          "url": "https://www.waterjournal.co.kr/news/articleView.html?idxno=90818",
+          "published": "2026-12-04T09:15:00+09:00",
+          "excerpt": "유럽투자은행(EIB)과 스페인 산업서비스 기업 GAM은 순환경제와 전동화, 디지털화를 중심으로 한 사업모델 전환에 속도를 내기 위해 4천만 유로(약 570억 원) 규모의 대출 계약을 체결했다. GAM은 스페인을…",
+          "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202612/90818_66829_556_v150.jpg"
+        },
+        {
           "id": "9a53c82d271f",
           "cat": "circular",
           "title": "전기차 배터리 구독제 도입··· 사용후 배터리 자원순환 촉진할까",
           "source": "그린포스트코리아",
           "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308255",
           "published": "2026-12-03T19:14:45+09:00",
-          "excerpt": "정부가 내년 1월 전기차 배터리 구독 서비스 도입을 추진하면서 사용후 배터리의 회수와 유통에도 변화가 예상된다. 차체와 배터리의 소유권을 분리해 소비자의 초기 차량 구매비용을 낮추는 한편, 리스 사업자를 통한…",
+          "excerpt": "정부가 내년 전기차 배터리 구독 서비스 도입을 추진하면서 사용후 배터리의 회수와 유통에도 변화가 예상된다. 차체와 배터리의 소유권을 분리해 소비자의 초기 차량 구매비용을 낮추는 한편, 리스 사업자를 통한 배터리…",
           "image": "https://cdn.greenpostkorea.co.kr/news/photo/202612/308255_312222_5136.png"
         },
         {
-          "id": "a3738a87a91f",
-          "cat": "circular",
-          "title": "RIST, 폐배터리 재활용 경제성 높인다…국제학회 최우수 논문상",
-          "source": "철강금속신문",
-          "url": "https://www.snmnews.com/news/articleView.html?idxno=578280",
-          "published": "2026-12-03T16:08:20+09:00",
-          "excerpt": "포항산업과학연구원(RIST, 원장 고동준)이 다 쓴 배터리를 환경오염 없이 더 낮은 비용으로 재활용할 수 있는 핵심 기술을 제시해 국제 무대에서 연구 역량을 인정받았다.RIST는 소재공정연구그룹 이고기 수석연구원과…",
-          "image": "https://www.snmnews.com/news/thumbnail/202612/578280_355355_743_v150.jpg"
+          "id": "7308ed4e16f5",
+          "cat": "env",
+          "title": "[기후부] 탄소 포집·활용·저장 및 제거(CCUS·CDR) 실적 배출권거래제 활용 가능해진다",
+          "source": "워터저널",
+          "url": "https://www.waterjournal.co.kr/news/articleView.html?idxno=90810",
+          "published": "2026-12-04T08:59:00+09:00",
+          "excerpt": "기후에너지환경부(장관 김성환)는 12월 1일부터 2일까지 제72차 배출량 인증위원회(이하 인증위원회)를 개최해 탄소 포집·활용·저장(CCUS) 및 탄소제거(CDR) 실적을 배출권거래제 외부사업에서 인정하는 내용을…",
+          "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202612/90810_66824_4242_v150.jpg"
         },
         {
           "id": "25ec5e436bf1",
@@ -46,26 +65,6 @@
           "published": "2026-12-03T14:38:34+09:00",
           "excerpt": "유럽의회 환경위원회 소속 5개 정치그룹이 유럽연합(EU) 배출권거래제(ETS) 개혁안에 대한 잠정 합의에 도달했다. 지난 7월 EU 집행위원회가 제시한 개혁안보다 역내 온실가스 감축을 강화하는 동시에 산업계에 대한…",
           "image": "https://cdn.esgeconomy.com/news/thumbnail/202612/17639_26236_5146_v150.jpg"
-        },
-        {
-          "id": "33b212c2c122",
-          "cat": "env",
-          "title": "【데일리 ESG 정책 브리핑】탄소제거 배출권 인정·에너지경비 납품대금 연동 시행",
-          "source": "임팩트온",
-          "url": "https://www.impacton.net/news/articleView.html?idxno=30953",
-          "published": "2026-12-03T09:46:00+09:00",
-          "excerpt": "◆ 데일리 ESG 정책_26.12.3.1. 바이오차·광물탄산화 등 탄소제거 배출권 방법론 등록정부가 탄소 포집·활용·저장(CCUS) 및 탄소제거(CDR) 기술을 활용한 온실가스 감축실적을 배출권거래제 외부사업에서…",
-          "image": "https://cdn.impacton.net/news/photo/202612/30953_41089_4147.jpg"
-        },
-        {
-          "id": "affa85d8a129",
-          "cat": "env",
-          "title": "[기후부] 탄소 포집·활용·저장 및 제거(CCUS·CDR) 실적 배출권거래제 활용 가능해진다",
-          "source": "워터저널",
-          "url": "https://www.waterjournal.co.kr/news/articleView.html?idxno=90767",
-          "published": "2026-12-03T08:26:00+09:00",
-          "excerpt": "기후에너지환경부(장관 김성환)는 12월 1일부터 2일까지 제72차 배출량 인증위원회(이하 인증위원회)를 개최해 탄소 포집·활용·저장(CCUS) 및 탄소제거(CDR) 실적을 배출권거래제 외부사업에서 인정하는 내용을…",
-          "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202612/90767_66789_4610_v150.jpg"
         }
       ]
     },
