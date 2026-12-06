@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T12:13:02+09:00",
+  "updated": "2026-12-06T11:51:27+09:00",
   "sources": [
     "환경일보",
     "그린포스트코리아",
@@ -13,6 +13,51 @@
     "철강금속신문"
   ],
   "days": [
+    {
+      "date": "2026-12-06",
+      "items": [
+        {
+          "id": "2c777df4b486",
+          "cat": "circular",
+          "title": "[환경톡톡] 소비가 바꾸는 제품, 설계가 바꾸는 자원순환",
+          "source": "환경일보",
+          "url": "https://www.hkbs.co.kr/news/articleView.html?idxno=840401",
+          "published": "2026-12-05T15:30:40+09:00",
+          "excerpt": "과거에는 필요한 제품을 구매해 소유하는 것이 일반적이었다면, 최근에는 원하는 기능이나 서비스를 선택적으로 이용하는 소비 방식도 확산되고 있다. 이러한 변화는 ‘트렌드 코리아 2026’에서 제시한…",
+          "image": "https://cdn.hkbs.co.kr/news/thumbnail/202612/840401_571022_2750_v150.jpg"
+        },
+        {
+          "id": "b56ac4b89e02",
+          "cat": "env",
+          "title": "기후예산 25조원··· 산업과 일상의 녹색전환 촉진",
+          "source": "환경일보",
+          "url": "https://www.hkbs.co.kr/news/articleView.html?idxno=840350",
+          "published": "2026-12-05T13:25:28+09:00",
+          "excerpt": "정부가 내년도 기후·에너지·환경 분야에 25조원 이상의 재정을 투입한다. 첨단산업의 전력·용수 공급 기반 확충과 재생에너지 보급, 수송·열에너지 전기화에 투자를 확대하는 한편, 기후재난 대응과 순환경제 전환, 국민…",
+          "image": "https://cdn.hkbs.co.kr/news/thumbnail/202612/840350_571010_1632_v150.jpg"
+        },
+        {
+          "id": "92cfba5bf270",
+          "cat": "env",
+          "title": "농진청, 벼 유전가 편집해 가뭄 저항성 향상 확인",
+          "source": "환경일보",
+          "url": "https://www.hkbs.co.kr/news/articleView.html?idxno=840387",
+          "published": "2026-12-05T10:54:06+09:00",
+          "excerpt": "농촌진흥청(청장 이승돈)은 국내 벼 품종인 삼광벼에서 가뭄 저항성 관련 유전자를 탐색하고, 이를 바탕으로 가뭄 저항성 관련 주요 유전자를 발굴했다.최근 기후변화로 가뭄과 폭염 등 이상기상이 잦아지면서 안정적인…",
+          "image": "https://www.hkbs.co.kr/image/logo/snslogo_20240418024857.jpg"
+        },
+        {
+          "id": "dfaae2e8ea10",
+          "cat": "env",
+          "title": "남동발전, 민간 주도 일자리 창출 생태계 구축 성과 인정",
+          "source": "에너지데일리",
+          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205850",
+          "published": "2026-12-05T07:43:58+09:00",
+          "excerpt": "한국남동발전(사장 이현빈)은 지난 4일 한국고용진흥협회가 주관한 ‘2026년 대한민국 고용진흥대상 시상식’에서 고용노동부 장관상을 수상했다고 밝혔다.이번 수상은 일자리 생태계 고도화를 통해 지속가능한 민간 일자리…",
+          "image": "https://cdn.energydaily.co.kr/news/photo/202612/205850_205390_4349.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "items": [
