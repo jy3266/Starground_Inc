@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T11:56:21+09:00",
+  "updated": "2026-12-08T16:20:40+09:00",
   "sources": [
     "환경일보",
     "그린포스트코리아",
@@ -14,6 +14,61 @@
     "철강금속신문"
   ],
   "days": [
+    {
+      "date": "2026-12-08",
+      "items": [
+        {
+          "id": "874e68f312a8",
+          "cat": "circular",
+          "title": "[형강] 3주 연속 하락할까…철스크랩도 또 내려",
+          "source": "철강금속신문",
+          "url": "https://www.snmnews.com/news/articleView.html?idxno=578468",
+          "published": "2026-12-08T11:45:00+09:00",
+          "excerpt": "12월 둘째 주 국산 중소형 H형강 유통시세는 톤당 118만~119만원으로 전주 대비 약보합 출발했다. 유통시세는 지난달 말에 이어 지난주까지 2주 연속 하락하면서 낙폭도 총 3만원까지 확대된 상황이다.본격적인…",
+          "image": "https://www.snmnews.com/image/logo/snslogo_20220808023605.png"
+        },
+        {
+          "id": "9579f7425fd0",
+          "cat": "circular",
+          "title": "中 타이항강철, AI 철스크랩 등급 판정 도입…정확도 98%",
+          "source": "철강금속신문",
+          "url": "https://www.snmnews.com/news/articleView.html?idxno=578460",
+          "published": "2026-12-08T11:04:02+09:00",
+          "excerpt": "중국 허베이성 소재 타이항철강그룹이 인공지능(AI)을 활용한 철스크랩 등급 판정 시스템을 운영하고 있다.최근 차이나데일리 보도에 따르면 허베이성 한단시 우안에 위치한 타이항철강은 철스크랩 검수장에 AI 영상분석…",
+          "image": "https://www.snmnews.com/image/logo/snslogo_20220808023605.png"
+        },
+        {
+          "id": "ded609afea6b",
+          "cat": "circular",
+          "title": "일본 리버·스미토모화학, 폐차 플라스틱 車부품 원료로 재활용…연 1700톤 처리",
+          "source": "임팩트온",
+          "url": "https://www.impacton.net/news/articleView.html?idxno=31010",
+          "published": "2026-12-07T16:15:57+09:00",
+          "excerpt": "일본 자원재활용 기업 리버(REVER)가 폐차에서 추출한 플라스틱을 자동차 부품용 재생원료로 공급하는 시설을 구축했다. 자동차 해체부터 폐기물 처리, 화학 공정까지 하나로 잇는 재생 플라스틱 공급망을 확보하기…",
+          "image": "https://cdn.impacton.net/news/photo/202612/31010_41175_5455.jpg"
+        },
+        {
+          "id": "fd72b90247c1",
+          "cat": "env",
+          "title": "한국투자증권, 토큰증권 시장 선점 나선다··· 탄소배출권까지 상품화",
+          "source": "그린포스트코리아",
+          "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308293",
+          "published": "2026-12-08T15:23:16+09:00",
+          "excerpt": "한국투자증권이 내년 2월 토큰증권(STO) 제도 시행을 앞두고 초기 시장 선점에 나섰다.기존 금융상품인 주식과 채권, 펀드뿐 아니라 탄소배출권 관련 사업까지 투자 대상으로 발굴하며 상품군을 확대하고 있다. 상품…",
+          "image": "https://cdn.greenpostkorea.co.kr/news/photo/202612/308293_312270_1619.jpg"
+        },
+        {
+          "id": "59493322f0a8",
+          "cat": "env",
+          "title": "EU 배출권 무상할당 개편 추진…감축계획만으로 받는 물량 95%→0%",
+          "source": "임팩트온",
+          "url": "https://www.impacton.net/news/articleView.html?idxno=31021",
+          "published": "2026-12-08T11:23:39+09:00",
+          "excerpt": "유럽연합(EU)이 기업의 탄소감축 투자 실적에 따른 배출권 무상할당을 추진한다.지난 7일(현지시각) 로이터에 따르면 유럽의회 환경위원회는 배출권거래제(ETS) 개편안을 찬성 54표, 반대 31표, 기권 2표로…",
+          "image": "https://cdn.impacton.net/news/photo/202612/31021_41188_1656.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "items": [
