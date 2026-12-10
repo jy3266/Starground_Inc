@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:16:33+09:00",
+  "updated": "2026-12-10T19:04:34+09:00",
   "sources": [
     "환경일보",
     "그린포스트코리아",
@@ -14,6 +14,61 @@
     "철강금속신문"
   ],
   "days": [
+    {
+      "date": "2026-12-10",
+      "items": [
+        {
+          "id": "18a16165d79c",
+          "cat": "circular",
+          "title": "'아름다운 나눔보따리' 5년 ···폐지수거 어르신의 삶은 얼마나 달라졌나",
+          "source": "그린포스트코리아",
+          "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308315",
+          "published": "2026-12-10T16:41:46+09:00",
+          "excerpt": "평균 연령 79.3세,하루 5000원 미만 소득 63%. 폐지를 주워 지역 자원순환에 힘을 보태는 고령의 ‘자원재생활동가’들이 마주한 현실이다. 폭염과 한파, 교통사고 위험에 노출돼 있지만 생계 부담 탓에 발걸음을…",
+          "image": "https://cdn.greenpostkorea.co.kr/news/photo/202612/308315_312305_1342.jpg"
+        },
+        {
+          "id": "15283fe28d44",
+          "cat": "circular",
+          "title": "[정책브리핑] 순환경제 기본계획…10년뒤 1인당 생활폐기물 10%↓",
+          "source": "ESG경제",
+          "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17712",
+          "published": "2026-12-10T09:23:48+09:00",
+          "excerpt": "첫 순환경제 기본계획 수립…10년 뒤 1인당 생활폐기물 10%↓정부가 2036년까지 1인당 생활폐기물 발생량을 2020년 대비 10%, 국내총생산(GDP) 대비 사업장폐기물 발생량을 30% 줄이기로 했다. 이를…",
+          "image": "https://cdn.esgeconomy.com/news/thumbnail/202612/17712_26396_530_v150.jpg"
+        },
+        {
+          "id": "9aa6c4975b2d",
+          "cat": "circular",
+          "title": "철스크랩 공급망 안정·특수강 산업 고도화…철강 탄소중립 전환 입법 추진",
+          "source": "에너지데일리",
+          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206001",
+          "published": "2026-12-10T08:00:43+09:00",
+          "excerpt": "국내 철강산업의 탄소중립 전환을 뒷받침하기 위해 원료 수급 안정과 고부가가치 소재 생산 역량 강화, 에너지 비용 부담 완화를 연계하는 입법이 추진된다. 저탄소 철강 생산에 필요한 철스크랩을 안정적으로 확보하고…",
+          "image": "https://cdn.energydaily.co.kr/news/photo/202612/206001_205529_023.jpg"
+        },
+        {
+          "id": "2d613626a4cd",
+          "cat": "env",
+          "title": "국립공원공단, 올해 ‘에너지 자립마을’ 37곳 조성…탄소 205톤 감축",
+          "source": "한국환경신문",
+          "url": "https://www.ecotiger.co.kr/news/articleView.html?idxno=53026",
+          "published": "2026-12-10T09:41:45+09:00",
+          "excerpt": "기후에너지환경부 산하 국립공원공단(이사장 주대영)은 기후위기 대응과 주민 에너지 복지 향상을 위해 국립공원 에너지 자립마을 37곳을 조성했으며, 2030년까지 국립공원 전체 마을지구에 태양광 보급을 확대할…",
+          "image": "https://cdn.ecotiger.co.kr/news/thumbnail/202612/53026_54507_3950_v150.jpg"
+        },
+        {
+          "id": "3f4f76e11691",
+          "cat": "env",
+          "title": "[2026 환경경제대상] 위성·AI로 메탄 잡는 땡스카본··· \"내년 해외 탄소크레딧 발행\"",
+          "source": "그린포스트코리아",
+          "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308306",
+          "published": "2026-12-09T17:44:53+09:00",
+          "excerpt": "\"기후위기 시대, 선한 의도만큼 중요한 것은 '실제로 어떤 변화를 만들어냈느냐'는 것입니다\"김해원 땡스카본 대표는 이 같은 경영철학을 바탕으로 탄소감축 성과를 일궈낸 공로를 인정받아 '2026 환경경제대상'…",
+          "image": "https://cdn.greenpostkorea.co.kr/news/photo/202612/308306_312302_4327.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "items": [
