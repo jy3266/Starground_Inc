@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T19:04:34+09:00",
+  "updated": "2026-12-11T20:15:40+09:00",
   "sources": [
     "환경일보",
     "그린포스트코리아",
@@ -14,6 +14,61 @@
     "철강금속신문"
   ],
   "days": [
+    {
+      "date": "2026-12-11",
+      "items": [
+        {
+          "id": "7f8a1812c096",
+          "cat": "circular",
+          "title": "스위스스틸, 금속재활용 합작법인 설립…2030년까지 신규 채굴·제련 원료 20% 감축 추진",
+          "source": "임팩트온",
+          "url": "https://www.impacton.net/news/articleView.html?idxno=31095",
+          "published": "2026-12-11T16:40:51+09:00",
+          "excerpt": "글로벌 특수강 제조사 스위스스틸그룹(Swiss Steel Group)이 금속재활용기업과 합작법인을 설립해 철스크랩 장기 조달에 나선다. 재활용기업의 원료 조달망에 철강사의 제강 기술을 결합해 니켈·크롬·몰리브덴…",
+          "image": "https://cdn.impacton.net/news/photo/202612/31095_41269_1931.png"
+        },
+        {
+          "id": "7afc2a80e34b",
+          "cat": "circular",
+          "title": "정부, 철강·알루미늄도 에코디자인…순환경제 10년 계획",
+          "source": "철강금속신문",
+          "url": "https://www.snmnews.com/news/articleView.html?idxno=578646",
+          "published": "2026-12-11T15:38:00+09:00",
+          "excerpt": "정부가 철강·알루미늄 제품에 ‘한국형 에코디자인 제도(K-ESPR)’를 도입해 순환 가능한 제품의 시장 비율을 높이겠다고 밝혔다. 재생원료 사용을 늘려 자원 소비를 줄이고 공급망 취약점을 보강한다는 구상이다. 이와…",
+          "image": "https://www.snmnews.com/news/thumbnail/202612/578646_355629_3417_v150.jpg"
+        },
+        {
+          "id": "606e5588bd4e",
+          "cat": "circular",
+          "title": "[기후부] ‘제1차 순환경제 기본계획(2027~2036)’ 공개…무채굴·순환으로 새로운 녹색문명 설계",
+          "source": "워터저널",
+          "url": "https://www.waterjournal.co.kr/news/articleView.html?idxno=90974",
+          "published": "2026-12-11T08:50:00+09:00",
+          "excerpt": "기후에너지환경부(장관 김성환)는 12월 9일 오전, 김성환 장관이 대한민국 순환경제 전환의 이정표가 될 ‘제1차 순환경제 기본계획(2027~2036)’을 정부서울청사에서 열린 제5차 국가기후위기대응위원회 전체…",
+          "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202612/90974_67090_2859_v150.jpg"
+        },
+        {
+          "id": "90cf35389a0a",
+          "cat": "env",
+          "title": "탄소중립이 여는 새 시장…히트펌프·해상풍력·전력망, 韓 성장동력으로",
+          "source": "ESG경제",
+          "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17743",
+          "published": "2026-12-11T13:45:04+09:00",
+          "excerpt": "글로벌 탄소중립 전환이 국내 제조업의 새로운 성장 기회가 될 수 있다는 분석이 나왔다. 산업 부문의 전기화와 재생에너지 확대, 인공지능(AI) 데이터센터 확산 등이 맞물리면서 히트펌프와 해상풍력, 전력망 관련…",
+          "image": "https://cdn.esgeconomy.com/news/thumbnail/202612/17743_26447_2630_v150.jpg"
+        },
+        {
+          "id": "42a2aaf27dcc",
+          "cat": "env",
+          "title": "탄소크레딧 인증도 디지털 전환…골드스탠다드, 디지털 MRV 본격 도입",
+          "source": "임팩트온",
+          "url": "https://www.impacton.net/news/articleView.html?idxno=31077",
+          "published": "2026-12-11T08:32:06+09:00",
+          "excerpt": "글로벌 자발적 탄소시장(VCM)의 주요 인증기관인 골드스탠다드가 탄소감축 사업의 데이터 수집부터 감축량 산정, 검증, 탄소크레딧 발급에 이르는 전 과정을 디지털화한다. 탄소감축 방법론 자체를 컴퓨터가 읽고 처리할…",
+          "image": "https://cdn.impacton.net/news/photo/202612/31077_41255_4213.png"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "items": [
