@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T18:45:49+09:00",
+  "updated": "2026-12-16T00:51:40+09:00",
   "sources": [
     "환경일보",
     "그린포스트코리아",
@@ -14,6 +14,61 @@
     "철강금속신문"
   ],
   "days": [
+    {
+      "date": "2026-12-16",
+      "items": [
+        {
+          "id": "328ace85a605",
+          "cat": "circular",
+          "title": "한국환경공단, AI·자원순환·하수열로 환경서비스 혁신…산업현장 확산 주목",
+          "source": "에너지데일리",
+          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206191",
+          "published": "2026-12-15T18:35:18+09:00",
+          "excerpt": "인공지능(AI)을 활용한 택배 포장폐기물 감축부터 하수처리 과정에서 발생하는 미활용 열에너지의 자원화, 다회용기 순환체계 구축까지 환경 분야의 업무 혁신이 국민 생활과 산업현장으로 확대되고 있다. 한국환경공단이…",
+          "image": "https://cdn.energydaily.co.kr/news/photo/202612/206191_205730_3015.jpg"
+        },
+        {
+          "id": "390e84af0de8",
+          "cat": "circular",
+          "title": "배송 포장 넘어 물류센터 폐기물까지···쿠팡 자원순환 범위 넓혀",
+          "source": "그린포스트코리아",
+          "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308362",
+          "published": "2026-12-15T12:36:07+09:00",
+          "excerpt": "쿠팡의 자원순환이 고객에게 배송되는 포장재를 넘어 물류센터 운영 과정에서 나오는 폐기물로 넓어졌다. 쿠팡풀필먼트서비스(CFS)는 센터에서 나온 폐전자제품을 회수한 실적으로 정부 포상을 받았고…",
+          "image": "https://cdn.greenpostkorea.co.kr/news/photo/202612/308362_312364_3236.jpg"
+        },
+        {
+          "id": "57768fe9763e",
+          "cat": "circular",
+          "title": "獨 코베스트로, EU 폐차규제 대응…中 재활용기업 투자로 재생원료 공급망 확보",
+          "source": "임팩트온",
+          "url": "https://www.impacton.net/news/articleView.html?idxno=31134",
+          "published": "2026-12-15T12:16:10+09:00",
+          "excerpt": "독일 소재기업 코베스트로(Covestro)가 중국 폐차 플라스틱 재활용기업에 투자한다.지난 3일(현지시각) 코베스트로는 중국 재활용기업 아우셀의 신설 자회사인 톈진 아우셀에 전략적 투자를 단행한다고 밝혔다…",
+          "image": "https://cdn.impacton.net/news/photo/202612/31134_41321_631.png"
+        },
+        {
+          "id": "ffab3c548f02",
+          "cat": "env",
+          "title": "CFS, 온실가스 감축·탄소자산 관리 추진…‘친환경 물류체계 구축’ 속도",
+          "source": "ESG경제",
+          "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17778",
+          "published": "2026-12-15T16:57:53+09:00",
+          "excerpt": "쿠팡풀필먼트서비스(CFS)가 기후핀테크 전문기업 후시파트너스와 손잡고 온실가스 감축 및 탄소자산 관리를 위한 친환경 물류체계 구축에 나선다.CFS는 15일 서울 송파 오피스에서 후시파트너스와 친환경 물류체계 구축을…",
+          "image": "https://cdn.esgeconomy.com/news/thumbnail/202612/17778_26528_5027_v150.jpg"
+        },
+        {
+          "id": "d73f9a7cf013",
+          "cat": "env",
+          "title": "글로벌 탄소크레딧 사업 9954개 분석…BBB등급 이상 3.6% 불과, 평가기관별 등급도 엇갈려",
+          "source": "임팩트온",
+          "url": "https://www.impacton.net/news/articleView.html?idxno=31125",
+          "published": "2026-12-15T10:46:30+09:00",
+          "excerpt": "글로벌 자발적 탄소시장에서 활동 중인 탄소감축 사업 중 투자적격 등급을 받은 사업은 3.6%에 불과한 것으로 나타났다. 누적 크레딧 발행량 기준으로도 투자적격 사업의 비중은 8.6%에 그쳤다.지난 8일 글로벌…",
+          "image": "https://cdn.impacton.net/news/photo/202612/31125_41307_3313.png"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "items": [
