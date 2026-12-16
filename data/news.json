@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T00:51:40+09:00",
+  "updated": "2026-12-16T18:39:39+09:00",
   "sources": [
     "환경일보",
     "그린포스트코리아",
@@ -18,24 +18,24 @@
       "date": "2026-12-16",
       "items": [
         {
-          "id": "328ace85a605",
+          "id": "cb65e80f1445",
           "cat": "circular",
-          "title": "한국환경공단, AI·자원순환·하수열로 환경서비스 혁신…산업현장 확산 주목",
-          "source": "에너지데일리",
-          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206191",
-          "published": "2026-12-15T18:35:18+09:00",
-          "excerpt": "인공지능(AI)을 활용한 택배 포장폐기물 감축부터 하수처리 과정에서 발생하는 미활용 열에너지의 자원화, 다회용기 순환체계 구축까지 환경 분야의 업무 혁신이 국민 생활과 산업현장으로 확대되고 있다. 한국환경공단이…",
-          "image": "https://cdn.energydaily.co.kr/news/photo/202612/206191_205730_3015.jpg"
+          "title": "BIR, “철스크랩 수출 제한, 장기적 공급 감소 및 철강산업 탈탄소화 저해 우려”",
+          "source": "철강금속신문",
+          "url": "https://www.snmnews.com/news/articleView.html?idxno=578818",
+          "published": "2026-12-16T13:29:25+09:00",
+          "excerpt": "국제재활용협회(BIR)는 철스크랩의 국제 무역에 대한 규제가 강화됨에 따라 무역장벽이 철스크랩 수집 및 가공에 대한 투자를 위축시켜 장기적인 공급량을 감소시키고 철강산업의 탈탄소화를 저해할 수 있다고…",
+          "image": "https://www.snmnews.com/image/logo/snslogo_20220808023605.png"
         },
         {
-          "id": "390e84af0de8",
+          "id": "eb80532f65b2",
           "cat": "circular",
-          "title": "배송 포장 넘어 물류센터 폐기물까지···쿠팡 자원순환 범위 넓혀",
-          "source": "그린포스트코리아",
-          "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308362",
-          "published": "2026-12-15T12:36:07+09:00",
-          "excerpt": "쿠팡의 자원순환이 고객에게 배송되는 포장재를 넘어 물류센터 운영 과정에서 나오는 폐기물로 넓어졌다. 쿠팡풀필먼트서비스(CFS)는 센터에서 나온 폐전자제품을 회수한 실적으로 정부 포상을 받았고…",
-          "image": "https://cdn.greenpostkorea.co.kr/news/photo/202612/308362_312364_3236.jpg"
+          "title": "EU 순환경제법 공개…EPR 신고 간소화·재생원료 환경성과 따라 분담금 차등화",
+          "source": "임팩트온",
+          "url": "https://www.impacton.net/news/articleView.html?idxno=31142",
+          "published": "2026-12-16T09:54:25+09:00",
+          "excerpt": "유럽연합(EU)이 기업의 재활용 분담금 산정기준 개편을 추진한다.지난 15일(현지시각) EU 집행위원회는 생산자책임재활용제도(EPR)의 등록·보고 절차를 통합하고 제품의 환경성과에 따라 분담금을 차등화하는 내용의…",
+          "image": "https://cdn.impacton.net/news/photo/202612/31142_41329_537.png"
         },
         {
           "id": "57768fe9763e",
@@ -48,6 +48,16 @@
           "image": "https://cdn.impacton.net/news/photo/202612/31134_41321_631.png"
         },
         {
+          "id": "1a2b24eff5ca",
+          "cat": "env",
+          "title": "[한국환경정보연구센터] 탄소중립 건물에너지 전문가 양성과정 추진",
+          "source": "워터저널",
+          "url": "https://www.waterjournal.co.kr/news/articleView.html?idxno=91038",
+          "published": "2026-12-16T08:52:56+09:00",
+          "excerpt": "한국환경정보연구센터(회장 이재성)는 부설 탄소중립건물에너지연구소를 통해 건물의 에너지 사용량과 냉난방 비용을 줄이고 온실가스 감축에 기여할 수 있는 탄소중립 건물에너지 전문가 양성과정을 개발·운영한다고 밝혔다.이번…",
+          "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202612/91038_67168_94_v150.jpg"
+        },
+        {
           "id": "ffab3c548f02",
           "cat": "env",
           "title": "CFS, 온실가스 감축·탄소자산 관리 추진…‘친환경 물류체계 구축’ 속도",
@@ -56,16 +66,6 @@
           "published": "2026-12-15T16:57:53+09:00",
           "excerpt": "쿠팡풀필먼트서비스(CFS)가 기후핀테크 전문기업 후시파트너스와 손잡고 온실가스 감축 및 탄소자산 관리를 위한 친환경 물류체계 구축에 나선다.CFS는 15일 서울 송파 오피스에서 후시파트너스와 친환경 물류체계 구축을…",
           "image": "https://cdn.esgeconomy.com/news/thumbnail/202612/17778_26528_5027_v150.jpg"
-        },
-        {
-          "id": "d73f9a7cf013",
-          "cat": "env",
-          "title": "글로벌 탄소크레딧 사업 9954개 분석…BBB등급 이상 3.6% 불과, 평가기관별 등급도 엇갈려",
-          "source": "임팩트온",
-          "url": "https://www.impacton.net/news/articleView.html?idxno=31125",
-          "published": "2026-12-15T10:46:30+09:00",
-          "excerpt": "글로벌 자발적 탄소시장에서 활동 중인 탄소감축 사업 중 투자적격 등급을 받은 사업은 3.6%에 불과한 것으로 나타났다. 누적 크레딧 발행량 기준으로도 투자적격 사업의 비중은 8.6%에 그쳤다.지난 8일 글로벌…",
-          "image": "https://cdn.impacton.net/news/photo/202612/31125_41307_3313.png"
         }
       ]
     },
