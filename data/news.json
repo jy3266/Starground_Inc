@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:39:39+09:00",
+  "updated": "2026-12-17T10:58:14+09:00",
   "sources": [
     "환경일보",
     "그린포스트코리아",
@@ -14,6 +14,61 @@
     "철강금속신문"
   ],
   "days": [
+    {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "id": "caba8eb52a99",
+          "cat": "circular",
+          "title": "[한국환경공단] 사용후 LFP배터리서 리튬 회수...한국환경공단, 재활용 실증센터 착공",
+          "source": "워터저널",
+          "url": "https://www.waterjournal.co.kr/news/articleView.html?idxno=91061",
+          "published": "2026-12-17T08:55:54+09:00",
+          "excerpt": "기후에너지환경부 산하 한국환경공단은 16일 경북 포항 블루밸리 국가산업단지에서 사용후 LFP(리튬인산철)배터리 재활용 기술을 개발･실증하는 ‘LFP배터리 재활용 기술개발 실증센터’ 착공식을 개최한다.이날 착공식에는…",
+          "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202612/91061_67195_312_v150.jpg"
+        },
+        {
+          "id": "9dd7e9c1c439",
+          "cat": "circular",
+          "title": "EU, 핵심광물 확보 위해 금속 스크랩 수출 제한 추진",
+          "source": "철강금속신문",
+          "url": "https://www.snmnews.com/news/articleView.html?idxno=578823",
+          "published": "2026-12-16T13:11:02+09:00",
+          "excerpt": "유럽연합(EU)이 핵심광물의 대중국 의존도를 낮추고 역내 원자재 공급망을 강화하기 위해 금속 스크랩 수출 제한을 추진한다. 유럽 금속업계에서는 내년부터 알루미늄과 구리 스크랩, 영구자석 등에 대한 수출 제한 조치가…",
+          "image": "https://www.snmnews.com/image/logo/snslogo_20220808023605.png"
+        },
+        {
+          "id": "931c4495fb42",
+          "cat": "circular",
+          "title": "[해외브리핑] EU, 재활용·폐기물 규정 개편…핵심광물 역내 재활용 확대",
+          "source": "ESG경제",
+          "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17782",
+          "published": "2026-12-16T09:15:01+09:00",
+          "excerpt": "EU, 재활용·폐기물 규정 개편 추진…핵심광물 역내 재활용 확대유럽연합(EU) 집행위원회가 역내 핵심광물의 재활용을 늘리고 오염을 줄이기 위해 폐기물·재활용 규정 전면 개편안을 15일 제안했다. 수익성 있는…",
+          "image": "https://cdn.esgeconomy.com/news/thumbnail/202612/17782_26536_345_v150.jpg"
+        },
+        {
+          "id": "43caed03701b",
+          "cat": "env",
+          "title": "[기후부] 석탄발전 폐지 및 지원 로드맵 발표… 탄소중립과 정의로운 전환의 첫 이정표",
+          "source": "워터저널",
+          "url": "https://www.waterjournal.co.kr/news/articleView.html?idxno=91078",
+          "published": "2026-12-17T08:59:38+09:00",
+          "excerpt": "기후에너지환경부(장관 김성환)는 12월 16일 오후 한국중부발전 서울발전본부(서울 마포구 소재, 옛 당인리 발전소)에서 고용노동부·산업통상부 등 관계부처를 비롯해 석탄발전 소재 지방정부 및 노동계 등이 참석한…",
+          "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202612/91078_67213_954_v150.jpg"
+        },
+        {
+          "id": "4a9032d7eaf1",
+          "cat": "env",
+          "title": "중국, 국제항공 탄소시장 합류…탄소 크레딧 확보 경쟁 가열되나",
+          "source": "ESG경제",
+          "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17792",
+          "published": "2026-12-16T14:49:54+09:00",
+          "excerpt": "중국이 오는 2027년부터 시작되는 국제항공탄소상쇄감축제도(CORSIA, 코르시아) 2단계에 제한적인 참여 의사를 밝혔다.중국민용항공국은 지난달 23일 성명을 통해 “국제항공탄소상쇄감축제도의 공정하고 효과적인…",
+          "image": "https://cdn.esgeconomy.com/news/thumbnail/202612/17792_26555_3059_v150.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "items": [
