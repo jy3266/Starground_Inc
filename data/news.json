@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:57:28+09:00",
+  "updated": "2026-12-20T09:16:28+09:00",
   "sources": [
     "환경일보",
     "그린포스트코리아",
@@ -14,6 +14,61 @@
     "철강금속신문"
   ],
   "days": [
+    {
+      "date": "2026-12-20",
+      "items": [
+        {
+          "id": "328e5b74d757",
+          "cat": "circular",
+          "title": "김성환 장관, 순환경제 분야 청년세대와 논의한다",
+          "source": "투데이에너지",
+          "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307233",
+          "published": "2026-12-18T16:32:13+09:00",
+          "excerpt": "기후에너지환경부 김성환 장관 / 기후에너지환경부 제공 [투데이에너지 김병민 기자] 기후에너지환경부(장관 김성환)는 19일 오후 일본 요코하마 티케이피(TKP) 미나토미라이 컨퍼런스센터에서 ‘제27차 한중일…",
+          "image": "https://cdn.todayenergy.kr/news/thumbnail/202612/307233_180648_2927_v150.jpg"
+        },
+        {
+          "id": "81d38f260953",
+          "cat": "circular",
+          "title": "태국은 수출세 50%, EU는 역외 반출 제한 추진…전 세계 '폐금속 확보 전쟁'",
+          "source": "임팩트온",
+          "url": "https://www.impacton.net/news/articleView.html?idxno=31194",
+          "published": "2026-12-18T14:46:28+09:00",
+          "excerpt": "태국이 철강·구리·알루미늄 스크랩에 법정 최고세율인 50%의 수출세를 부과하기로 했다. EU도 지난 15일(현지시각) 발표한 순환경제법 제안을 통해 핵심 원자재가 포함된 폐기물의 역외 반출을 제한하겠다는 방침을…",
+          "image": "https://cdn.impacton.net/news/photo/202612/31194_41396_3317.png"
+        },
+        {
+          "id": "f17cef457ebb",
+          "cat": "circular",
+          "title": "한국환경공단, 자원순환 업무 AI 연계해 혁신 일궈",
+          "source": "투데이에너지",
+          "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307211",
+          "published": "2026-12-18T14:39:06+09:00",
+          "excerpt": "문갑생 한국환경공단 자원순환이사(앞줄 왼쪽에서 6번째)와 발표자들이 18일 서울 마포구 상암동 주소기업중앙회 DMC타워에서 열린 ‘2026 자원순환 분야 AI 혁신성과 공유회’에서 기념촬영을 하고 있다. /…",
+          "image": "https://cdn.todayenergy.kr/news/thumbnail/202612/307211_180621_3520_v150.jpg"
+        },
+        {
+          "id": "f532efe1fc37",
+          "cat": "env",
+          "title": "기후재단-서부발전-로우카본, ‘탄소순환 숲' 조성한다",
+          "source": "이투뉴스",
+          "url": "https://www.e2news.com/news/articleView.html?idxno=337295",
+          "published": "2026-12-19T14:00:38+09:00",
+          "excerpt": "기후재단과 한국서부발전, 기후테크 기업 로우카본이 주민상생형 탄소순환 숲 조성에 힘을 모은다. (재)기후재단과 한국서부발전, 로우카본은 17일 충남 태안 서부발전 본사에서 ‘주민상생형 탄소순환 숲 조성사업’…",
+          "image": "https://cdn.e2news.com/news/thumbnail/202612/337295_235697_032_v150.jpg"
+        },
+        {
+          "id": "6bb4e97ba5fc",
+          "cat": "env",
+          "title": "[충북도] 충북도, CCU 기술로 석회산업 탄소중립 신산업 육성 모색",
+          "source": "워터저널",
+          "url": "https://www.waterjournal.co.kr/news/articleView.html?idxno=91125",
+          "published": "2026-12-18T08:30:00+09:00",
+          "excerpt": "충북도(도지사 신용한)는 지난 17일 단양 관광호텔에서 석회석 연구기관과 시멘트·석회 제조업체 관계자 등 100여 명이 참석한 가운데 '2026 석회산업 탄소중립 포럼'을 개최했다.이번 포럼은 충북 단양군을…",
+          "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202612/91125_67270_2059_v150.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "items": [
