@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T11:56:43+09:00",
+  "updated": "2026-12-23T10:51:49+09:00",
   "sources": [
     "환경일보",
     "그린포스트코리아",
@@ -14,6 +14,61 @@
     "철강금속신문"
   ],
   "days": [
+    {
+      "date": "2026-12-23",
+      "items": [
+        {
+          "id": "b557928cac0b",
+          "cat": "circular",
+          "title": "[한국영농공공폐자원관리협회] 2026년도 농촌폐기물 수거·재활용 성과 발표",
+          "source": "워터저널",
+          "url": "https://www.waterjournal.co.kr/news/articleView.html?idxno=91208",
+          "published": "2026-12-23T08:30:00+09:00",
+          "excerpt": "한국영농공공폐자원관리협회(협회장 윤여준)는 2026년 한 해 동안 전국 농경지에서 배출된 농촌 폐비닐 16만 톤과 폐농약용기(농약빈병·농약봉지) 1천800톤을 성공적으로 수거해 전량 재활용하는 성과를 거뒀다고…",
+          "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202612/91208_67371_2548_v150.jpg"
+        },
+        {
+          "id": "cd77d4d50768",
+          "cat": "circular",
+          "title": "[경기도] 경기도 자원순환마을 17곳, 주민 주도로 폐기물 65톤 이상 줄여",
+          "source": "워터저널",
+          "url": "https://www.waterjournal.co.kr/news/articleView.html?idxno=91191",
+          "published": "2026-12-23T08:30:00+09:00",
+          "excerpt": "경기도는 주민 스스로 마을의 쓰레기 문제를 해결하도록 지원하는 ‘자원순환마을 만들기’ 사업을 추진한 결과 올해 17개 마을에서 65톤 이상의 폐기물을 줄였다고 22일 밝혔다.‘자원순환마을 만들기’는 주민들이 마을…",
+          "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202612/91191_67346_1930_v150.jpg"
+        },
+        {
+          "id": "9bee0c096a04",
+          "cat": "circular",
+          "title": "태국, 철스크랩 등 금속스크랩 수출관세 50% 부과",
+          "source": "철강금속신문",
+          "url": "https://www.snmnews.com/news/articleView.html?idxno=579084",
+          "published": "2026-12-22T11:51:29+09:00",
+          "excerpt": "태국 정부가 자국 내 원자재 수급 안정과 금속스크랩 수출 억제를 위해 철스크랩 등 주요 금속스크랩에 50%의 수출관세를 부과한다.관세 부과 대상은 철강·동·알루미늄 스크랩이며, 스테인리스(STS) 스크랩 등은…",
+          "image": "https://www.snmnews.com/image/logo/snslogo_20220808023605.png"
+        },
+        {
+          "id": "d2c1fcf9063e",
+          "cat": "env",
+          "title": "【ESG Deal】셈비전, 저탄소 시멘트 공장 건설 자금 조달·오릭스, 탄소 감축 연계 대출금리 인하·OMV, 심부 지열에너지 시설 투자",
+          "source": "임팩트온",
+          "url": "https://www.impacton.net/news/articleView.html?idxno=31239",
+          "published": "2026-12-23T10:06:42+09:00",
+          "excerpt": "1. 셈비전, 4000만유로 조달…연산 50만톤 규모 저탄소 시멘트 공장 건설지난 21일 유럽투자은행(EIB)은 스웨덴 저탄소 시멘트 개발사 셈비전(Cemvision)에 최대 4000만유로(약 573억원)규모의…",
+          "image": "https://cdn.impacton.net/news/photo/202612/31239_41450_4750.jpg"
+        },
+        {
+          "id": "9947946d14ae",
+          "cat": "env",
+          "title": "기후금융 전도사 카니의 변심…탄소중립에 경제성 앞세우기",
+          "source": "ESG경제",
+          "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17877",
+          "published": "2026-12-22T14:45:10+09:00",
+          "excerpt": "캐나다가 글로벌 기후정책의 무게중심 이동에 동참하는 모습이 뚜렷하다. 온실가스 감축목표와 환경규제를 앞세웠던 기후정책을 산업 경쟁력과 에너지안보, 경제적 실용성을 중시하는 방향으로 재편하고 있는…",
+          "image": "https://cdn.esgeconomy.com/news/thumbnail/202612/17877_26694_2842_v150.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "items": [
