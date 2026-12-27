@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T10:54:43+09:00",
+  "updated": "2026-12-27T10:06:01+09:00",
   "sources": [
     "환경일보",
     "그린포스트코리아",
@@ -14,6 +14,51 @@
     "철강금속신문"
   ],
   "days": [
+    {
+      "date": "2026-12-27",
+      "items": [
+        {
+          "id": "2323de25dbb6",
+          "cat": "env",
+          "title": "중국 전기로 가동률 50% 그쳐…저탄소 철강 가격 프리미엄 없고 전기료 부담 커",
+          "source": "임팩트온",
+          "url": "https://www.impacton.net/news/articleView.html?idxno=31267",
+          "published": "2026-12-24T20:19:22+09:00",
+          "excerpt": "중국이 철강산업 탈탄소화를 위해 전기로 설비를 빠르게 늘려왔으나 실제 생산능력의 절반가량이 활용되지 않고 있는 것으로 나타났다. 저탄소 철강에 대한 가격 프리미엄이 형성되지 않은 상황에서 전력과 철스크랩 조달 비용…",
+          "image": "https://cdn.impacton.net/news/photo/202612/31267_41485_5727.png"
+        },
+        {
+          "id": "ffe71a14d8ef",
+          "cat": "env",
+          "title": "“에너지공단, 기후위기 대응 협력 기반 마련했다”",
+          "source": "에너지데일리",
+          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206524",
+          "published": "2026-12-24T17:04:35+09:00",
+          "excerpt": "한국에너지공단이 기후위기 대응을 위한 지속 가능한 협력 기반을 마련했다.공단은 24일 서울가든호텔에서 기후변화재단, 국가기후위기적응센터와 함께 ‘기후위기 대응 및 탄소중립 실현을 위한 업무협약’을 체결했다.이번…",
+          "image": "https://cdn.energydaily.co.kr/news/photo/202612/206524_206051_429.jpg"
+        },
+        {
+          "id": "3e503fc14029",
+          "cat": "env",
+          "title": "몽클레르가 경량패딩을 늘리는 이유…기후변화에 무너지는 패션업계 수익 공식",
+          "source": "임팩트온",
+          "url": "https://www.impacton.net/news/articleView.html?idxno=31268",
+          "published": "2026-12-24T15:42:27+09:00",
+          "excerpt": "이탈리아 명품 패딩 브랜드 몽클레르는 2025년 연차보고서에서 평균기온 상승에 따른 소비자의 구매 패턴 변화를 주요 기후 리스크로 지목했다. 대응 전략으로는 경량패딩과 니트, 티셔츠 등 제품군 확대를 제시했다…",
+          "image": "https://cdn.impacton.net/news/photo/202612/31268_41486_412.png"
+        },
+        {
+          "id": "86ed8d72ea08",
+          "cat": "env",
+          "title": "2024년 지역 온실가스 총배출량 6억9,020만톤",
+          "source": "한국환경신문",
+          "url": "https://www.ecotiger.co.kr/news/articleView.html?idxno=53119",
+          "published": "2026-12-24T10:10:50+09:00",
+          "excerpt": "기후에너지환경부 소속 온실가스종합정보센터(센터장 최민지)는 ‘지역 온실가스 통계관리위원회’ 심의를 거쳐 2024년 지역 온실가스 총배출량(직접배출량)을 전년보다 2.3% 감소한 6억 9,020만 톤으로 확정했다고…",
+          "image": "https://cdn.ecotiger.co.kr/news/thumbnail/202612/53119_54620_1010_v150.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "items": [
@@ -1586,61 +1631,6 @@
           "published": "2026-11-26T15:19:27+09:00",
           "excerpt": "탄소 크레딧 가격이 오는 2040년 톤당 30달러 미만에 그칠 수 있다는 전망이 나왔다.이는 2027년 전망치보다 163% 오른 수준이나, 고품질 탄소 크레딧으로의 전환을 유도하기에는 여전히 부족한 수준이어서…",
           "image": "https://cdn.esgeconomy.com/news/thumbnail/202611/17562_26112_1914_v150.jpg"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "items": [
-        {
-          "id": "815d6321197c",
-          "cat": "circular",
-          "title": "韓 폐플라스틱·폐섬유 재활용 기술, 중국 국제전시회서 선보인다",
-          "source": "한국환경신문",
-          "url": "https://www.ecotiger.co.kr/news/articleView.html?idxno=52911",
-          "published": "2026-11-25T09:21:32+09:00",
-          "excerpt": "한국환경산업기술원(원장 남광우)은 11월 25일부터 27일까지 중국 장쑤성 쑤저우시에서 열리는 '2026 중국 국제자원순환대회·전시회'에 참가해 국내 환경기업 9개사의 중국 시장 진출과 자원순환 분야 국제협력을…",
-          "image": "https://cdn.ecotiger.co.kr/news/thumbnail/202611/52911_54375_2122_v150.jpg"
-        },
-        {
-          "id": "9c2babad373c",
-          "cat": "env",
-          "title": "스페인 BBVA, 고탄소 7대 산업 전환금융 기준 마련…설비 수명 연장 땐 지원 제외",
-          "source": "임팩트온",
-          "url": "https://www.impacton.net/news/articleView.html?idxno=30822",
-          "published": "2026-11-25T14:49:57+09:00",
-          "excerpt": "스페인 금융그룹 BBVA가 탄소 다배출 산업의 탈탄소 투자를 뒷받침하기 위한 전용 관리 체계를 구축했다. 산업별로 지원할 기술을 분류하고, 기업의 전환 전략과 감축 효과, 탄소 고착화 위험 등을 금융 심사에…",
-          "image": "https://cdn.impacton.net/news/photo/202611/30822_40909_5410.png"
-        },
-        {
-          "id": "646f5a04cd75",
-          "cat": "env",
-          "title": "EU CBAM 검증 예약 시작…협력사 증빙 없으면 탄소비용 늘 수도",
-          "source": "임팩트온",
-          "url": "https://www.impacton.net/news/articleView.html?idxno=30829",
-          "published": "2026-11-25T14:21:38+09:00",
-          "excerpt": "유럽연합(EU)의 탄소국경조정제도(CBAM) 신고 마감일을 앞두고 검증 수요가 집중될 전망이다.24일(현지시각) 원자재 시장 전문매체 패스트마켓츠는 EU 공인 검증기관이 내년 1분기 검증 일정을 잡기 시작했다고…",
-          "image": "https://cdn.impacton.net/news/photo/202611/30829_40927_1650.jpeg"
-        },
-        {
-          "id": "dc1eec0b02fe",
-          "cat": "env",
-          "title": "아시아 기관투자자, 탄소감축 넘어 기업 ‘기후전환 능력’에 투자한다",
-          "source": "ESG경제",
-          "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17529",
-          "published": "2026-11-25T10:04:57+09:00",
-          "excerpt": "아시아·태평양 지역 기관투자자들의 기후 투자 전략이 온실가스 배출량 감축 여부를 따지는 수준에서 벗어나 기업의 기후 전환 준비도와 포트폴리오 회복력, 실질적인 전환 성과를 중시하는 방향으로 진화하고 있다.탄소…",
-          "image": "https://cdn.esgeconomy.com/news/thumbnail/202611/17529_26058_3652_v150.jpg"
-        },
-        {
-          "id": "6130ee272cb9",
-          "cat": "env",
-          "title": "“계절관리기간 미세먼지 감축에 범부처 총력 대응해야”",
-          "source": "한국환경신문",
-          "url": "https://www.ecotiger.co.kr/news/articleView.html?idxno=52912",
-          "published": "2026-11-25T09:34:02+09:00",
-          "excerpt": "한성숙 국무총리는 11월 24일 정부서울청사에서 제20차 미세먼지특별대책위원회(공동위원장: 한성숙 국무총리, 민간위원장 이강웅 교수)를 주재했다.이번 회의에서는 다가오는 겨울철과 봄철 고농도 미세먼지에 대응하기…",
-          "image": "https://cdn.ecotiger.co.kr/news/thumbnail/202611/52912_54377_3348_v150.jpg"
         }
       ]
     }
