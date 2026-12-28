@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T10:06:01+09:00",
+  "updated": "2026-12-28T10:48:43+09:00",
   "sources": [
     "환경일보",
     "그린포스트코리아",
@@ -14,6 +14,61 @@
     "철강금속신문"
   ],
   "days": [
+    {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "id": "f1de85c8c48f",
+          "cat": "circular",
+          "title": "[경북도] 구미·성주, 경북 자원순환 평가 최우수 무인회수기 보급·폐참외 재활용 성과",
+          "source": "워터저널",
+          "url": "https://www.waterjournal.co.kr/news/articleView.html?idxno=91254",
+          "published": "2026-12-28T08:30:00+09:00",
+          "excerpt": "경상북도(도지사 이철우)는 ‘2026년 자원순환 관리실태 평가’에서 구미시와 성주군을 최우수 기관으로 선정했다. 우수 기관은 김천시와 예천군이다.구미시는 생활폐기물 수거체계를 개편하고 재활용품 무인회수기를…",
+          "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202612/91254_67435_2318_v150.jpg"
+        },
+        {
+          "id": "fa7d187581a8",
+          "cat": "env",
+          "title": "폐기물 제로와 탄소중립의 결합…IEA “2035년 연간 15억 톤 이상 온실가스 감축 가능”",
+          "source": "ESG경제",
+          "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17918",
+          "published": "2026-12-28T10:09:50+09:00",
+          "excerpt": "폐기물 정책이 환경오염 방지를 넘어 탄소중립과 에너지 안보를 동시에 달성하기 위한 국가 경제전략으로 부상하고 있다. 국제에너지기구(IEA)는 폐기물 발생 억제와 자원순환, 폐자원 에너지화를 종합적으로 추진할 경우…",
+          "image": "https://cdn.esgeconomy.com/news/thumbnail/202612/17918_26796_916_v150.jpg"
+        },
+        {
+          "id": "16a1a9b3409d",
+          "cat": "env",
+          "title": "【데일리 ESG 정책 브리핑】50인 이상 사업장 위험성평가 과태료 부과·포장재 환경부하 국가표준 제정",
+          "source": "임팩트온",
+          "url": "https://www.impacton.net/news/articleView.html?idxno=31275",
+          "published": "2026-12-28T09:44:36+09:00",
+          "excerpt": "◆ 데일리 ESG 정책_26.12.28.1. 50인 이상 사업장 위험성평가 미이행 과태료 부과정부가 내년 1월 1일부터 상시근로자 50인 이상 사업장을 대상으로 위험성평가 의무 위반에 대한 과태료를 부과한다…",
+          "image": "https://cdn.impacton.net/news/photo/202612/31275_41491_4149.jpg"
+        },
+        {
+          "id": "dbdb0b19ec90",
+          "cat": "env",
+          "title": "[해외브리핑] 인도, 탄소포집 연계 바이오 제조 프로젝트 38건 지원",
+          "source": "ESG경제",
+          "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17912",
+          "published": "2026-12-28T09:13:35+09:00",
+          "excerpt": "인도, 탄소포집 연계 바이오 제조 프로젝트 38건 지원인도 정부가 바이오산업 육성 정책인 'BioE3'를 통해 바이오 제조 지원시설 32곳을 구축하고 탄소포집·활용 기술을 바이오 제조와 결합한 프로젝트 38건을…",
+          "image": "https://cdn.esgeconomy.com/news/thumbnail/202612/17912_26790_516_v150.jpg"
+        },
+        {
+          "id": "a42d31bfb205",
+          "cat": "env",
+          "title": "[기후부] ‘2027년 케이-녹색기술 해외 현지실증’ 신규 모집…70억원 규모",
+          "source": "워터저널",
+          "url": "https://www.waterjournal.co.kr/news/articleView.html?idxno=91244",
+          "published": "2026-12-28T08:47:31+09:00",
+          "excerpt": "기후에너지환경부(장관 김성환)와 한국환경산업기술원(원장 남광우)은 국내 우수 녹색기업의 해외 진출을 지원하는 ‘2027년 녹색기술 해외 현지실증 지원사업’의 신규 과제를 2026년 12월 28일부터 2027년 1월…",
+          "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202612/91244_67421_1113_v150.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "items": [
@@ -1576,61 +1631,6 @@
           "published": "2026-11-27T09:04:40+09:00",
           "excerpt": "기후에너지환경부(장관 김성환)와 제주특별자치도(도지사 위성곤)는 11월 26일 오후 헤리티크 제주스칼라홀(제주 오등동 소재)에서 ‘2035 제주 탄소중립 비전 선포식’을 개최했다. 이날 선포식에는 김성환…",
           "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202611/90633_66651_5648_v150.jpg"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "items": [
-        {
-          "id": "f73a4168c67c",
-          "cat": "circular",
-          "title": "유럽의회, 해양오염 우려에 선박 재활용시설 확대 제동…해운업계 반발",
-          "source": "임팩트온",
-          "url": "https://www.impacton.net/news/articleView.html?idxno=30852",
-          "published": "2026-11-26T15:07:49+09:00",
-          "excerpt": "유럽의회가 인도 선박 재활용시설 2곳을 유럽연합(EU) 승인시설 목록에 추가하는 방안에 제동을 걸었다. 선박 해체 과정의 해양오염과 근로자 안전 우려가 여전하다는 판단에서다. 이에 글로벌 해운단체들은 대형 상선을…",
-          "image": "https://cdn.impacton.net/news/photo/202611/30852_40956_3024.jpg"
-        },
-        {
-          "id": "826cd884e5f1",
-          "cat": "circular",
-          "title": "‘한국형 EPR’ 페루에 전수…중남미 ‘순환경제’ 마중물",
-          "source": "한국환경신문",
-          "url": "https://www.ecotiger.co.kr/news/articleView.html?idxno=52920",
-          "published": "2026-11-26T09:33:05+09:00",
-          "excerpt": "한국의 재활용 제도와 기술이 중남미 시장의 문을 두드린다. 폐전자제품과 폐타이어에만 적용하던 ‘생산자책임재활용제도(EPR)’를 플라스틱 포장재로 넓히려는 페루에 한국이 20년 넘게 쌓아 온 제도 운영 경험을…",
-          "image": "https://cdn.ecotiger.co.kr/news/thumbnail/202611/52920_54384_3139_v150.jpg"
-        },
-        {
-          "id": "c115564076b9",
-          "cat": "circular",
-          "title": "[한국환경공단] 한국환경공단, 페루와 순환경제 협력 본격화",
-          "source": "워터저널",
-          "url": "https://www.waterjournal.co.kr/news/articleView.html?idxno=90588",
-          "published": "2026-11-26T08:51:32+09:00",
-          "excerpt": "기후에너지환경부 산하 한국환경공단은 24일 페루 리마에서 '한–페루 순환경제 전환 협력 워크숍'을 성황리에 개최하고, 현지 정부·산업계·학계 관계자 등 100여 명과 생산자책임재활용제도(EPR) 확대와 순환경제…",
-          "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202611/90588_66608_1643_v150.jpg"
-        },
-        {
-          "id": "921faa95c460",
-          "cat": "env",
-          "title": "기후전환계획도 디지털 공시로…ISSB·ESRS 데이터 대조부터 감축실적 추적까지",
-          "source": "임팩트온",
-          "url": "https://www.impacton.net/news/articleView.html?idxno=30855",
-          "published": "2026-11-26T16:21:31+09:00",
-          "excerpt": "국제 디지털 공시표준 개발기관인 XBRL 인터내셔널(XBRL International)이 기업의 기후전환계획을 전산 데이터로 변환해 연간 기후공시와 자동 연계하는 디지털 택소노미 초안을 내놨다. 그동안 서술형…",
-          "image": "https://cdn.impacton.net/news/photo/202611/30855_40966_3357.png"
-        },
-        {
-          "id": "4929b70caa53",
-          "cat": "env",
-          "title": "탄소 크레딧 가격, “‘40년 30달러 못미쳐...제거 크레딧은 급등 전망”",
-          "source": "ESG경제",
-          "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17562",
-          "published": "2026-11-26T15:19:27+09:00",
-          "excerpt": "탄소 크레딧 가격이 오는 2040년 톤당 30달러 미만에 그칠 수 있다는 전망이 나왔다.이는 2027년 전망치보다 163% 오른 수준이나, 고품질 탄소 크레딧으로의 전환을 유도하기에는 여전히 부족한 수준이어서…",
-          "image": "https://cdn.esgeconomy.com/news/thumbnail/202611/17562_26112_1914_v150.jpg"
         }
       ]
     }
