@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T10:48:43+09:00",
+  "updated": "2026-12-29T13:03:55+09:00",
   "sources": [
     "환경일보",
     "그린포스트코리아",
@@ -14,6 +14,61 @@
     "철강금속신문"
   ],
   "days": [
+    {
+      "date": "2026-12-29",
+      "items": [
+        {
+          "id": "cae4b01ac418",
+          "cat": "circular",
+          "title": "[사설] 우유팩, 순환경제의 시작",
+          "source": "환경일보",
+          "url": "https://www.hkbs.co.kr/news/articleView.html?idxno=842402",
+          "published": "2026-12-29T10:26:54+09:00",
+          "excerpt": "아침 식사를 마치고 빈 우유팩을 물로 헹궜다. 신문지나 택배 상자와 함께 버려도 될까. 두유나 주스가 담겼던 멸균팩은 따로 모아야 할까. 분리배출에 제법 익숙한 사람도 막상 재활용품을 버리려면 헷갈리는 일이 적지…",
+          "image": "https://cdn.hkbs.co.kr/news/thumbnail/202612/842402_573032_4150_v150.jpg"
+        },
+        {
+          "id": "5370742dfa79",
+          "cat": "circular",
+          "title": "12월 다섯째 주, 국내 철스크랩價 보합",
+          "source": "철강금속신문",
+          "url": "https://www.snmnews.com/news/articleView.html?idxno=579267",
+          "published": "2026-12-29T08:00:00+09:00",
+          "excerpt": "12월 다섯째 주 경인·중부권과 남부권 철스크랩 가격은 주요 제강사들의 단가 변동 없이 모두 보합세를 이어갔다.본격적인 연말 진입과 함께 생철과 중량류가 강세를 보이면서 시장에서는 새해 시황 변동 여부에 촉각을…",
+          "image": "https://www.snmnews.com/news/thumbnail/202612/579267_355992_957_v150.jpg"
+        },
+        {
+          "id": "6a23f8bea1af",
+          "cat": "circular",
+          "title": "세계 폐배터리 43% 처리 경로 불명…자원순환 관리 사각지대",
+          "source": "ESG경제",
+          "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17913",
+          "published": "2026-12-28T14:29:34+09:00",
+          "excerpt": "전기차 보급 확대와 전자기기 사용 증가로 세계 폐배터리 발생량이 빠르게 늘고 있지만, 전체 발생량의 40% 이상은 처리 경로조차 확인되지 않는 것으로 나타났다. 폐배터리가 핵심광물 확보와 자원순환을 위한 주요…",
+          "image": "https://cdn.esgeconomy.com/news/thumbnail/202612/17913_26791_839_v150.jpg"
+        },
+        {
+          "id": "c68288a2f329",
+          "cat": "env",
+          "title": "中, 제강슬래그·폐콘크리트에 CO₂ 저장하면 탄소크레딧 발급 추진",
+          "source": "임팩트온",
+          "url": "https://www.impacton.net/news/articleView.html?idxno=31280",
+          "published": "2026-12-29T11:11:33+09:00",
+          "excerpt": "중국이 산업폐기물에 이산화탄소를 저장하는 사업에 정부 인증 탄소크레딧을 발급하는 방안을 추진한다.지난 28일(현지시각) 중국 생태환경부는 철강 생산 과정에서 발생하는 부산물인 제강슬래그와 석탄재, 폐콘크리트 등에…",
+          "image": "https://cdn.impacton.net/news/photo/202612/31280_41501_203.jpg"
+        },
+        {
+          "id": "066ee33aa288",
+          "cat": "env",
+          "title": "“온실가스 배출권 가격 급등락 막는다”",
+          "source": "에너지데일리",
+          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206620",
+          "published": "2026-12-29T10:38:47+09:00",
+          "excerpt": "온실가스 배출권거래 시장에서 투명하고 예측 가능한 방식으로 경매 공급량이 조절된다.기획예산처는 지난 28일 무역보험공사에서 박홍근 기획예산처장관 주재로 제22차 배출권 할당위원회를 개최하고 ‘한국형 시장 안정화…",
+          "image": "https://www.energydaily.co.kr/image/logo/snslogotrans_20260513093212.png"
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "items": [
@@ -1576,61 +1631,6 @@
           "published": "2026-11-27T13:11:33+09:00",
           "excerpt": "한국환경공단은 26일 부산 벡스코에서 정부·학계·연구기관 관계자 60여명이 참여한 가운데 수질오염총량관리제도의 발전방안을 주제로 세미나를 개최했다. 17회 물산업 미래비전포럼 부대행사로 열린 행사에선…",
           "image": "https://cdn.e2news.com/news/thumbnail/202611/336552_234860_1126_v150.jpg"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "items": [
-        {
-          "id": "0d9fd7d4a8ee",
-          "cat": "circular",
-          "title": "고영복 한국호세코 차장 “합금 분류, 알루미늄 재활용에 반드시 필요한 과정”",
-          "source": "철강금속신문",
-          "url": "https://www.snmnews.com/news/articleView.html?idxno=578032",
-          "published": "2026-11-27T15:11:33+09:00",
-          "excerpt": "고영복 한국호세코 차장은 알루미늄 주조업체가 혼합 스크랩 사용을 늘리려면 녹이기 전에는 원료를 합금별로 선별하고, 녹인 뒤에는 용탕의 성분을 조절하고 산화물을 걸러내야 한다고 강조했다.고 차장은 27일 경남…",
-          "image": "https://www.snmnews.com/news/thumbnail/202611/578032_355178_5232_v150.jpg"
-        },
-        {
-          "id": "7e99bfa47bfe",
-          "cat": "circular",
-          "title": "수도권매립지관리公, 중미 국가와 자원순환 노하우 공유",
-          "source": "투데이에너지",
-          "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306170",
-          "published": "2026-11-27T13:57:43+09:00",
-          "excerpt": "‘제6회 한-중미 통상·투자 포럼’에서 수도권매립지관리공사 이창호 차장(가운데)이 ‘대한민국의 폐기물 관리 우수사례’를 주제로 발표하고 있다. / 수도권매립지관리공사 제공 [투데이에너지 김병민 기자]…",
-          "image": "https://cdn.todayenergy.kr/news/thumbnail/202611/306170_179491_5538_v150.jpg"
-        },
-        {
-          "id": "09ca0f4539e9",
-          "cat": "circular",
-          "title": "[해외시장 조사 보고서] “세계 물 재활용·재이용 기술 시장, 2030년까지 580억 달러(77조 9천520억 원) 규모”",
-          "source": "워터저널",
-          "url": "https://www.waterjournal.co.kr/news/articleView.html?idxno=90638",
-          "published": "2026-11-27T09:10:00+09:00",
-          "excerpt": "미국의 글로벌 시장조사기관인 리서치 앤 마켓(Research and Markets)은 최근 『물 재활용 및 재이용 기술 시장(Water Recycle and Reuse Technologies)』이라는 세계시장 조사…",
-          "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202611/90638_66663_1049_v150.jpg"
-        },
-        {
-          "id": "fe180e938930",
-          "cat": "env",
-          "title": "한국환경산업기술원-제주도, 탄소중립 실현·녹색경제 활성화 ‘맞손’",
-          "source": "한국환경신문",
-          "url": "https://www.ecotiger.co.kr/news/articleView.html?idxno=52934",
-          "published": "2026-11-27T13:25:04+09:00",
-          "excerpt": "한국환경산업기술원(원장 남광우)은 제주특별자치도(도지사 위성곤)와 11월 26일 제주특별자치도에서 ‘탄소중립 실현 및 녹색경제 활성화를 위한 업무협약’을 체결했다고 밝혔다.이번 협약은 한국환경산업기술원의…",
-          "image": "https://cdn.ecotiger.co.kr/news/thumbnail/202611/52934_54398_2450_v150.jpg"
-        },
-        {
-          "id": "12647d60484f",
-          "cat": "env",
-          "title": "[기후부] 기후부·제주도, ‘2035 제주 탄소중립 비전 선포식’ 공동 개최…'녹색문명' 새 길 열어",
-          "source": "워터저널",
-          "url": "https://www.waterjournal.co.kr/news/articleView.html?idxno=90633",
-          "published": "2026-11-27T09:04:40+09:00",
-          "excerpt": "기후에너지환경부(장관 김성환)와 제주특별자치도(도지사 위성곤)는 11월 26일 오후 헤리티크 제주스칼라홀(제주 오등동 소재)에서 ‘2035 제주 탄소중립 비전 선포식’을 개최했다. 이날 선포식에는 김성환…",
-          "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202611/90633_66651_5648_v150.jpg"
         }
       ]
     }
