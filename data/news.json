@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T13:03:55+09:00",
+  "updated": "2026-12-30T11:19:33+09:00",
   "sources": [
     "환경일보",
     "그린포스트코리아",
@@ -14,6 +14,61 @@
     "철강금속신문"
   ],
   "days": [
+    {
+      "date": "2026-12-30",
+      "items": [
+        {
+          "id": "4ee66eef566d",
+          "cat": "circular",
+          "title": "[정부] 메가프로젝트 지원·순환경제사회 전환 등 기후부 조직 개편안, 국무회의 의결",
+          "source": "워터저널",
+          "url": "https://www.waterjournal.co.kr/news/articleView.html?idxno=91295",
+          "published": "2026-12-30T08:52:54+09:00",
+          "excerpt": "기후에너지환경부(장관 김성환)와 행정안전부(장관 한준호)는 △메가프로젝트에 필요한 전력의 적기 공급 지원을 위한 ‘첨단산업전력공급과’ 신설 △태양광 보급 확대를 위한 국장급 조직 ‘태양광보급추진단’ 신설…",
+          "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202612/91295_67483_4536_v150.jpg"
+        },
+        {
+          "id": "adfa4f9f7bb2",
+          "cat": "circular",
+          "title": "[초점] 우수 재활용시설 폐기물 수입허가 최대 3년…국내 순환이용과 균형 과제",
+          "source": "에너지데일리",
+          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206654",
+          "published": "2026-12-29T15:37:57+09:00",
+          "excerpt": "일정 기준을 충족한 재활용시설에 폐기물 수입허가를 최대 36개월까지 허용하는 제도의 세부 절차가 마련된다. 국내 폐자원의 수급과 순환이용을 위해 수출입을 제한할 기준도 구체화한다. 재활용업계의 원료 조달 안정성과…",
+          "image": "https://www.energydaily.co.kr/image/logo/snslogotrans_20260513093212.png"
+        },
+        {
+          "id": "feb162b1463f",
+          "cat": "circular",
+          "title": "[초점] 기후부, 전력·태양광·순환경제 조직 확대…산업 지원과 환경관리 함께 시험대",
+          "source": "에너지데일리",
+          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206649",
+          "published": "2026-12-29T15:21:58+09:00",
+          "excerpt": "기후에너지환경부가 첨단산업의 전력·용수 공급과 태양광 보급을 전담하는 조직을 확대하고, 순환경제 정책과 기후연구 기능을 재편한다. 산업 기반시설 확충부터 자원 공급망, 온실가스 감축까지 정책 추진체계를 보강하는…",
+          "image": "https://cdn.energydaily.co.kr/news/photo/202612/206649_206215_2124.jpg"
+        },
+        {
+          "id": "5a05b51c1a98",
+          "cat": "env",
+          "title": "3기 온실가스 배출권 경매수익 1조3322억원 달성",
+          "source": "이투뉴스",
+          "url": "https://www.e2news.com/news/articleView.html?idxno=337633",
+          "published": "2026-12-30T11:04:20+09:00",
+          "excerpt": "2025년 마무리된 3기 온실가스 배출권 유상할당 경매 수입이 1조3322억원에 달한 것으로 확인됐다. 올해 시작된 4기에는 유상할당을 대폭 늘린만큼 경매수익도 크게 증가할 전망이다. 더불어 정부는 탄소가격…",
+          "image": "https://cdn.e2news.com/news/thumbnail/202612/337633_236073_44_v150.jpg"
+        },
+        {
+          "id": "25c185a4b31f",
+          "cat": "env",
+          "title": "포항시, 기후위기 대응·탄소중립 정책 성과 인정",
+          "source": "환경일보",
+          "url": "https://www.hkbs.co.kr/news/articleView.html?idxno=842483",
+          "published": "2026-12-29T15:11:25+09:00",
+          "excerpt": "포항시가 지난 22일 경상북도가 주관한 ‘2026년 탄소중립 실천 우수시군 평가’에서 탄소중립 인식 확산과 생활 속 실천문화 정착을 위한 노력을 인정받아 우수상을 수상했다.이번 평가는 도내 22개 시군을 대상으로…",
+          "image": "https://cdn.hkbs.co.kr/news/thumbnail/202612/842483_573113_1535_v150.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "items": [
@@ -1576,61 +1631,6 @@
           "published": "2026-11-27T10:52:18+09:00",
           "excerpt": "국제 탄소인증기관 골드스탠다드(Gold Standard)가 판매되지 않은 식품을 회수해 기부하거나 할인 판매할 때 줄어드는 온실가스 배출량을 탄소크레딧으로 인정하는 방안을 추진한다. 식품 폐기 시 발생하는 메탄…",
           "image": "https://cdn.impacton.net/news/photo/202611/30870_40990_4221.png"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "items": [
-        {
-          "id": "6179185acae4",
-          "cat": "env",
-          "title": "Scope 3 공시 3년 유예에도…대기업은 협력사 탄소 감축까지 평가",
-          "source": "임팩트온",
-          "url": "https://www.impacton.net/news/articleView.html?idxno=30862",
-          "published": "2026-11-28T14:08:07+09:00",
-          "excerpt": "국내 대기업들이 협력사에 탄소배출량 정보 제출을 넘어 감축 목표 수립까지 요구하고 있다. 임팩트온 리서치센터가 올해 국내 주요 기업 99곳의 지속가능경영보고서를 분석한 결과, 공급망 등 가치사슬 배출량(Scope…",
-          "image": "https://cdn.impacton.net/news/photo/202611/30862_40980_2054.jpeg"
-        },
-        {
-          "id": "abc7fc9b407d",
-          "cat": "env",
-          "title": "녹색에너지연구원, 한양대와 기후환경·에너지 협력체계 구축",
-          "source": "에너지데일리",
-          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205597",
-          "published": "2026-11-27T17:09:40+09:00",
-          "excerpt": "녹색에너지연구원이 한양대학교와 기후환경·에너지 분야 협력체계를 구축했다.연구원은 지난 24일 한양대학교 국제대학 글로벌기후환경학과와 기후환경 및 에너지 분야의 연구·교육 협력 확대를 위한 업무협약(MOU)을…",
-          "image": "https://cdn.energydaily.co.kr/news/photo/202611/205597_205162_924.jpg"
-        },
-        {
-          "id": "ff2710d8d3d8",
-          "cat": "env",
-          "title": "【이민의 공급망 전환 전략】2027년 탄소중립, 목표는 남고 청구서가 바뀐다",
-          "source": "임팩트온",
-          "url": "https://www.impacton.net/news/articleView.html?idxno=30884",
-          "published": "2026-11-27T16:41:35+09:00",
-          "excerpt": "2027년을 앞두고 탄소중립 정책의 미래를 낙관하기는 쉽지 않다. 프랑스와 이탈리아, 스페인 등 유럽 곳곳에서 대규모 시위가 이어지고 있다. 시민들의 불만은 높은 생활비와 주거비, 임금, 공공서비스 문제에 집중돼…",
-          "image": "https://cdn.impacton.net/news/photo/202611/30884_41005_3335.jpg"
-        },
-        {
-          "id": "e0c1c708fa8f",
-          "cat": "env",
-          "title": "영흥화력 1·2호기 환경설비 개선 완료…수도권 대기오염물질 저감 강화",
-          "source": "에너지데일리",
-          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205586",
-          "published": "2026-11-27T15:51:18+09:00",
-          "excerpt": "한국남동발전 영흥발전본부 1·2호기의 환경설비 개선사업이 완료되면서 수도권 발전시설의 대기오염물질 배출 저감과 환경관리 역량이 한층 강화될 전망이다. 집진·탈황설비 보강을 통해 발전 과정에서 발생하는 먼지와…",
-          "image": "https://cdn.energydaily.co.kr/news/photo/202611/205586_205153_5047.jpg"
-        },
-        {
-          "id": "c762e85e988f",
-          "cat": "env",
-          "title": "환경공단, 수질오염총량관리제도 개선방안 모색",
-          "source": "이투뉴스",
-          "url": "https://www.e2news.com/news/articleView.html?idxno=336552",
-          "published": "2026-11-27T13:11:33+09:00",
-          "excerpt": "한국환경공단은 26일 부산 벡스코에서 정부·학계·연구기관 관계자 60여명이 참여한 가운데 수질오염총량관리제도의 발전방안을 주제로 세미나를 개최했다. 17회 물산업 미래비전포럼 부대행사로 열린 행사에선…",
-          "image": "https://cdn.e2news.com/news/thumbnail/202611/336552_234860_1126_v150.jpg"
         }
       ]
     }
