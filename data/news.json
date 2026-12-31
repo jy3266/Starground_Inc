@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T11:19:33+09:00",
+  "updated": "2026-12-31T11:01:27+09:00",
   "sources": [
     "환경일보",
     "그린포스트코리아",
@@ -14,6 +14,61 @@
     "철강금속신문"
   ],
   "days": [
+    {
+      "date": "2026-12-31",
+      "items": [
+        {
+          "id": "03e7051fea6d",
+          "cat": "circular",
+          "title": "日 철스크랩 수출 감소세 지속…11월 전년比 16%↓",
+          "source": "철강금속신문",
+          "url": "https://www.snmnews.com/news/articleView.html?idxno=579400",
+          "published": "2026-12-30T20:17:32+09:00",
+          "excerpt": "일본의 철스크랩 수출이 해외 철강 수요 부진과 가격 경쟁력 약화로 감소세를 이어가고 있다. 주요 수출국의 구매 움직임이 위축된 가운데 연말까지 수출 부진이 지속될 것으로 전망된다.일본 세관 통계에 따르면, 일본의…",
+          "image": "https://www.snmnews.com/news/thumbnail/202612/579400_356060_1712_v150.jpg"
+        },
+        {
+          "id": "f9430e5ec9aa",
+          "cat": "circular",
+          "title": "기후환경부 조직 개편…‘순환경제정책실’ 등 신설",
+          "source": "한국환경신문",
+          "url": "https://www.ecotiger.co.kr/news/articleView.html?idxno=53152",
+          "published": "2026-12-30T13:59:03+09:00",
+          "excerpt": "후에너지환경부(장관 김성환)와 행정안전부(장관 한준호)는 △메가프로젝트에 필요한 전력의 적기 공급 지원을 위한 ‘첨단산업전력공급과’ 신설, △태양광 보급 확대를 위한 국장급 조직 ‘태양광보급추진단’ 신설…",
+          "image": "https://cdn.ecotiger.co.kr/news/thumbnail/202612/53152_54657_5845_v150.jpg"
+        },
+        {
+          "id": "f77822ad813f",
+          "cat": "circular",
+          "title": "포스코, 내년 1월 STS스크랩 인하…반년 연속 내리막 기조",
+          "source": "철강금속신문",
+          "url": "https://www.snmnews.com/news/articleView.html?idxno=579370",
+          "published": "2026-12-30T11:55:00+09:00",
+          "excerpt": "포스코가 내년 1월에도 스테인리스(STS) 스크랩 가격 인하에 나선다. 지난 7월 이후 6개월 연속 인하다.업계에 따르면 포스코는 내년 1월 STS 스크랩 구매 가격을 304강종에서 톤당 6만원 인하한다는…",
+          "image": "https://www.snmnews.com/news/thumbnail/202612/579370_356044_513_v150.jpg"
+        },
+        {
+          "id": "2ee0225c723d",
+          "cat": "env",
+          "title": "[부천시] 부천시, ‘2026년 탄소중립 성과운동회’ 개최",
+          "source": "워터저널",
+          "url": "https://www.waterjournal.co.kr/news/articleView.html?idxno=91324",
+          "published": "2026-12-31T08:30:00+09:00",
+          "excerpt": "부천시(시장 조용익)는 지난 29일 시청 소통마당에서 부천 탄소중립 플랫폼 참여 공동체와 함께 ‘2026년 탄소중립 성과운동회’를 열었다.이번 행사는 시민들이 올 한 해 함께 추진해 온 탄소중립 실천 성과를…",
+          "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202612/91324_67515_1515_v150.jpg"
+        },
+        {
+          "id": "47c7c99d09a1",
+          "cat": "env",
+          "title": "[사설] 탄소포집, 감축의 착시",
+          "source": "환경일보",
+          "url": "https://www.hkbs.co.kr/news/articleView.html?idxno=842399",
+          "published": "2026-12-31T08:05:00+09:00",
+          "excerpt": "전기요금을 아끼기 위해 에너지 효율이 높은 가전제품을 구입했다. 그런데 사용 시간이 늘고 가전제품까지 늘면서 전기요금이 오히려 더 나왔다면 어떨까. 에너지 효율은 높아졌지만 기대했던 절약 효과는 거두지 못한…",
+          "image": "https://cdn.hkbs.co.kr/news/thumbnail/202612/842399_573028_1757_v150.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "items": [
@@ -1576,61 +1631,6 @@
           "published": "2026-11-30T09:44:47+09:00",
           "excerpt": "1. 시네이처, AI 기반 생물다양성 모니터링 기술에 500만스위스프랑 투자 유치지난 25일 스위스 생물다양성 데이터 기업 시네이처(Synature)가 500만스위스프랑(약 80억원) 규모의 시드 투자를 확보했다…",
           "image": "https://cdn.impacton.net/news/photo/202611/30888_41012_3918.jpg"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "items": [
-        {
-          "id": "5e1004e24a8e",
-          "cat": "circular",
-          "title": "[전남광주시] 폐아스콘 재활용·농업재해 인정…전남광주통합특별시, 적극행정 빛났다",
-          "source": "워터저널",
-          "url": "https://www.waterjournal.co.kr/news/articleView.html?idxno=90622",
-          "published": "2026-11-27T08:52:11+09:00",
-          "excerpt": "전남광주통합특별시(시장 민형배)가 행전안전부·인사혁신처·국무조정실이 공동 주관한 ‘2026 적극행정 우수사례 경진대회’에서 폐아스콘 재활용과 농업재해 인정 사례 2건이 우수사례로 선정, 각각 우수상(행정안전부…",
-          "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202611/90622_66641_2312_v150.jpg"
-        },
-        {
-          "id": "561e68725617",
-          "cat": "circular",
-          "title": "[라잇루트] 텍스닉, 배터리 분리막 재활용 고기능성 원단 ‘네오가드’ 출시",
-          "source": "워터저널",
-          "url": "https://www.waterjournal.co.kr/news/articleView.html?idxno=90653",
-          "published": "2026-11-27T08:30:00+09:00",
-          "excerpt": "배터리 분리막 재활용 기반 첨단 소재 기업 라잇루트(대표 신민정)가 가벼운 무게에도 뛰어난 내절단성과 내구성을 갖춘 고기능성 원단 ‘네오가드(NEOGUARD)’를 출시하고, 자사 리사이클 소재 브랜드…",
-          "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202611/90653_66679_2327_v150.jpg"
-        },
-        {
-          "id": "bbe476af7f48",
-          "cat": "env",
-          "title": "2028년 기후공시 의무화…내년부터 해외법인 탄소배출량도 관리해야",
-          "source": "임팩트온",
-          "url": "https://www.impacton.net/news/articleView.html?idxno=30861",
-          "published": "2026-11-27T16:52:16+09:00",
-          "excerpt": "국내 주요 상장사들의 해외 종속회사 탄소배출량 집계가 내년부터 본격화할 전망이다.지난 7월 금융위원회가 발표한 지속가능성 공시 제도화 최종안에 따르면 연결자산 10조원 이상 코스피 상장사는 2028년부터 국내외…",
-          "image": "https://cdn.impacton.net/news/photo/202611/30861_40978_5336.png"
-        },
-        {
-          "id": "4282dfe62ed2",
-          "cat": "env",
-          "title": "[분석] 국토 균형성장·탄소중립 통합 추진…정부, '5극 3특' 중심 국토·환경계획 연계 강화",
-          "source": "에너지데일리",
-          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205547",
-          "published": "2026-11-27T11:00:00+09:00",
-          "excerpt": "정부가 국토 균형성장과 탄소중립, 기후위기 대응을 하나의 국가 공간전략으로 연계하는 국토·환경계획 통합관리에 속도를 내고 있다. 인구감소와 지역소멸, 산업구조 변화에 대응해 초광역 성장거점을 육성하는 동시에…",
-          "image": "https://www.energydaily.co.kr/image/logo/snslogotrans_20260513093212.png"
-        },
-        {
-          "id": "cf552e8c5376",
-          "cat": "env",
-          "title": "골드스탠다드, 식품 기부·할인 판매도 탄소크레딧으로 인정 추진",
-          "source": "임팩트온",
-          "url": "https://www.impacton.net/news/articleView.html?idxno=30870",
-          "published": "2026-11-27T10:52:18+09:00",
-          "excerpt": "국제 탄소인증기관 골드스탠다드(Gold Standard)가 판매되지 않은 식품을 회수해 기부하거나 할인 판매할 때 줄어드는 온실가스 배출량을 탄소크레딧으로 인정하는 방안을 추진한다. 식품 폐기 시 발생하는 메탄…",
-          "image": "https://cdn.impacton.net/news/photo/202611/30870_40990_4221.png"
         }
       ]
     }
