@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:01:27+09:00",
+  "updated": "2027-01-01T11:19:04+09:00",
   "sources": [
     "환경일보",
     "그린포스트코리아",
@@ -14,6 +14,61 @@
     "철강금속신문"
   ],
   "days": [
+    {
+      "date": "2027-01-01",
+      "items": [
+        {
+          "id": "f4cc9709b703",
+          "cat": "circular",
+          "title": "[2027년 신년사] 강병부 (사)한국발포플라스틱재활용사업공제조합 이사장",
+          "source": "에너지데일리",
+          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206552",
+          "published": "2027-01-01T00:09:00+09:00",
+          "excerpt": "에너지데일리 독자 여러분, 그리고 발포플라스틱 재활용산업 관계자 여러분, 2027년 정미년새해가 밝았습니다. 화합과 온화함을 상징하는 양의 해를 맞아 여러분의 가정과 일터에 건강과 행복이 가득하기를 기원합니다.지난…",
+          "image": "https://cdn.energydaily.co.kr/news/photo/202612/206552_206123_5759.jpg"
+        },
+        {
+          "id": "b5a643cc5b85",
+          "cat": "circular",
+          "title": "[인터뷰] 김형덕 성일하이텍 상무, “배터리 재활용 넘어 순환경제 주도권 잡는다”",
+          "source": "투데이에너지",
+          "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307727",
+          "published": "2026-12-31T17:00:00+09:00",
+          "excerpt": "김형덕 성일하이텍 상무가 본지와의 인터뷰를 위해 사진 촬영 중이다. / 김원빈 기자 성일하이텍은 지난 10월 29일 열린 제6회 ‘배터리 산업의 날’ 기념식에서 은탑산업훈장을 받은 리사이클링 전문기업이다…",
+          "image": "https://cdn.todayenergy.kr/news/thumbnail/202612/307727_181171_5739_v150.jpg"
+        },
+        {
+          "id": "6983853ea3fe",
+          "cat": "circular",
+          "title": "두나무, 폐전자제품 재활용으로 온실가스 감축량 2.5배 늘려",
+          "source": "그린포스트코리아",
+          "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308541",
+          "published": "2026-12-31T15:10:06+09:00",
+          "excerpt": "두나무가 임직원 참여형 ESG(환경·사회·지배구조) 캠페인의 자원순환 범위를 폐전자제품까지 확대하면서 연간 온실가스 감축량을 전년 대비 약 2.5배로 늘렸다.31일 두나무에 따르면 올해 '나두-으쓱(ESG)…",
+          "image": "https://cdn.greenpostkorea.co.kr/news/photo/202612/308541_312591_724.jpg"
+        },
+        {
+          "id": "d6640c18b109",
+          "cat": "env",
+          "title": "전국 환경인 한자리에…\"AI시대 연대·공조로 탄소중립 이끌자\"",
+          "source": "한국환경신문",
+          "url": "https://www.ecotiger.co.kr/news/articleView.html?idxno=53157",
+          "published": "2026-12-31T15:11:59+09:00",
+          "excerpt": "전국의 환경단체 활동가와 환경 분야 리더들이 한 해를 마무리하며 한자리에 모였다.미래전략환경과학포럼과 한국환경단체협의회는 29일 서울 영등포구 하이서울유스호스텔 다이아몬드홀에서 '제20회 대한민국환경문화공헌대상 &…",
+          "image": "https://cdn.ecotiger.co.kr/news/thumbnail/202612/53157_54668_1140_v150.jpg"
+        },
+        {
+          "id": "450915fa99af",
+          "cat": "env",
+          "title": "탄소 감축 사업이 생물다양성 위협…하나금융, 재생E·철도 분석",
+          "source": "ESG경제",
+          "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17977",
+          "published": "2026-12-31T14:25:36+09:00",
+          "excerpt": "온실가스 감축에 기여하는 재생에너지와 친환경 교통 인프라 사업도 생물다양성 훼손과 자연재해 등 자연자본 관련 위험에 노출될 수 있는 것으로 나타났다. 저탄소 경제로의 전환을 지원하는 금융기관도 탄소 감축 효과뿐…",
+          "image": "https://cdn.esgeconomy.com/news/thumbnail/202612/17977_26907_3714_v150.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "items": [
@@ -1576,61 +1631,6 @@
           "published": "2026-12-01T10:44:51+09:00",
           "excerpt": "LG전자가 일본의 탄소배출권 개발업체와 손잡고 블루카본 신사업 가능성을 검토한다. 자체 개발한 기능성 신소재를 활용해 필리핀에서 맹그로브 복원 효과를 검증하고, 실증 결과를 바탕으로 대규모 복원 사업과 신규 투자…",
           "image": "https://cdn.esgeconomy.com/news/thumbnail/202612/17603_26173_3412_v150.jpg"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "items": [
-        {
-          "id": "0c9cb6d59c1d",
-          "cat": "circular",
-          "title": "제품 설계부터 폐기까지 환경성 관리…탄소중립·순환경제 입법 추진",
-          "source": "에너지데일리",
-          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205610",
-          "published": "2026-11-30T09:00:06+09:00",
-          "excerpt": "제품의 생산·유통·소비·폐기에 이르는 전 과정에 환경성 기준을 적용하고 탄소배출량과 내구성, 수리용이성, 재활용 가능성 등을 체계적으로 관리하는 입법이 추진된다. 기존 폐기물 처리 중심의 자원순환 정책을 제품 설계…",
-          "image": "https://cdn.energydaily.co.kr/news/photo/202611/205610_205175_5940.jpg"
-        },
-        {
-          "id": "997e1ef56905",
-          "cat": "circular",
-          "title": "[기후부] 다회용기 지원 성과 공유하고, 일상 속 재사용 확산 방안 모색",
-          "source": "워터저널",
-          "url": "https://www.waterjournal.co.kr/news/articleView.html?idxno=90668",
-          "published": "2026-11-30T08:48:49+09:00",
-          "excerpt": "기후에너지환경부(장관 김성환)는 11월 30일 오후 회의실샘(세종어진동 소재)에서 관계기관 및 업계와 함께 ‘다회용기 재사용 촉진지원 성과공유회’를 개최한다고 밝혔다.이번 성과공유회는 한국자활복지개발원…",
-          "image": "https://cdn.waterjournal.co.kr/news/thumbnail/202611/90668_66693_3254_v150.jpg"
-        },
-        {
-          "id": "7644cbd9284b",
-          "cat": "circular",
-          "title": "[사설] 시멘트공장 폐기물 재활용 특혜 괜찮나",
-          "source": "이투뉴스",
-          "url": "https://www.e2news.com/news/articleView.html?idxno=336579",
-          "published": "2026-11-30T07:00:00+09:00",
-          "excerpt": "시멘트공장이 사실상 폐기물 소각장 역할을 하면서도 재활용이라는 명분으로 수천억원에 달하는 폐기물처분부담금을 면제받는 특혜를 누리고 있다는 지적이 나와 비난의 목소리가 높다.시멘트환경문제해결범국민대책위원회에 따르면…",
-          "image": "https://www.e2news.com/image/logo/snslogo_20230825095121.png"
-        },
-        {
-          "id": "b3ab8877d162",
-          "cat": "env",
-          "title": "도쿄가스, 말레이시아산 바이오메탄 첫 수입…日, 스코프1 감축 실적 인정 추진",
-          "source": "임팩트온",
-          "url": "https://www.impacton.net/news/articleView.html?idxno=30898",
-          "published": "2026-11-30T11:09:32+09:00",
-          "excerpt": "일본이 가스 설비 교체 없이 기업의 탄소배출량을 줄이는 방안을 추진한다.26일(현지시각) 일본 도쿄가스(Tokyo Gas)는 말레이시아 국영 에너지기업 페트로나스(PETRONAS)와 협력해 말레이시아산 바이오메탄을…",
-          "image": "https://cdn.impacton.net/news/photo/202611/30898_41020_430.png"
-        },
-        {
-          "id": "307a2dbb4d44",
-          "cat": "env",
-          "title": "【ESG Deal】시네이처, AI 생물다양성 모니터링 투자 유치·하빈저, 중형 전기차 생산자금 조달·아노리테크, 모듈형 BMS 상용화",
-          "source": "임팩트온",
-          "url": "https://www.impacton.net/news/articleView.html?idxno=30888",
-          "published": "2026-11-30T09:44:47+09:00",
-          "excerpt": "1. 시네이처, AI 기반 생물다양성 모니터링 기술에 500만스위스프랑 투자 유치지난 25일 스위스 생물다양성 데이터 기업 시네이처(Synature)가 500만스위스프랑(약 80억원) 규모의 시드 투자를 확보했다…",
-          "image": "https://cdn.impacton.net/news/photo/202611/30888_41012_3918.jpg"
         }
       ]
     }
